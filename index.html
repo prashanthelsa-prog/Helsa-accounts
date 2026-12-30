@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>helsa® Sales Reporting Studio · V2.8.16</title>
+<title>helsa® Sales Reporting Studio · V2.8.17</title>
 <meta name="description" content="Convert Tally and Excel sales data into the HELSA 20-column sales summary with missing-field review.">
 <style>
 :root{--ink:#1c2b36;--muted:#62737e;--navy:#243d50;--blue:#356784;--bg:#f3f6f7;--line:#dbe4e9;--surface:#fff;--red:#a82828;--redbg:#fee8e6;--amber:#895a00;--amberbg:#fff1ca;--green:#25684c;--greenbg:#e5f4eb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:7px;padding:10px 15px;font-weight:650;white-space:nowrap}button:disabled{cursor:not-allowed;opacity:.48}.primary{color:white;background:var(--navy)}.primary:hover:not(:disabled){background:#36576c}.secondary{background:white;color:var(--navy);border:1px solid #bfcdd6}.secondary:hover:not(:disabled){background:#edf3f5}.small{font-size:12px;padding:7px 10px}.header{background:var(--navy);color:#fff;padding:22px max(22px,calc((100vw - 1400px)/2));display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:30px;letter-spacing:-1.6px;font-weight:750;line-height:1}.brand-sub{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;margin-top:7px;color:#d8e8ee}.header-right{text-align:right}.header-right strong{display:block;font-size:17px}.header-right span{color:#cbdae2;font-size:12px}.wrap{max-width:1440px;margin:0 auto;padding:26px 24px 36px}.intro{display:flex;justify-content:space-between;gap:18px;align-items:flex-end;margin:0 0 18px}.intro h1{font-size:28px;font-weight:730;letter-spacing:-.7px;margin:0 0 3px}.intro p{margin:0;color:var(--muted)}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.card{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:20px;margin-bottom:16px;box-shadow:0 2px 8px #21384b08}.card h2{margin:0 0 12px;font-size:17px;font-weight:720}.upload-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}.drop{border:1.5px dashed #a7b8c2;border-radius:8px;padding:22px 15px;background:#fafcfd;text-align:center;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}.drop.drag{background:#e8f2f6;border-color:var(--blue)}.drop strong{font-size:16px}.drop span{color:var(--muted);font-size:12px}.fileinfo{font-size:12px;color:var(--muted);word-break:break-word}.settings{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:12px;color:var(--muted);font-weight:650}.field select,.field input,.toolbar input,.toolbar select{min-width:0;width:100%;height:36px;border:1px solid #cbd7de;background:white;border-radius:6px;padding:7px 9px;color:var(--ink)}.checkline{display:flex;gap:7px;align-items:flex-start;color:var(--muted);font-size:12px}.checkline input{margin-top:3px;accent-color:var(--navy)}details{border-top:1px solid var(--line);margin-top:16px;padding-top:13px}summary{cursor:pointer;font-weight:650;color:var(--navy)}.mapping-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:12px 0 0}.mapfield{font-size:12px;display:flex;flex-direction:column;gap:4px}.mapfield select{width:100%;height:33px;border:1px solid #cbd7de;border-radius:5px;padding:5px;background:white;color:var(--ink)}.mapfield small{color:var(--muted)}.notice{border-radius:7px;padding:10px 13px;margin:12px 0 0;color:var(--navy);background:#eaf2f6;font-size:13px}.notice.error{background:var(--redbg);color:var(--red)}.notice.warn{background:var(--amberbg);color:var(--amber)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:16px}.stat{background:#fff;border:1px solid var(--line);border-radius:9px;padding:15px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:27px;line-height:1.2;display:block;margin-top:5px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}.stat strong.red{color:var(--red)}.stat strong.green{color:var(--green)}.resultgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.review-box{border:1px solid var(--line);border-radius:8px;overflow:hidden}.review-title{display:flex;justify-content:space-between;align-items:center;font-weight:700;padding:10px 12px;background:#f6f8fa;border-bottom:1px solid var(--line)}.review-list{max-height:260px;overflow:auto}.review-line{display:flex;justify-content:space-between;gap:8px;padding:8px 12px;border-bottom:1px solid #eef2f4;font-size:12px}.review-line:last-child{border:0}.review-line strong{font-variant-numeric:tabular-nums}.review-line .reds{color:var(--red)}.event{padding:8px 12px;border-bottom:1px solid #edf1f3;font-size:12px}.event strong{color:var(--amber);font-weight:650}.muted{color:var(--muted)}.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px}.swatch{display:inline-block;width:13px;height:13px;border:1px solid #d1d7da;border-radius:3px;vertical-align:-2px;margin-right:4px}.swatch.r{background:var(--redbg)}.swatch.a{background:var(--amberbg)}.swatch.g{background:var(--greenbg)}.tablehead{display:flex;justify-content:space-between;align-items:flex-start;gap:13px;margin-bottom:14px}.tablehead h2{margin:0}.tablehead p{margin:3px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.toolbar input{width:250px}.toolbar select{width:155px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:7px;max-height:480px}table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap;font-size:12px}th{position:sticky;top:0;background:var(--navy);color:white;z-index:2;padding:9px 9px;text-align:left;font-weight:650;border-right:1px solid #466075}td{padding:7px 9px;border-bottom:1px solid #e6ebee;border-right:1px solid #eef1f3;font-variant-numeric:tabular-nums}tr:nth-child(even) td{background:#f8fafb}td.missing{background:var(--redbg)!important;color:var(--red)}td.na{color:var(--muted)}td.num{text-align:right}.sticky{position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 var(--line)}th.sticky{z-index:3;background:var(--navy)}.pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:12px;color:var(--muted)}footer{max-width:1440px;margin:0 auto;padding:0 24px 22px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}.hidden{display:none!important}@media(max-width:850px){.upload-grid,.resultgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.intro,.tablehead{align-items:flex-start;flex-direction:column}.header{padding:18px}.header-right strong{font-size:15px}.wrap{padding:18px 12px}.card{padding:15px}.toolbar input{width:170px}.toolbar select{width:132px}.intro h1{font-size:23px}}@media(max-width:390px){.settings{grid-template-columns:1fr}.stat strong{font-size:21px}.header-right span{display:none}button{white-space:normal}}
@@ -146,11 +146,11 @@
 <!-- Pinned browser-only Excel reader/writer. For offline use, replace this URL with a locally hosted copy of the same bundle. -->
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js" integrity="sha384-OUW9euuUyxyHcAhTqbhI+Iyb8LMssXt/cpz0yXhs9UWG2/R/uaWdakx/4cfww7Vb" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@3.0.4/dist/jspdf.umd.min.js" integrity="sha384-5D+9rOA7QhIVVlbglgjfeZ3vcuDz3a+TTrJbV3qiZqHpkTOTowdlTqQXF8E8pw/j" crossorigin="anonymous"></script>
-<style id="sdbStyles">#sdbDialog{width:min(1020px,94vw);max-height:90vh;overflow:auto}#sdbRowDialog,#sdbCreditDialog{width:min(800px,94vw);max-height:90vh;overflow:auto}.sdb-section{padding:12px 0;border-bottom:1px solid #dce4e9}.sdb-section h3{margin:0 0 8px;font-size:16px}.sdb-scroll{max-height:270px;overflow:auto;white-space:pre-wrap}.sdb-review-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #e2e8ee}.sdb-review-line span{flex:1;min-width:0;overflow-wrap:anywhere}.sdb-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}.sdb-fields label{display:flex;flex-direction:column;gap:4px}.sdb-fields input,.sdb-fields select,#sdbCreditPick{width:100%}#sdbMessage:empty,#sdbRowError:empty,#sdbCrError:empty{display:none}</style></head>
+<style id="sdbStyles">#sdbDialog{width:min(1020px,94vw);max-height:90vh;overflow:auto}#sdbRowDialog,#sdbCreditDialog{width:min(800px,94vw);max-height:90vh;overflow:auto}.sdb-section{padding:12px 0;border-bottom:1px solid #dce4e9}.sdb-section h3{margin:0 0 8px;font-size:16px}.sdb-scroll{max-height:270px;overflow:auto;white-space:pre-wrap}.sdb-review-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #e2e8ee}.sdb-review-line span{flex:1;min-width:0;overflow-wrap:anywhere}.sdb-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}.sdb-fields label{display:flex;flex-direction:column;gap:4px}.sdb-fields input,.sdb-fields select,#sdbCreditPick{width:100%}#sdbMessage:empty,#sdbRowError:empty,#sdbCrError:empty{display:none}</style><style>#sdbDialog a.secondary{display:inline-flex;align-items:center;padding:7px 10px;border-radius:7px;text-decoration:none;font-weight:650;border:1px solid #bfcdd6;color:#243d50;background:white}#sdbDialog .sdb-review-line{flex-wrap:wrap}#sdbDialog .sdb-review-line p{margin:3px 0}#sdbDialog details{margin:8px 0}#sdbClipboard{width:100%;font:12px monospace;margin:6px 0}</style></head>
 <body>
 <header class="header"><div class="brand-lockup"><img id="brandLogo" alt="helsa® Fashion Shaping"><div><div class="brand-company">HELSA ICON INDIA PVT LTD</div><div class="brand-sub">Sales reporting</div></div></div><div class="header-right"><strong>Sales Data Converter</strong><span>AI &amp; Digital Transformation Department</span></div></header>
 <main class="wrap">
-<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.16</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
+<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.17</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
 
 <nav id="studioNav" class="studio-nav" aria-label="Sales reporting views"><button type="button" id="viewImport" class="studio-tab active" aria-pressed="true"><span>Import &amp; select</span><small>Sales Register and ledgers</small></button><button type="button" id="viewReview" class="studio-tab" disabled aria-pressed="false"><span>Review sales data</span><small id="viewReviewCount">Check compulsory fields</small></button><button type="button" id="viewDashboard" class="studio-tab" disabled aria-pressed="false"><span>Management dashboard</span><small>Sales and business insights</small></button></nav><div id="studioNotice" class="notice hidden" role="status" aria-live="polite"></div><div class="workflow hidden" aria-label="Work steps">
 <section id="step1"><strong>Step 1 · Upload Tally</strong><small>Choose the Sales Register Excel. Upload credit notes if available.</small><div class="workflow-status" id="step1Status">Start here</div></section>
@@ -602,11 +602,11 @@ root.HELSA_ENGINE={HEADERS,KEY,NUM,DEF,norm,txt,v,has,finite,number,date,dateTex
 })(typeof globalThis!=='undefined'?globalThis:this);
 </script>
 <dialog id="sdbDialog" aria-labelledby="sdbTitle"><div class="tablehead"><div><h2 id="sdbTitle">Sales Database export</h2><p>Prepare the global 22-column Excel input-only format from reviewed sales and credit notes. Buyer formula columns F, L, R and U are genuinely blank.</p></div><button id="sdbClose" type="button" class="secondary small">Close</button></div>
-<section class="sdb-section"><h3>1. Upload master for this report</h3><p>Upload your latest <strong>HELSA_Sales_Studio_Master.xlsx</strong>. Customer Master, Reserved Codes and Brands are required only for this Sales Database report. The other sales reports do not require a master.</p><label>Choose master workbook<input type="file" id="sdbMasterFiles" multiple accept=".xlsx,.xls,.xlsm"></label><p id="sdbMasterStatus" class="notice" aria-live="polite"></p></section><div id="sdbAfterMaster" class="hidden">
+<section class="sdb-section"><h3>1. Live Google master</h3><p>Customer Master, Reserved Codes, Brands and Salesman are checked against your shared Google master every time this report opens. Other sales reports do not require this connection.</p><div class="actions"><button id="sdbRefresh" type="button" class="secondary">Refresh Google master</button><a id="sdbMasterLink" class="secondary small" target="_blank" rel="noopener noreferrer">Open Google master</a></div><p id="sdbMasterStatus" class="notice" aria-live="polite"></p></section><div id="sdbAfterMaster" class="hidden">
 <section class="sdb-section"><h3>2. Check sales data</h3><p id="sdbSalesSummary"></p><div id="sdbIssues" class="sdb-scroll"></div></section>
 <section class="sdb-section"><h3>3. Check credit notes</h3><label class="checkline"><input type="checkbox" id="sdbSalesOnly"><span>Sales before credit notes (no credit deductions)</span></label><p>Allocate approved credit notes to actual products. Confirm the return quantity or explicitly mark a value-only credit. For a selected-ledger export, review any out-of-scope credit separately.</p><div id="sdbCredits" class="sdb-scroll"></div></section>
-<section class="sdb-section"><h3>4. Review new brands</h3><p>Other References not found in Brands are listed as candidates. Mark obvious non-brand values here. Verify the additions before pasting them into the buyer workbook.</p><div id="sdbBrandCandidates" class="sdb-scroll"></div></section>
-</div><section class="sdb-section"><h3>Paste into buyer Excel</h3><p>Insert enough new rows within the buyer’s Sales Database table. Verify that its formula columns F, L, R and U are filled down. Copy exported data rows only (A2:V, without headers). Select column A of the first new row and use <strong>Paste Special → Values → Skip blanks</strong>. If Skip blanks is unavailable, paste separate ranges A:E, G:K, M:Q, S and V. Agent and Unit Cost LOC remain blank.</p></section><p id="sdbReady" aria-live="polite"></p><p id="sdbMessage" class="notice" aria-live="polite"></p><div class="actions"><button id="sdbRefresh" type="button" class="secondary" disabled>Refresh checks</button><button id="sdbDownload" type="button" class="primary" disabled>Download Sales Database (Input Only .xlsx)</button><button id="sdbMasterDownload" type="button" class="secondary" disabled>Download Updated Master (.xlsx)</button></div></dialog>
+<section class="sdb-section"><h3>4. Master updates required</h3><p>Only records missing from the live master are listed. Review brand candidates before adding. Copy data without headers, open the indicated tab and paste; refresh to confirm. New customer codes and their reservations must be present in the shared master before final download.</p><div id="sdbBrandCandidates" class="sdb-scroll"></div><p id="sdbCopyStatus" class="notice" aria-live="polite"></p><textarea id="sdbClipboard" class="hidden" rows="5" readonly aria-label="Prepared master rows to copy"></textarea><details><summary id="sdbOlderSummary">Older pending requests</summary><div id="sdbOlderUpdates" class="sdb-scroll"></div></details><details><summary id="sdbHistorySummary">Completed / dismissed history</summary><div id="sdbUpdateHistory" class="sdb-scroll"></div></details><details><summary>Optional shared first-request history</summary><p id="sdbTrackerNote"></p><p>For cross-user request dates, create one tab named Update Tracker in the Google master. Paste the header once at A1, then append only new log rows to A2 onward. The Studio reads the tracker on the next refresh. There is no automatic write to Google Sheets.</p><div class="actions"><button id="sdbCopyTrackerHeaders" type="button" class="secondary small">Copy log headers</button><button id="sdbCopyTrackerRows" type="button" class="secondary small">Copy new log rows</button></div></details></section>
+</div><section class="sdb-section"><h3>Paste into buyer Excel</h3><p>Insert enough new rows within the buyer’s Sales Database table. Verify that its formula columns F, L, R and U are filled down. Copy exported data rows only (A2:V, without headers). Select column A of the first new row and use <strong>Paste Special → Values → Skip blanks</strong>. If Skip blanks is unavailable, paste separate ranges A:E, G:K, M:Q, S and V. Agent and Unit Cost LOC remain blank.</p></section><p id="sdbReady" aria-live="polite"></p><p id="sdbMessage" class="notice" aria-live="polite"></p><div class="actions"><button id="sdbDownload" type="button" class="primary" disabled>Download Sales Database (Input Only .xlsx)</button></div></dialog>
 <dialog id="sdbRowDialog"><h2>Review Sales Database fields</h2><p id="sdbRowContext"></p><div class="sdb-fields"><label>Product code<input id="sdbRowProduct"></label><label>Segment<select id="sdbRowSeg"></select></label><label>Volume unit<select id="sdbRowUom"></select></label><label>Incoterm<select id="sdbRowInc"></select></label><label>Invoiced country<input id="sdbRowCountry"></label><label>Salesman<select id="sdbRowSalesman"></select></label><label>Brand (optional)<input id="sdbRowBrand"></label></div><p id="sdbRowError" role="alert" class="notice"></p><div class="actions"><button id="sdbRowCancel" type="button" class="secondary">Cancel</button><button id="sdbRowSave" type="button" class="primary">Save export fields</button></div></dialog>
 <dialog id="sdbCreditDialog"><h2>Allocate credit note</h2><p id="sdbCreditContext"></p><p>Use the actual credit note / original invoice to confirm each product and amount. Do not assume a credit is a return.</p><label>Copy details from a retained sales line (optional)<select id="sdbCreditPick"></select></label><div class="sdb-fields"><label>Product code<input id="sdbCrProduct"></label><label>Segment<select id="sdbCrSeg"></select></label><label>Unit<select id="sdbCrUnit"></select></label><label>Brand (optional)<input id="sdbCrBrand"></label><label>Country<input id="sdbCrCountry"></label><label>Incoterm<select id="sdbCrInc"></select></label><label>Salesman<select id="sdbCrSalesman"></select></label><label>Return quantity (positive)<input id="sdbCrQty" type="number" min="0" step="any"></label><label>Credit INR excluding GST (positive)<input id="sdbCrAmount" type="number" min="0" step=".01"></label><label>Reference / evidence<input id="sdbCrEvidence"></label></div><label class="checkline"><input type="checkbox" id="sdbCrValueOnly"><span>Verified value-only credit (zero quantity)</span></label><div class="actions"><button id="sdbCrAdd" type="button" class="primary">Add confirmed allocation</button></div><div id="sdbAllocationList" class="sdb-scroll"></div><label>Out-of-scope reason (only for selected / excluded sales)<input id="sdbCrExclude"></label><div class="actions"><button id="sdbCrExcludeBtn" type="button" class="secondary">Exclude from selected scope</button><button id="sdbCrDone" type="button" class="primary">Done</button></div><p id="sdbCrError" class="notice" role="alert"></p></dialog>
 <script id="converter-ui">
@@ -1696,10 +1696,11 @@ function customer(name,country){
  let matches=master.customers.filter(r=>[r[1],...clean(r[3]).split('|')].some(a=>key(a)===k));
  if(matches.length!==1&&matches.length>0)throw Error('Ambiguous customer: '+name);
  if(matches.length){if(key(matches[0][7])==='inactive')throw Error('Inactive customer '+name+' needs administrator review.');return matches[0];}
- const hist=master.reserved.filter(r=>!clean(r[1])&&clean(r[2]).split('|').some(x=>key(x)===k));
- if(hist.length>1||hist.some(r=>clean(r[4])))throw Error('Historical customer code is ambiguous for '+name+'. Confirm in master before export.');
+ const owned=master.reserved.filter(r=>clean(r[1])&&key(r[1])===k);const historical=master.reserved.filter(r=>!clean(r[1])&&clean(r[2]).split('|').some(x=>key(x)===k));const hist=owned.length?owned:historical;
+ if(hist.length>1||hist.some(r=>!clean(r[1])&&clean(r[4])))throw Error('Historical customer code is ambiguous for '+name+'. Confirm in master before export.');
+ if(!hist.length&&master.reserved.some(r=>clean(r[1])&&clean(r[2]).split('|').some(x=>key(x)===k)))throw Error('A reserved code already references '+name+'. Restore the existing customer in the shared master before export.');
  const used=new Set([...master.reserved,...master.customers].map(r=>String(r[0])));let code=hist.length?hist[0][0]:null;
- if(code==null){if(used.size>=90000)throw Error('Customer-code range exhausted.');do{const ar=new Uint32Array(1);crypto.getRandomValues(ar);code=10000+ar[0]%90000;}while(used.has(String(code)));}
+ if(code==null){let existing=proposedCode(name);if(existing!=null&&!used.has(String(existing)))code=existing;else{if(used.size>=90000)throw Error('Customer-code range exhausted.');do{const ar=new Uint32Array(1);crypto.getRandomValues(ar);code=10000+ar[0]%90000;}while(used.has(String(code)));}}
  const row=[code,name,name,name,country,hist.length?'Verified historical reservation':'New permanent code',new Date().toISOString().slice(0,10),'Active'];
  master.customers.push(row);if(hist.length){hist[0][1]=name;hist[0][3]='Current master';}else master.reserved.push([code,name,name,'Current master',null]);persist();return row;
 }
@@ -1738,8 +1739,8 @@ const isNonBrand=b=>/^(?:RM|RAW MATERIALS?|NEW ORDER|N\/?A|NA|NONE|NOT APPLICABL
 function brandData(raw,r){
  let value=r.status.buyer==='confirmed-blank'?'':r.status.buyer==='manual'?clean(r.values.buyer):clean(raw);
  if(!value||isNonBrand(value))return {brand:'',candidate:'',ignored:value};
- let d=dbReview.brandDecisions[key(value)];if(d==='ignore')return {brand:'',candidate:'',ignored:value};
- let existing=master.brands.find(x=>key(x)===key(value));return {brand:existing||value,candidate:existing?'':value,ignored:''};
+ let existing=master.brands.find(x=>key(x)===key(value));if(existing)return {brand:existing,candidate:'',ignored:''};
+ let d=dbReview.brandDecisions[key(value)];if(d==='ignore')return {brand:'',candidate:'',ignored:value};return {brand:value,candidate:value,ignored:''};
 }
 function planSales(){
  let rows=[],excluded=[],issues=[],ctx=contexts();
@@ -1816,41 +1817,33 @@ function buildWorkbook(p,cp,salesOnly){
  let candidates=new Map(),ignored=new Map();for(let rec of p.rows){let b=rec.brand;if(b.candidate)candidates.set(key(b.candidate),b.candidate);if(b.ignored)ignored.set(key(b.ignored),b.ignored);}for(let row of cp.rows){let b=clean(row[7]);if(b&&!master.brands.some(x=>key(x)===key(b)))candidates.set(key(b),b);}
  const add=(n,data,w)=>XLSX.utils.book_append_sheet(wb,styleSheet(data,w),n);
  add('Brand Master Additions',[['Brands'],...[...candidates.values()].sort((a,b)=>a.localeCompare(b)).map(x=>[x])],[35]);
- add('Brand Review',[['Other References','Action'],...[...candidates.values()].map(x=>[x,'Candidate: verify before adding to Brands']),...[...ignored.values()].map(x=>[x,'Not a confirmed brand; left blank'])],[35,65]);
- add('Brands',[['Brands'],...master.brands.map(x=>[x])],[35]);
- add('Customer Master',[MH,...master.customers.slice().sort((a,b)=>String(a[0]).localeCompare(String(b[0]),undefined,{numeric:true}))],[18,40,40,48,20,30,20,18]);
- add('Reserved Codes',[RH,...master.reserved.slice().sort((a,b)=>String(a[0]).localeCompare(String(b[0]),undefined,{numeric:true}))],[20,40,52,28,42]);
+ let updates=collectUpdates(p,cp);
+ add('Master Update Requests',[['Master tab','Record','First requested (IST)','Action','Master link'],...updates.map(q=>[q.tab,q.record,indiaDate(q.first),q.action,masterLink(q.tab)])],[23,40,28,35,75]);for(let i=0;i<updates.length;i++){let cell=wb.Sheets['Master Update Requests']['E'+(i+2)];if(cell)cell.l={Target:masterLink(updates[i].tab),Tooltip:'Open '+updates[i].tab};}
+ add('Brand Review',[['Other References','Action','First requested (IST)'],...updates.filter(q=>q.tab==='Brands').map(q=>[q.record,'Candidate: verify and paste into Brands',indiaDate(q.first)])],[35,65,28]);
  add('Source Audit',[['Database row','Invoice','Date','Tally source item row','Tally buyer','Other References','Product','Source Terms of Delivery','Incoterm','INR Value','Status'],...p.rows.map((x,i)=>[i+2,x.r.values.inv,iso(x.r.values.date),x.r.source,x.r.values.party,x.c.rawBrand??'',x.product,x.c.terms??'',x.ic,x.money,'Included']),...p.excluded.map(x=>[null,x.r.values.inv,iso(x.r.values.date),x.r.source,x.r.values.party,null,null,null,null,x.amount,x.reason])],[15,18,14,20,40,28,40,40,15,18,35]);
  add('Credit Notes',[['Credit Note','Date','Customer','Voucher INR','Status','Evidence','Product','Negative INR','Negative qty','Brand','Country','Incoterm'],...cp.audit],[18,14,40,18,24,60,40,18,18,28,20,14]);
  let gross=n2(sale.reduce((s,r)=>s+r[15],0)),credits=n2(cp.rows.reduce((s,r)=>s-r[15],0)),net=n2(gross-credits);
- let salesmen=[...new Set(rows.map(r=>r[8]))].filter(x=>master.salesmen.length&&!master.salesmen.some(s=>key(s)===key(x)));
- add('Other Master Updates',[['Master sheet','Value','Action'],...salesmen.map(x=>['Salesman',x,'Add if not already present'])],[25,26,40]);
- add('Import Rules',[['Field','Rule / check','Value'],['Mode',salesOnly?'Sales before credit notes':'Sales less reviewed credit allocations',null],['Selected dates',dateISO(state.result.period.from)+' to '+dateISO(state.result.period.to),null],['Included sales lines','Selected, retained product lines',sale.length],['Non-product rental excluded','Source Audit shows detail',n2(p.excluded.reduce((s,x)=>s+(x.amount||0),0))],['Sales before credits','INR exclusive of GST and P&F',gross],['Credit deductions','INR; positive control total',credits],['Export Sales Database total','INR',net],['Control difference','Export rows less gross plus credits',n2(rows.reduce((s,r)=>s+r[15],0)-net)],['Paste step 1','Insert enough new rows inside buyer Sales Database table. Check F, L, R and U formulas extend into new rows.',null],['Paste step 2','Copy rows 2 onward (A:V, no header). Select the first new row, column A.',null],['Paste step 3','Excel Paste Special > Values > Skip blanks. Do not use ordinary Ctrl+V across all 22 columns.',null],['Fallback paste ranges','If Skip blanks is unavailable, paste separate ranges A:E, G:K, M:Q, S and V.',null],['Formula columns','F Customer EN Name, L Product GKA Description, R Value in EUR, U Selling Price LOC are genuinely empty; use the buyer formulas.',null],['Manual blanks','G Agent and T Unit Cost LOC intentionally blank. Check buyer price formula for zero-quantity credits.',null],['Credit notes','Allocated by reviewed product; quantity and INR negative. Value-only credits have zero qty.',null],['Delivery','Door delivery (including TO PAY) = DAP per user; SELF = EXW; CNF = CFR. Check contract freight terms.',null],['Brand additions','Review candidates, then paste only approved unique names from Brand Master Additions to Brands. Import the updated Brands in the next run.',null],['Customer codes','Reuse latest Customer Master and Reserved Codes; no deletions, mark inactive. Download and retain the master sheets; browser storage alone is not a permanent backup.',null],['Master protection','Existing master protection password; ordinary Excel protection is not tamper-proof.',null]],[24,100,25]);
+ add('Other Master Updates',[['Master sheet','Value','Action','First requested (IST)'],...updates.filter(q=>q.tab==='Salesman').map(q=>[q.tab,q.record,'Add to shared master',indiaDate(q.first)])],[25,26,40,28]);
+ add('Import Rules',[['Field','Rule / check','Value'],['Mode',salesOnly?'Sales before credit notes':'Sales less reviewed credit allocations',null],['Selected dates',dateISO(state.result.period.from)+' to '+dateISO(state.result.period.to),null],['Included sales lines','Selected, retained product lines',sale.length],['Non-product rental excluded','Source Audit shows detail',n2(p.excluded.reduce((s,x)=>s+(x.amount||0),0))],['Sales before credits','INR exclusive of GST and P&F',gross],['Credit deductions','INR; positive control total',credits],['Export Sales Database total','INR',net],['Control difference','Export rows less gross plus credits',n2(rows.reduce((s,r)=>s+r[15],0)-net)],['Paste step 1','Insert enough new rows inside buyer Sales Database table. Check F, L, R and U formulas extend into new rows.',null],['Paste step 2','Copy rows 2 onward (A:V, no header). Select the first new row, column A.',null],['Paste step 3','Excel Paste Special > Values > Skip blanks. Do not use ordinary Ctrl+V across all 22 columns.',null],['Fallback paste ranges','If Skip blanks is unavailable, paste separate ranges A:E, G:K, M:Q, S and V.',null],['Formula columns','F Customer EN Name, L Product GKA Description, R Value in EUR, U Selling Price LOC are genuinely empty; use the buyer formulas.',null],['Manual blanks','G Agent and T Unit Cost LOC intentionally blank. Check buyer price formula for zero-quantity credits.',null],['Credit notes','Allocated by reviewed product; quantity and INR negative. Value-only credits have zero qty.',null],['Delivery','Door delivery (including TO PAY) = DAP per user; SELF = EXW; CNF = CFR. Check contract freight terms.',null],['Master updates','Open the shared master and paste only pending approved records. Refresh the Studio to verify all additions.',MASTER_URL],['Customer codes','New customer and reserved-code records must both be present in the shared master before export; do not delete assigned codes.',null],['Master snapshot','Live master read completed at',lastMasterAt]],[24,100,25]);
  return {bytes:packageTable(XLSX.write(wb,{bookType:'xlsx',type:'array',cellStyles:true,compression:true}),rows.length,wb.SheetNames),rows,gross,credits,net};
 }
 let activePlan=null,activeCredit=null,activeRow=null;
-// V2.8.16: uploaded master is mandatory for the Sales Database export only.
-let reportMasterSession={report:null,uploaded:new Set(),files:[],loading:false,downloaded:false};
-const REQUIRED_MASTER_SHEETS=['Customer Master','Reserved Codes','Brands'];
-function masterSessionReady(){
- return !!state.result&&reportMasterSession.report===state.result&&!reportMasterSession.loading&&REQUIRED_MASTER_SHEETS.every(n=>reportMasterSession.uploaded.has(n))&&masterReady();
-}
-function startReportMasterSession(){reportMasterSession={report:state.result,uploaded:new Set(),files:[],loading:false,downloaded:false};activePlan=null;}
+// V2.8.17: only the independent Sales Database report reads Google master.
+let reportMasterSession={report:null,loading:false,liveReady:false,newRequests:new Set(),downloaded:false};
+function masterSessionReady(){return !!state.result&&reportMasterSession.report===state.result&&!reportMasterSession.loading&&reportMasterSession.liveReady&&!!published;}
+function startReportMasterSession(){reportMasterSession={report:state.result,loading:false,liveReady:false,newRequests:new Set(),downloaded:false};published=null;activePlan=null;}
 function renderMaster(){
- const missing=REQUIRED_MASTER_SHEETS.filter(n=>!reportMasterSession.uploaded.has(n));
  const ready=masterSessionReady();
- $('sdbMasterStatus').textContent=reportMasterSession.loading?'Reading master workbook…':ready?'Master uploaded for this report: '+master.customers.length+' customer codes / '+master.reserved.length+' reserved codes / '+master.brands.length+' brands.':(missing.length?'Required: '+missing.join(', '):'Upload the latest master for this report.')+(reportMasterSession.files.length?' | Loaded: '+reportMasterSession.files.join(', '):'');
+ $('sdbMasterStatus').textContent=reportMasterSession.loading?'Refreshing four Google master tabs…':ready?'Master verified '+indiaDate(lastMasterAt)+' | '+published.customers.length+' customer codes / '+published.reserved.length+' reserved codes / '+published.brands.length+' brands / '+published.salesmen.length+' salesmen.':'Live master not verified. Refresh Google master before downloading.';
  $('sdbAfterMaster').classList.toggle('hidden',!ready);
- $('sdbMasterFiles').disabled=reportMasterSession.loading;
- $('sdbRefresh').disabled=!ready;
+ $('sdbRefresh').disabled=reportMasterSession.loading;
  $('sdbClose').disabled=reportMasterSession.loading;
- $('sdbMasterDownload').disabled=!ready||!reportMasterSession.downloaded;
 }
 function show(){
  renderMaster();
  if(!state.result||!masterSessionReady()){
   activePlan=null;$('sdbSalesSummary').textContent='';$('sdbIssues').replaceChildren();$('sdbCredits').replaceChildren();$('sdbBrandCandidates').replaceChildren();$('sdbDownload').disabled=true;
-  $('sdbReady').textContent=reportMasterSession.loading?'Reading master workbook…':'Upload the master to generate this report.';
+  $('sdbReady').textContent=reportMasterSession.loading?'Reading shared Google master…':'Refresh the Google master to generate this report.';
   return;
  }
  activePlan=planSales();let p=activePlan, salesOnly=$('sdbSalesOnly').checked, cp=creditPlan(p,salesOnly);
@@ -1863,12 +1856,12 @@ function show(){
  for(let n of pendingCredits()){let k=creditKey(n),d=dbReview.credits[k]||{},alloc=d.alloc||[],row=el('div',undefined,'sdb-review-line');let allocated=n2(alloc.reduce((s,x)=>s+x.amount,0));row.append(el('span',n.id+' | '+n.party+' | '+money(n.amount)+' | '+n.status+(d.exclude?' | Excluded from selection: '+d.exclude:' | allocated '+money(allocated))));let b=el('button','Allocate / review','secondary small');b.disabled=n.status!=='Included'||!E.finite(n.amount);b.onclick=()=>openCredit(n);row.append(b);creditRoot.append(row);}
  if(!pendingCredits().length)creditRoot.append(el('p',state.creditSource?'No credit vouchers in selected dates.':'Credit Note Register not loaded.'));
  if(cp.issues.length&&!salesOnly)creditRoot.append(el('p',cp.issues.slice(0,15).join('\n')+(cp.issues.length>15?'\n…':'') ,'notice warn'));
- let brandCandidates=new Map();for(let r of p.rows)if(r.brand.candidate)brandCandidates.set(key(r.brand.candidate),r.brand.candidate);
- let br=$('sdbBrandCandidates');br.replaceChildren();for(let b of brandCandidates.values()){let line=el('div',undefined,'sdb-review-line');line.append(el('span',b+' — not in Brands master'));let no=el('button','Not a brand','secondary small');no.onclick=()=>{if(confirm('Leave '+b+' blank in Sales Database?')){dbReview.brandDecisions[key(b)]='ignore';persist();show();}};line.append(no);br.append(line);}
- if(!brandCandidates.size)br.append(el('p','No unmatched brand names.'));
- let blocking=p.issues.length||cp.issues.length||(!p.rows.length)|| (state.result.critical.length&&!$('ackIssues').checked);
+ let updates=collectUpdates(p,cp);renderUpdates(updates);
+ let customerPending=updates.some(q=>q.tab==='Customer Master'||q.tab==='Reserved Codes');
+ let blocking=p.issues.length||cp.issues.length||(!p.rows.length)||customerPending||(state.result.critical.length&&!$('ackIssues').checked);
  $('sdbDownload').disabled=!!blocking;
- $('sdbReady').textContent=blocking?'Resolve the listed export issues and acknowledge any existing critical source issues before downloading.':'Ready to download '+(salesOnly?'sales before credit notes':'sales with reviewed credit allocations')+'.';
+ $('sdbReady').textContent=customerPending?'Paste pending customer and reserved-code rows into the Google master, then refresh. Download is blocked until shared codes are verified.':blocking?'Resolve the listed export issues and acknowledge any existing critical source issues before downloading.':'Ready to download '+(salesOnly?'sales before credit notes':'sales with reviewed credit allocations')+'. '+(updates.length?'Review remaining brand/salesman master additions.':'No master updates required.');
+
 }
 function openRow(x){activeRow=x;choices('sdbRowSeg',SEG);choices('sdbRowUom',UNITS);choices('sdbRowInc',INC);choices('sdbRowSalesman',['Aartee Patil','Pawan','Rishi','Sandeep']);$('sdbRowContext').textContent=x.r.values.inv+' | '+x.r.values.party+' | source row '+x.r.source+' | '+x.c.terms;textField('sdbRowProduct',x.product);textField('sdbRowSeg',x.seg);textField('sdbRowUom',x.u);textField('sdbRowInc',x.ic);textField('sdbRowCountry',x.country);textField('sdbRowSalesman',x.salesman);textField('sdbRowBrand',x.brand.brand);$('sdbRowError').textContent='';$('sdbRowDialog').showModal();}
 $('sdbRowSave').onclick=()=>{if(!activeRow)return;let a=activeRow,fix={product:clean($('sdbRowProduct').value),seg:$('sdbRowSeg').value,uom:$('sdbRowUom').value,inc:$('sdbRowInc').value,country:clean($('sdbRowCountry').value),salesman:$('sdbRowSalesman').value,brand:clean($('sdbRowBrand').value)};if(!fix.product||!fix.seg||!fix.uom||!fix.inc||!fix.country||!fix.salesman){$('sdbRowError').textContent='Complete required export fields. Quantity, date, value and customer must be corrected in the original review.';return;}dbReview.rows[a.key]=fix;persist();$('sdbRowDialog').close();show();};
@@ -1883,63 +1876,180 @@ $('sdbCrAdd').onclick=()=>{let n=activeCredit;if(!n)return;let x={product:clean(
  let d=dbReview.credits[creditKey(n)]||{alloc:[]};let sum=n2((d.alloc||[]).reduce((s,a)=>s+a.amount,0)+x.amount);if(sum>n.amount+.01){$('sdbCrError').textContent='Allocation exceeds voucher value.';return;}d.alloc=[...(d.alloc||[]),x];delete d.exclude;dbReview.credits[creditKey(n)]=d;persist();$('sdbCrError').textContent='';textField('sdbCrAmount','');textField('sdbCrQty','');renderAllocations();};
 $('sdbCrExcludeBtn').onclick=()=>{if(!activeCredit||$('sdbCrExcludeBtn').disabled)return;let reason=clean($('sdbCrExclude').value);if(!reason){$('sdbCrError').textContent='Record why this note is outside the selected sales scope.';return;}if(!confirm('Exclude this credit from the selected-scope export?'))return;dbReview.credits[creditKey(activeCredit)]={alloc:[],exclude:reason};persist();renderAllocations();};
 $('sdbCrDone').onclick=()=>{$('sdbCreditDialog').close();show();};$('sdbCrValueOnly').onchange=()=>{$('sdbCrQty').disabled=$('sdbCrValueOnly').checked;};
-$('sdbOpen').onclick=()=>{if(!state.result){status('Convert and review the sales data first.','warn');return;}startReportMasterSession();err('');$('sdbMasterFiles').value='';$('sdbSalesOnly').checked=false;show();$('sdbDialog').showModal();};
-$('sdbSalesOnly').onchange=show;$('sdbRefresh').onclick=show;
-async function importReportMasterFiles(files){
- const session=reportMasterSession;if(session.loading||session.report!==state.result||!files.length)return;
- session.loading=true;session.downloaded=false;renderMaster();$('sdbDownload').disabled=true;err('');
- const original=JSON.parse(JSON.stringify(master)),oldUploaded=new Set(session.uploaded),oldFiles=session.files.slice();
+/* V2.8.17: shared, read-only Google master; never writes to Drive. */
+const GOOGLE_MASTER_ID='1194-emP4rgrrcxwahSzdoTcMYS0Bdx7cPT8o4ACriV8';
+const MASTER_URL='https://docs.google.com/spreadsheets/d/'+GOOGLE_MASTER_ID+'/edit';
+const MASTER_TABS={'Customer Master':1258262858,'Reserved Codes':1062607157,'Brands':2088242174,'Salesman':1989906411};
+const MASTER_HEADERS={'Customer Master':MH,'Reserved Codes':RH,'Brands':['Brands'],'Salesman':['Salesman']};
+const TRACKER_HEADERS=['Request ID','Master tab','Record','First requested (ISO UTC)','Action','Row data (JSON)'];
+const TRACKER_STORE='helsa.master.requests.v2817.'+GOOGLE_MASTER_ID;
+let tracker=readLocal(TRACKER_STORE,{});
+if(!tracker||typeof tracker!=='object'||Array.isArray(tracker))tracker={};
+let published=null,sharedTracker=false,sharedIds=new Set(),lastMasterAt=null,requestSeq=0;
+const nowISO=()=>new Date().toISOString();
+const indiaDate=x=>{try{return new Date(x).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false})+' IST';}catch(_){return String(x||'');}};
+const copyRows=a=>JSON.parse(JSON.stringify(a));
+const masterLink=n=>MASTER_URL+(Object.prototype.hasOwnProperty.call(MASTER_TABS,n)?'#gid='+MASTER_TABS[n]:'');
+const reqId=(tab,k)=>tab+'|'+String(k);
+function saveTracker(){saveLocal(TRACKER_STORE,tracker);}
+function linkButton(n,label='Open '+n){const a=el('a',label,'secondary small');a.href=masterLink(n);a.target='_blank';a.rel='noopener noreferrer';return a;}
+function requestGoogleTable(tab,optional=false){
+ return new Promise((resolve,reject)=>{
+  const handler='helsaMasterLive_'+Date.now()+'_'+(++requestSeq);
+  const script=document.createElement('script');let timer,done=false;
+  function finish(error,value){if(done)return;done=true;clearTimeout(timer);script.remove();delete window[handler];if(error)reject(error);else resolve(value);}
+  window[handler]=response=>{try{
+   if(!response||response.status!=='ok'||!response.table)throw Error(tab+' could not be read. Check the sheet, sharing and tab name.');
+   const headers=(response.table.cols||[]).map(c=>c.label||'');
+   const rows=(response.table.rows||[]).map(r=>headers.map((_,i)=>{let cell=r.c?.[i];if(!cell)return null;let v=cell.v;if(v==null)return cell.f??null;if(typeof v==='string'&&/^Date\(/.test(v)&&cell.f)return cell.f;return v;}));
+   finish(null,[headers,...rows]);
+  }catch(e){finish(e);}};
+  script.onerror=()=>finish(Error('Google master read failed for '+tab+'. Check internet and sharing.'));
+  let q=new URLSearchParams({tqx:'out:json;responseHandler:'+handler+';reqId:'+requestSeq,headers:'1',_v:Date.now()+'_'+requestSeq});
+  if(Object.prototype.hasOwnProperty.call(MASTER_TABS,tab))q.set('gid',String(MASTER_TABS[tab]));else q.set('sheet',tab);
+  script.src='https://docs.google.com/spreadsheets/d/'+GOOGLE_MASTER_ID+'/gviz/tq?'+q.toString();
+  timer=setTimeout(()=>finish(Error('Google master timed out for '+tab+'. Retry online.')),optional?8000:20000);
+  document.head.append(script);
+ });
+}
+function checkedRows(data,header,tab){
+ if(!Array.isArray(data)||!Array.isArray(data[0])||header.some((h,i)=>key(data[0][i])!==key(h)))throw Error(tab+' has unexpected headers. Do not change its column layout.');
+ return data.slice(1).filter(r=>r.some(v=>clean(v))).map(r=>header.map((_,i)=>r[i]??null));
+}
+function installLiveMaster(tables){
+ let cm=checkedRows(tables['Customer Master'],MH,'Customer Master'),rc=checkedRows(tables['Reserved Codes'],RH,'Reserved Codes'),br=checkedRows(tables.Brands,['Brands'],'Brands'),sm=checkedRows(tables.Salesman,['Salesman'],'Salesman');
+ if(!cm.length||!rc.length||!br.length||!sm.length)throw Error('One or more required master tabs are empty. Refresh stopped.');
+ const codes=new Set(),reservations=new Map();
+ for(let r of cm){if(!clean(r[0])||!clean(r[1]))throw Error('Blank customer code/name in the shared master.');let c=String(r[0]);if(codes.has(c))throw Error('Duplicate customer code '+c+' in the shared master.');codes.add(c);}
+ for(let r of rc){if(!clean(r[0]))throw Error('Reserved Codes contains a blank code.');let c=String(r[0]);if(reservations.has(c))throw Error('Duplicate reserved code '+c+'. Fix it before export.');reservations.set(c,r);}
+ let fresh={customers:cm,reserved:rc,brands:[...new Map(br.filter(r=>clean(r[0])).map(r=>[key(r[0]),clean(r[0])])).values()],salesmen:[...new Map(sm.filter(r=>clean(r[0])).map(r=>[key(r[0]),clean(r[0])])).values()],customerReady:true,reserveReady:true,brandReady:true};
+ validateMaster(fresh);
+ for(let r of cm){let rs=reservations.get(String(r[0]));if(rs&&clean(rs[1])&&key(rs[1])!==key(r[1]))throw Error('Customer '+r[1]+' conflicts with reserved code '+r[0]+'.');}
+ // The live snapshot is the source of truth; do not merge old browser master lists into it.
+ published=copyRows(fresh);master=copyRows(fresh);
+ for(let r of master.customers){let rs=master.reserved.find(x=>String(x[0])===String(r[0]));if(!rs)master.reserved.push([r[0],r[1],r[1],'Current master',null]);else if(!clean(rs[1])){rs[1]=r[1];rs[3]='Current master';}}
+ persist();lastMasterAt=nowISO();reconcileTracker();
+}
+function mergeSharedTracker(data){
+ let rows=checkedRows(data,TRACKER_HEADERS,'Update Tracker');sharedIds=new Set();
+ for(let r of rows){let [id,tab,record,first,action,payload]=r;first=String(first||'').replace(/^UTC /,'');if(!Object.prototype.hasOwnProperty.call(MASTER_TABS,tab)||!String(id).startsWith(tab+'|')||!Number.isFinite(Date.parse(first)))continue;let values;try{values=JSON.parse(payload);}catch(_){continue;}if(!Array.isArray(values)||values.length!==MASTER_HEADERS[tab].length)continue;
+  const k=tab==='Customer Master'?key(values[1]):tab==='Reserved Codes'?String(values[0]):key(values[0]);if(id!==reqId(tab,k))continue;sharedIds.add(id);
+  let old=tracker[id];if(!old||Date.parse(first)<Date.parse(old.first)){tracker[id]={id,tab,record:String(record),first,action:String(action),values,status:old?.status||'Pending',resolved:old?.resolved||null};}
+ }
+ sharedTracker=true;saveTracker();reconcileTracker();
+}
+function findPublishedCustomer(name){const k=key(name);return published?.customers.find(r=>[r[1],...clean(r[3]).split('|')].some(a=>key(a)===k));}
+function publishedStatus(q){
+ if(!published)return 'Pending';
+ if(q.tab==='Customer Master'){let r=findPublishedCustomer(q.values[1]);return r?'Completed':'Pending';}
+ if(q.tab==='Reserved Codes'){let c=findPublishedCustomer(q.values[1]);if(c&&String(c[0])!==String(q.values[0]))return 'Superseded';let r=published.reserved.find(x=>String(x[0])===String(q.values[0]));if(r&&key(r[1])===key(q.values[1])&&clean(r[1]))return 'Completed';return 'Pending';}
+ if(q.tab==='Brands'){if(published.brands.some(b=>key(b)===key(q.values[0])))return 'Completed';if(dbReview.brandDecisions[key(q.values[0])]==='ignore')return 'Dismissed';return 'Pending';}
+ if(q.tab==='Salesman')return published.salesmen.some(b=>key(b)===key(q.values[0]))?'Completed':'Pending';
+ return 'Pending';
+}
+function reconcileTracker(){
+ if(!published)return;for(let q of Object.values(tracker)){if(!q||!Array.isArray(q.values))continue;let status=publishedStatus(q);if(status!==q.status){q.status=status;q.resolved=status==='Pending'?null:nowISO();}}
+ saveTracker();
+}
+function proposedCode(name){
+ // A pending proposal is stable on this browser, or shared via the optional tracker tab.
+ let q=tracker[reqId('Customer Master',key(name))];let c=q?.status==='Pending'?q.values?.[0]:null;
+ if(c==null){let old=prior?.customers?.find(r=>[r[1],...clean(r[3]).split('|')].some(a=>key(a)===key(name)));c=old?.[0];}
+ return /^\d{5}$/.test(String(c))?c:null;
+}
+function requestUpdate(tab,k,record,values,action='Append'){
+ let id=reqId(tab,k),q=tracker[id];
+ if(!q){q={id,tab,record:String(record),first:nowISO(),action,values:copyRows(values),status:'Pending',resolved:null};tracker[id]=q;reportMasterSession.newRequests.add(id);}
+ else{q.record=String(record);q.values=copyRows(values);q.action=action;}
+ q.status=publishedStatus(q);if(q.status==='Pending')q.resolved=null;
+ return q;
+}
+function collectUpdates(p,cp){
+ if(!published)return [];
+ let current=new Map(),usedCustomerCodes=new Set([...p.rows.map(r=>String(r.cust?.[0]??'')),...cp.rows.map(r=>String(r[3]??''))]);
+ const add=(tab,k,name,values,action)=>{let q=requestUpdate(tab,k,name,values,action);if(q.status==='Pending')current.set(q.id,q);};
+ for(let c of master.customers){if(!usedCustomerCodes.has(String(c[0])))continue;
+  if(!published.customers.some(x=>String(x[0])===String(c[0])&&key(x[1])===key(c[1])))add('Customer Master',key(c[1]),c[1]+' · '+c[0],c,'Append');
+  let r=master.reserved.find(x=>String(x[0])===String(c[0])),central=published.reserved.find(x=>String(x[0])===String(c[0]));
+  if(r&&(!central||!clean(central[1])))add('Reserved Codes',String(c[0]),c[1]+' · '+c[0],r,central?'Update existing code '+c[0]:'Append');
+ }
+ let br=new Map();for(let r of p.rows)if(r.brand.candidate)br.set(key(r.brand.candidate),r.brand.candidate);
+ for(let r of cp.rows){let b=clean(r[7]);if(b&&!published.brands.some(x=>key(x)===key(b)))br.set(key(b),b);}
+ for(let b of br.values())if(!published.brands.some(x=>key(x)===key(b)))add('Brands',key(b),b,[b],'Append');
+ const salesmen=[...new Map([...p.rows.map(r=>r.salesman),...cp.rows.map(r=>r[8])].filter(Boolean).map(s=>[key(s),s])).values()];
+ for(let s of salesmen)if(!published.salesmen.some(x=>key(x)===key(s)))add('Salesman',key(s),s,[s],'Append');
+ reconcileTracker();saveTracker();
+ return [...current.values()].filter(q=>q.status==='Pending');
+}
+const lastValues=q=>q.values;
+function clipboardTSV(rows){return rows.map(r=>r.map(v=>{let s=String(v??'').replace(/[\t\r\n]/g,' ');return typeof v==='string'&&/^[=+\-@]/.test(s)?"'"+s:s;}).join('\t')).join('\n');}
+async function copyText(text){
+ if(!text){err('No rows to copy.');return;}
+ try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(text);$('sdbCopyStatus').textContent='Copied. Paste into the indicated tab; refresh master to confirm.';return;}}catch(_){}
+ let box=$('sdbClipboard');box.value=text;box.classList.remove('hidden');box.focus();box.select();try{if(document.execCommand('copy')){$('sdbCopyStatus').textContent='Copied. Paste into the indicated tab; refresh master to confirm.';return;}}catch(_){}
+ $('sdbCopyStatus').textContent='Select the prepared text below and press Ctrl+C / Copy, then paste into the indicated tab.';
+}
+function button(label,fn){let b=el('button',label,'secondary small');b.type='button';b.onclick=fn;return b;}
+function drawRequest(q,root,canCopy=true){
+ let line=el('div',undefined,'sdb-review-line');let detail=el('div');
+ detail.append(el('strong',q.record),el('p',(reportMasterSession.newRequests.has(q.id)?'New · ':'Pending · ')+indiaDate(q.first)+' · '+q.tab+' · '+q.action,'muted'));
+ line.append(detail);
+ if(canCopy){line.append(button('Copy row',()=>copyText(clipboardTSV([lastValues(q)]))),linkButton(q.tab,'Open tab'));}
+ if(q.tab==='Brands'&&q.status==='Pending'&&canCopy)line.append(button('Not a brand',()=>{if(confirm('Leave '+q.record+' blank in this Studio?')){dbReview.brandDecisions[key(q.values[0])]='ignore';persist();show();}}));
+ root.append(line);
+}
+function renderUpdates(updates){
+ let root=$('sdbBrandCandidates');root.replaceChildren();let groups=new Map();
+ for(let q of updates){if(!groups.has(q.tab))groups.set(q.tab,[]);groups.get(q.tab).push(q);}
+ if(!updates.length)root.append(el('p','All current customer, reserved-code, brand and salesman records are present in the shared master.','notice'));
+ for(let [tab,qs] of groups){
+  let section=el('section');section.append(el('h4',tab+' — '+qs.length+' pending'));
+  let actions=el('div',undefined,'actions'),append=qs.filter(q=>q.action==='Append');
+  if(append.length)actions.append(button('Copy '+append.length+' new row'+(append.length===1?'':'s'),()=>copyText(clipboardTSV(append.map(lastValues)))));
+  actions.append(linkButton(tab));section.append(actions,el('p','Append at the first empty row in column A. For a reserved-code update, find the stated code and replace that existing row instead of appending.','muted'));
+  for(let q of qs)drawRequest(q,section);root.append(section);
+ }
+ let currentIds=new Set(updates.map(q=>q.id)),older=Object.values(tracker).filter(q=>q.status==='Pending'&&!currentIds.has(q.id));
+ let pendingRoot=$('sdbOlderUpdates');pendingRoot.replaceChildren();$('sdbOlderSummary').textContent='Older pending requests outside this report ('+older.length+')';for(let q of older)drawRequest(q,pendingRoot);if(!older.length)pendingRoot.append(el('p','None.'));
+ let done=Object.values(tracker).filter(q=>q.status!=='Pending');let history=$('sdbUpdateHistory');history.replaceChildren();$('sdbHistorySummary').textContent='Completed / dismissed history ('+done.length+')';for(let q of done.slice().sort((a,b)=>String(b.resolved).localeCompare(String(a.resolved))))history.append(el('p',q.tab+' · '+q.record+' · Requested '+indiaDate(q.first)+' · '+q.status+' '+indiaDate(q.resolved),'muted'));if(!done.length)history.append(el('p','No completed requests in this tracker.'));
+ $('sdbTrackerNote').textContent=sharedTracker?'Shared Update Tracker tab found. First request dates are reused from it.':'First-request dates are stored in this browser. To share those dates between users, create the optional Update Tracker tab and copy the log rows; master membership itself is always checked live.';
+}
+function historyRows(){return Object.values(tracker).filter(q=>q&&Array.isArray(q.values)&&!sharedIds.has(q.id)).map(q=>[q.id,q.tab,q.record,'UTC '+q.first,q.action,JSON.stringify(q.values)]);}
+$('sdbCopyTrackerHeaders').onclick=()=>copyText(clipboardTSV([TRACKER_HEADERS]));
+$('sdbCopyTrackerRows').onclick=()=>copyText(clipboardTSV(historyRows()));
+$('sdbMasterLink').href=MASTER_URL;
+async function refreshLiveMaster(){
+ let session=reportMasterSession;if(session.loading||session.report!==state.result)return false;
+ session.loading=true;session.liveReady=false;renderMaster();$('sdbDownload').disabled=true;err('');
  try{
-  if(!engineReady())throw Error('Excel engine unavailable.');
-  const workbooks=[];
-  for(let f of files){if(f.size>30*1024*1024)throw Error('Master file exceeds 30 MB.');workbooks.push([f.name,XLSX.read(await f.arrayBuffer(),{type:'array',raw:true})]);}
-  if(session!==reportMasterSession||session.report!==state.result)throw Error('Report changed; reopen Sales Database and upload the master again.');
-  for(let [filename,w] of workbooks){
-   mergeMaster(w);
-   for(let n of REQUIRED_MASTER_SHEETS)if(matchSheet(w,n))session.uploaded.add(n);
-   if(!session.files.includes(filename))session.files.push(filename);
-   const cm=matchSheet(w,'Customer Master');if(cm){for(let row of readRows(w,cm).slice(1)){if(clean(row[7]).toLowerCase()==='inactive'){let current=master.customers.find(x=>String(x[0])===String(row[0]));if(current)current[7]='Inactive';}}}
-  }
-  validateMaster(master);persist();
- }catch(e){master=original;session.uploaded=oldUploaded;session.files=oldFiles;persist();err('Master import rejected; previous data retained. '+e.message);}
+  let tabs=Object.keys(MASTER_TABS),result=await Promise.all(tabs.map(n=>requestGoogleTable(n)));
+  if(session!==reportMasterSession||session.report!==state.result)throw Error('Sales report changed. Reopen Sales Database.');
+  // Optional shared first-request log. Its absence never blocks required master reads.
+  sharedTracker=false;sharedIds=new Set();
+  const optional=requestGoogleTable('Update Tracker',true).then(data=>{if(session===reportMasterSession){try{mergeSharedTracker(data);if(!session.loading)show();}catch(_){sharedTracker=false;}}}).catch(()=>{});
+  installLiveMaster(Object.fromEntries(tabs.map((n,i)=>[n,result[i]])));
+  session.liveReady=true;await Promise.race([optional,new Promise(r=>setTimeout(r,1500))]);return true;
+ }catch(e){session.liveReady=false;published=null;err('Master refresh failed. '+e.message+' Do not use a stale master; retry.');return false;}
  finally{session.loading=false;if(session===reportMasterSession)show();}
 }
-$('sdbMasterFiles').onchange=async e=>{try{await importReportMasterFiles(Array.from(e.target.files));}finally{$('sdbMasterFiles').value='';}};
-$('sdbDownload').onclick=()=>{try{if(!masterSessionReady())throw Error('Upload the latest Customer Master, Reserved Codes and Brands for this report.');if(state.result.critical.length&&!$('ackIssues').checked)throw Error('Review critical source issues first.');let salesOnly=$('sdbSalesOnly').checked,p=planSales(),cp=creditPlan(p,salesOnly);if(p.issues.length||cp.issues.length||!p.rows.length)throw Error('Resolve all export-specific issues first.');if(salesOnly&&!confirm('Export sales before credit notes? No credit deductions will be included.'))return;
- let out=buildWorkbook(p,cp,salesOnly),name='HELSA_Sales_Database_Input_Only_'+dateISO(state.result.period.from)+'_to_'+dateISO(state.result.period.to)+(salesOnly?'_Before_Credits':'')+'.xlsx';saveBlob(name,new Blob([out.bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));persist();reportMasterSession.downloaded=true;renderMaster();$('sdbReady').textContent='Downloaded '+out.rows.length+' rows | Net exported value '+money(out.net)+'. Download the updated master for the next month.';err('');}catch(e){err(e.message);}};
+
+$('sdbOpen').onclick=()=>{if(!state.result){status('Convert and review the sales data first.','warn');return;}startReportMasterSession();err('');$('sdbSalesOnly').checked=false;$('sdbCopyStatus').textContent='';$('sdbClipboard').classList.add('hidden');show();$('sdbDialog').showModal();refreshLiveMaster();};
+$('sdbSalesOnly').onchange=show;$('sdbRefresh').onclick=refreshLiveMaster;
+$('sdbDownload').onclick=async()=>{try{
+ if(!masterSessionReady())throw Error('Refresh and verify the latest Google master first.');
+ if(!await refreshLiveMaster())return;
+ if(state.result.critical.length&&!$('ackIssues').checked)throw Error('Review critical source issues first.');
+ let salesOnly=$('sdbSalesOnly').checked,p=planSales(),cp=creditPlan(p,salesOnly),updates=collectUpdates(p,cp);
+ if(p.issues.length||cp.issues.length||!p.rows.length)throw Error('Resolve all export-specific issues first.');
+ if(updates.some(q=>q.tab==='Customer Master'||q.tab==='Reserved Codes'))throw Error('Shared customer codes and reservations must be pasted and verified first.');
+ if(salesOnly&&!confirm('Export sales before credit notes? No credit deductions will be included.'))return;
+ let out=buildWorkbook(p,cp,salesOnly),name='HELSA_Sales_Database_Input_Only_'+dateISO(state.result.period.from)+'_to_'+dateISO(state.result.period.to)+(salesOnly?'_Before_Credits':'')+'.xlsx';
+ saveBlob(name,new Blob([out.bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));persist();reportMasterSession.downloaded=true;
+ $('sdbReady').textContent='Downloaded '+out.rows.length+' rows | Net exported value '+money(out.net)+'. '+(updates.length?'Review and paste the remaining master additions.':'All current master records already exist.');err('');
+ }catch(e){err(e.message);}};
 $('sdbClose').onclick=()=>{if(!reportMasterSession.loading)$('sdbDialog').close();};$('sdbDialog').addEventListener('cancel',e=>{if(reportMasterSession.loading)e.preventDefault();});$('sdbRowCancel').onclick=()=>$('sdbRowDialog').close();
-/* Standalone Master download follows a generated Sales Database report only. */
-const STUDIO_MASTER_NAME='HELSA_Sales_Studio_Master.xlsx';
-const STUDIO_MASTER_MIME='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
-function masterReady(){return master.customerReady&&master.reserveReady&&master.brandReady;}
-function requireMaster(){if(!masterReady())throw Error('Load Customer Master, Reserved Codes and Brands before saving.');validateMaster(master);}
-function masterPackage(){
- requireMaster();
- const w=XLSX.utils.book_new(),a=(n,rows,widths)=>XLSX.utils.book_append_sheet(w,styleSheet(rows,widths),n);
- a('Customer Master',[MH,...master.customers.slice().sort((x,y)=>String(x[0]).localeCompare(String(y[0]),undefined,{numeric:true}))],[18,40,40,48,20,30,20,18]);
- a('Reserved Codes',[RH,...master.reserved.slice().sort((x,y)=>String(x[0]).localeCompare(String(y[0]),undefined,{numeric:true}))],[25,40,52,28,42]);
- a('Brands',[['Brands'],...master.brands.slice().sort((x,y)=>x.localeCompare(y)).map(x=>[x])],[40]);
- a('Salesman',[['Salesman'],...master.salesmen.slice().sort().map(x=>[x])],[36]);
- a('Master Info',[['Field','Value'],['File type','HELSA standalone reporting master'],['Saved at',new Date().toISOString()],['Customer codes',master.customers.length],['Reserved codes',master.reserved.length],['Brands',master.brands.length],['Usage','Load this workbook in the next month. Keep codes permanently; mark inactive instead of deleting.'],['Brand master','Import the updated buyer Brands sheet to include approved additions. Candidate brands are not silently added.'],['Protection','Customer Master and Reserved Codes and workbook structure are password-protected against accidental edits.']],[30,100]);
- // Preserve the established master password without protecting Brands (approved brand additions are editable).
- const C=XLSX.CFB,z=C.read(new Uint8Array(XLSX.write(w,{bookType:'xlsx',type:'array',cellStyles:true,compression:true})),{type:'array'}),enc=new TextEncoder(),dec=new TextDecoder();
- const idx=p=>z.FullPaths.findIndex(x=>x.endsWith('/'+p)),get=p=>{let i=idx(p);if(i<0)throw Error('Missing Excel part '+p);return dec.decode(z.FileIndex[i].content);},put=(p,v)=>{let b=enc.encode(v),i=idx(p);if(i<0)throw Error('Missing Excel part '+p);z.FileIndex[i].content=b;z.FileIndex[i].size=b.length;};
- for(let name of ['Customer Master','Reserved Codes']){let p='xl/worksheets/sheet'+(w.SheetNames.indexOf(name)+1)+'.xml',s=get(p);put(p,s.replace('</sheetData>','</sheetData><sheetProtection password="ABCC" sheet="1" objects="1" scenarios="1" insertRows="1" deleteRows="1" deleteColumns="1"/>'));}
- let p='xl/workbook.xml';put(p,get(p).replace(/(<bookViews\b|<sheets\b)/,'<workbookProtection workbookPassword="ABCC" lockStructure="1"/>$1'));
- return new Uint8Array(C.write(z,{type:'array',fileType:'zip',compression:true}));
-}
-
-$('sdbMasterDownload').onclick=()=>{
- try{
-  if(!masterSessionReady()||!reportMasterSession.downloaded)throw Error('Generate the Sales Database report before downloading the updated master.');
-  const bytes=masterPackage();saveBlob(STUDIO_MASTER_NAME,new Blob([bytes],{type:STUDIO_MASTER_MIME}));persist();
-  $('sdbReady').textContent='Updated master downloaded: '+master.customers.length+' customers / '+master.reserved.length+' reserved codes / '+master.brands.length+' brands. Retain the latest master for next month.';err('');
- }catch(e){err(e.message);}
-};
-if(typeof location==='undefined'||location.hash==='#sdb-test')window.HELSA_MASTER_TEST={masterPackage,masterReady,masterSessionReady,startReportMasterSession,importReportMasterFiles,session:()=>reportMasterSession};
-
 // Pure exporter hooks for local quality testing; not a separate user-facing workflow.
-if(typeof location==='undefined'||location.hash==='#sdb-test')window.HELSA_SDB_TEST={H,FORMULA_COLS,incoterm,unit,itemInfo,region,mergeMaster,planSales,creditPlan,buildWorkbook,makeRow,state,master:()=>master,review:()=>dbReview};
+if(typeof location==='undefined'||location.hash==='#sdb-test')window.HELSA_SDB_TEST={H,FORMULA_COLS,incoterm,unit,itemInfo,region,mergeMaster,planSales,creditPlan,buildWorkbook,makeRow,state,master:()=>master,review:()=>dbReview,installLiveMaster,collectUpdates,tracker:()=>tracker,shared:()=>published,mergeSharedTracker,historyRows,masterSessionReady,startReportMasterSession,session:()=>reportMasterSession,refreshLiveMaster,publishedStatus};
 })();
 
 })();
