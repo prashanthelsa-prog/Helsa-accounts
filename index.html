@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>helsa® Sales Reporting Studio · V2.8.18</title>
+<title>helsa® Sales Reporting Studio · V2.8.19</title>
 <meta name="description" content="Convert Tally and Excel sales data into the HELSA 20-column sales summary with missing-field review.">
 <style>
 :root{--ink:#1c2b36;--muted:#62737e;--navy:#243d50;--blue:#356784;--bg:#f3f6f7;--line:#dbe4e9;--surface:#fff;--red:#a82828;--redbg:#fee8e6;--amber:#895a00;--amberbg:#fff1ca;--green:#25684c;--greenbg:#e5f4eb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:7px;padding:10px 15px;font-weight:650;white-space:nowrap}button:disabled{cursor:not-allowed;opacity:.48}.primary{color:white;background:var(--navy)}.primary:hover:not(:disabled){background:#36576c}.secondary{background:white;color:var(--navy);border:1px solid #bfcdd6}.secondary:hover:not(:disabled){background:#edf3f5}.small{font-size:12px;padding:7px 10px}.header{background:var(--navy);color:#fff;padding:22px max(22px,calc((100vw - 1400px)/2));display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:30px;letter-spacing:-1.6px;font-weight:750;line-height:1}.brand-sub{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;margin-top:7px;color:#d8e8ee}.header-right{text-align:right}.header-right strong{display:block;font-size:17px}.header-right span{color:#cbdae2;font-size:12px}.wrap{max-width:1440px;margin:0 auto;padding:26px 24px 36px}.intro{display:flex;justify-content:space-between;gap:18px;align-items:flex-end;margin:0 0 18px}.intro h1{font-size:28px;font-weight:730;letter-spacing:-.7px;margin:0 0 3px}.intro p{margin:0;color:var(--muted)}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.card{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:20px;margin-bottom:16px;box-shadow:0 2px 8px #21384b08}.card h2{margin:0 0 12px;font-size:17px;font-weight:720}.upload-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}.drop{border:1.5px dashed #a7b8c2;border-radius:8px;padding:22px 15px;background:#fafcfd;text-align:center;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}.drop.drag{background:#e8f2f6;border-color:var(--blue)}.drop strong{font-size:16px}.drop span{color:var(--muted);font-size:12px}.fileinfo{font-size:12px;color:var(--muted);word-break:break-word}.settings{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:12px;color:var(--muted);font-weight:650}.field select,.field input,.toolbar input,.toolbar select{min-width:0;width:100%;height:36px;border:1px solid #cbd7de;background:white;border-radius:6px;padding:7px 9px;color:var(--ink)}.checkline{display:flex;gap:7px;align-items:flex-start;color:var(--muted);font-size:12px}.checkline input{margin-top:3px;accent-color:var(--navy)}details{border-top:1px solid var(--line);margin-top:16px;padding-top:13px}summary{cursor:pointer;font-weight:650;color:var(--navy)}.mapping-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:12px 0 0}.mapfield{font-size:12px;display:flex;flex-direction:column;gap:4px}.mapfield select{width:100%;height:33px;border:1px solid #cbd7de;border-radius:5px;padding:5px;background:white;color:var(--ink)}.mapfield small{color:var(--muted)}.notice{border-radius:7px;padding:10px 13px;margin:12px 0 0;color:var(--navy);background:#eaf2f6;font-size:13px}.notice.error{background:var(--redbg);color:var(--red)}.notice.warn{background:var(--amberbg);color:var(--amber)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:16px}.stat{background:#fff;border:1px solid var(--line);border-radius:9px;padding:15px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:27px;line-height:1.2;display:block;margin-top:5px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}.stat strong.red{color:var(--red)}.stat strong.green{color:var(--green)}.resultgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.review-box{border:1px solid var(--line);border-radius:8px;overflow:hidden}.review-title{display:flex;justify-content:space-between;align-items:center;font-weight:700;padding:10px 12px;background:#f6f8fa;border-bottom:1px solid var(--line)}.review-list{max-height:260px;overflow:auto}.review-line{display:flex;justify-content:space-between;gap:8px;padding:8px 12px;border-bottom:1px solid #eef2f4;font-size:12px}.review-line:last-child{border:0}.review-line strong{font-variant-numeric:tabular-nums}.review-line .reds{color:var(--red)}.event{padding:8px 12px;border-bottom:1px solid #edf1f3;font-size:12px}.event strong{color:var(--amber);font-weight:650}.muted{color:var(--muted)}.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px}.swatch{display:inline-block;width:13px;height:13px;border:1px solid #d1d7da;border-radius:3px;vertical-align:-2px;margin-right:4px}.swatch.r{background:var(--redbg)}.swatch.a{background:var(--amberbg)}.swatch.g{background:var(--greenbg)}.tablehead{display:flex;justify-content:space-between;align-items:flex-start;gap:13px;margin-bottom:14px}.tablehead h2{margin:0}.tablehead p{margin:3px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.toolbar input{width:250px}.toolbar select{width:155px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:7px;max-height:480px}table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap;font-size:12px}th{position:sticky;top:0;background:var(--navy);color:white;z-index:2;padding:9px 9px;text-align:left;font-weight:650;border-right:1px solid #466075}td{padding:7px 9px;border-bottom:1px solid #e6ebee;border-right:1px solid #eef1f3;font-variant-numeric:tabular-nums}tr:nth-child(even) td{background:#f8fafb}td.missing{background:var(--redbg)!important;color:var(--red)}td.na{color:var(--muted)}td.num{text-align:right}.sticky{position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 var(--line)}th.sticky{z-index:3;background:var(--navy)}.pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:12px;color:var(--muted)}footer{max-width:1440px;margin:0 auto;padding:0 24px 22px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}.hidden{display:none!important}@media(max-width:850px){.upload-grid,.resultgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.intro,.tablehead{align-items:flex-start;flex-direction:column}.header{padding:18px}.header-right strong{font-size:15px}.wrap{padding:18px 12px}.card{padding:15px}.toolbar input{width:170px}.toolbar select{width:132px}.intro h1{font-size:23px}}@media(max-width:390px){.settings{grid-template-columns:1fr}.stat strong{font-size:21px}.header-right span{display:none}button{white-space:normal}}
@@ -142,6 +142,35 @@
 .ledger-alert-panel th,.ledger-alert-panel td{padding:9px 11px;vertical-align:top;text-align:left}
 .ledger-alert-panel td.ledger-value{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ledger-alert-panel .ledger-warning{color:#8e310b;font-weight:700}
+/* V2.8.19: isolated comparison dashboard styles. */
+#growthPanel{margin:14px 0;padding:18px;border:1px solid #cbd5e1;border-radius:12px;background:#fff}
+#growthPanel .growth-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#growthPanel .growth-head h3{font-size:18px;margin:0 0 4px;color:var(--navy)}
+#growthPanel .growth-head p{margin:0 0 12px;color:var(--muted)}
+#growthPanel .growth-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;align-items:end;background:#f4f7f9;padding:12px;border-radius:8px}
+#growthPanel .growth-controls label{display:grid;gap:4px;font-weight:600;font-size:12px;color:var(--muted);min-width:0}
+#growthPanel .growth-controls select{width:100%;min-width:0;background:#fff;color:var(--ink);font-weight:500}
+#growthPanel .growth-file{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#growthPanel .hidden{display:none!important}
+#growthPanel .growth-note{font-size:12px;color:var(--muted);margin:9px 0;overflow-wrap:anywhere}
+#growthPanel .growth-error{color:var(--red);font-weight:600;margin:8px 0;white-space:pre-wrap}
+#growthPanel .growth-error:empty{display:none}
+#growthPanel .growth-kpis{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin:12px 0}
+#growthPanel .growth-coverage{font-size:12px;padding:8px 10px;border-radius:6px;background:#eef4f7;color:var(--navy);margin:10px 0}
+#growthPanel .growth-coverage:empty{display:none}
+#growthPanel .growth-coverage.warn{background:var(--amberbg);color:var(--amber)}
+#growthPanel .growth-table{overflow:auto;max-height:510px}
+#growthPanel table{min-width:760px;width:100%;border-collapse:collapse}
+#growthPanel th,#growthPanel td{padding:10px 11px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+#growthPanel th:first-child,#growthPanel td:first-child{text-align:left;white-space:normal;min-width:155px;max-width:350px;overflow-wrap:anywhere}
+#growthPanel th:last-child,#growthPanel td:last-child{text-align:left;white-space:normal;min-width:120px}
+#growthPanel th{background:#edf3f5;color:var(--navy);position:sticky;top:0;z-index:1}
+#growthPanel tr.growth-total td{font-weight:750;background:#f1f6f8;border-top:1px solid #c3d0d8}
+#growthPanel .growth-up{color:var(--green);font-weight:700}
+#growthPanel .growth-down{color:var(--red);font-weight:700}
+#growthPanel .growth-bar{display:inline-block;vertical-align:middle;margin-right:6px;height:7px;border-radius:3px;background:var(--green);max-width:48px}
+#growthPanel .growth-bar.growth-down{background:var(--red)}
+#growthPanel .pagination{margin-top:8px}
 </style>
 <!-- Pinned browser-only Excel reader/writer. For offline use, replace this URL with a locally hosted copy of the same bundle. -->
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js" integrity="sha384-OUW9euuUyxyHcAhTqbhI+Iyb8LMssXt/cpz0yXhs9UWG2/R/uaWdakx/4cfww7Vb" crossorigin="anonymous"></script>
@@ -150,7 +179,7 @@
 <body>
 <header class="header"><div class="brand-lockup"><img id="brandLogo" alt="helsa® Fashion Shaping"><div><div class="brand-company">HELSA ICON INDIA PVT LTD</div><div class="brand-sub">Sales reporting</div></div></div><div class="header-right"><strong>Sales Data Converter</strong><span>AI &amp; Digital Transformation Department</span></div></header>
 <main class="wrap">
-<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.18</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
+<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.19</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
 
 <nav id="studioNav" class="studio-nav" aria-label="Sales reporting views"><button type="button" id="viewImport" class="studio-tab active" aria-pressed="true"><span>Import &amp; select</span><small>Sales Register and ledgers</small></button><button type="button" id="viewReview" class="studio-tab" disabled aria-pressed="false"><span>Review sales data</span><small id="viewReviewCount">Check compulsory fields</small></button><button type="button" id="viewDashboard" class="studio-tab" disabled aria-pressed="false"><span>Management dashboard</span><small>Sales and business insights</small></button></nav><div id="studioNotice" class="notice hidden" role="status" aria-live="polite"></div><div class="workflow hidden" aria-label="Work steps">
 <section id="step1"><strong>Step 1 · Upload Tally</strong><small>Choose the Sales Register Excel. Upload credit notes if available.</small><div class="workflow-status" id="step1Status">Start here</div></section>
@@ -169,6 +198,28 @@
 <div class="dash-controls"><label>Sales type<select id="dashType"></select></label><label>Invoice currency<select id="dashCurrency"></select></label><label>Billed customer<select id="dashParty"></select></label><label>Buyer / brand<select id="dashBuyer"></select></label><button id="dashReset" class="secondary" type="button">Reset filters</button></div>
 <div class="dash-kpis" id="dashKPIs"></div>
 <section id="dashLedgerAlerts" class="dash-panel ledger-alert-panel" aria-live="polite" aria-label="Product and sales ledger checks"></section><div class="qty-chart-control"><label>Charts and rankings<select id="dashQtyMetric"></select></label><span class="muted">Sales and invoiced quantity are shown together. Select a unit to rank by quantity.</span></div><div class="actions"><button id="openSalesDrill" class="primary" type="button">Explore sales dashboards</button></div>
+<section id="growthPanel" class="dash-panel" aria-labelledby="growthTitle">
+<div class="growth-head"><div><h3 id="growthTitle">Sales growth &amp; percentage comparison</h3><p>Compare two calendar years, matching year-to-date periods or any two months, by product segment or another business dimension.</p></div><button id="growthExport" class="secondary" type="button" disabled>Download comparison Excel</button></div>
+<div class="growth-controls">
+<label>Data source<select id="growthSource"><option value="current">Current converted sales</option><option value="history">Historical Sales Database Excel</option></select></label>
+<div id="growthHistoryTools" class="growth-file hidden"><button id="growthUpload" class="secondary" type="button">Upload history Excel</button><input id="growthFile" type="file" accept=".xlsx,.xls,.xlsm" multiple hidden><button id="growthClear" class="secondary small" type="button" disabled>Clear history</button></div>
+<label>Comparison<select id="growthMode"><option value="year">Year-wise</option><option value="month">Month-wise</option></select></label>
+<label>Base period<select id="growthBase"></select></label>
+<label>Comparison period<select id="growthTarget"></select></label>
+<label id="growthFromLabel">From month<select id="growthFrom"></select></label>
+<label id="growthToLabel">Through month<select id="growthTo"></select></label>
+<label>Group by<select id="growthGroup"></select></label>
+<label>Product segment<select id="growthSegment"></select></label>
+<label id="growthCurrencyLabel" class="hidden">LOC currency<select id="growthCurrency"></select></label>
+<label>Measure<select id="growthMetric"></select></label>
+</div>
+<p id="growthSourceInfo" class="growth-note" aria-live="polite"></p><p id="growthError" class="growth-error" role="alert"></p>
+<div id="growthKPIs" class="dash-kpis growth-kpis"></div>
+<div id="growthCoverage" class="growth-coverage" aria-live="polite"></div>
+<div class="tablewrap growth-table"><table id="growthTable"><thead></thead><tbody></tbody></table></div>
+<div class="pagination" id="growthPager"><span id="growthPage"></span><div class="actions"><button id="growthPrev" class="secondary small" type="button">Previous</button><button id="growthNext" class="secondary small" type="button">Next</button></div></div>
+<p class="growth-note">Growth = (comparison − base) ÷ base × 100. A zero base yields no percentage; negative bases and incomplete periods/measurements are not assigned a growth percentage. Quantities are compared only within the same recorded unit.</p>
+</section>
 <div class="dash-panel dash-trend-panel"><h3><button class="dash-open" type="button" data-drill="dashTrend">Sales trend <span aria-hidden="true">›</span></button></h3><p>Invoiced sales before GST, P&amp;F and credit notes</p><div id="dashTrend"></div></div>
 <div class="dash-grid dash-main-grid">
 <div class="dash-panel"><h3><button class="dash-open" type="button" data-drill="dashCustomers">Leading billed customers <span aria-hidden="true">›</span></button></h3><p>Ranked by known sales value</p><div id="dashCustomers"></div></div>
@@ -1035,7 +1086,259 @@ function drawTrend(root,trend,click=null,metric=dashboardMetric){
  outer.append(bars);root.append(outer,dEl('p','dash-more',(trend.kind==='Day'?'Daily':trend.kind==='Week'?'Weekly':'Monthly')+' periods with matching invoices. Bars show '+(metric==='sales'?'sales value (INR)':'quantity in '+metric)+'.'+(trend.rows.some(x=>x.known<x.rows)?' * Partial sales value; see validation.':'')));
 }
 function drawQuality(root,m){root.replaceChildren();if(!m.records.length){dEmpty(root);return;}let v=dEl('div','notice');v.append(dEl('strong','','Data validation'),dEl('p','','Sales item records: '+m.records.length),dEl('p','','Records with available sales value: '+m.sales.known+' / '+m.records.length),dEl('p','','Records with available quantity: '+m.qty.known+' / '+m.records.length));root.append(v);if(m.critical.length){const warn=issueBtn(dEl('button','dash-warning',m.critical.length+' unresolved issue(s) in the full conversion. Review import warnings ›'),'Review import warnings',()=>openStudioValidation());root.append(warn);}if(!m.missing.length){root.append(dEl('p','dash-good','No required fields missing for this selection.'));return;}for(let x of m.missing.slice(0,8)){let row=issueBtn(dEl('button','dash-rank-row'),'Review '+x.value+' affected lines: '+x.label,()=>openMissingIssue(E.KEY[E.HEADERS.indexOf(x.label)],m.records)),head=dEl('div','dash-rank-head');head.append(dEl('span','',x.label),dEl('strong','dash-rank-number',x.value+' records ›'));let track=dEl('div','dash-track'),fill=dEl('div','dash-fill negative');fill.style.width=(100*x.value/m.records.length)+'%';track.append(fill);row.append(head,track);root.append(row);}if(m.missing.length>8)root.append(dEl('p','dash-more','Additional missing fields are listed in the validation section.'));}
-function renderDashboard(reset=false){if(!state.result)return;if(reset)makeDashOptions();const m=dashboardModel(state.result,dashFilters);m.credit=creditFor(m);m.exclusionCount=excludedRecords().length;state.dashboard=m;dashboardMetric=setQtyMetricSelect($('dashQtyMetric'),m.records,dashboardMetric);renderCreditPanel();$('dashPeriod').textContent=E.dateText(m.period.from)+' – '+E.dateText(m.period.to)+(m.exclusionCount?' | Reporting exclusions exist – see validation':'');$('dashPDF').disabled=!m.records.length||(m.critical.length>0&&!$('ackIssues').checked);$('emailReports').disabled=$('dashPDF').disabled;$('dashExcel').disabled=$('dashPDF').disabled;$('netSalesExport').disabled=!state.result.records.length||(state.result.critical.length>0&&!$('ackIssues').checked);let k=$('dashKPIs');k.replaceChildren();dKpi(k,'Sales before credit notes (excl. GST)',money(m.sales.value),availabilityNote(m.sales));if(m.credit.available){dKpi(k,m.exclusionCount?'Credit notes (register reference)':'Verified credit notes (excl. GST)',money(m.credit.deduction),m.credit.covered?'Register period verified':'Coverage not verified');dKpi(k,m.credit.complete?'Net sales after credit notes':'Sales after verified credits (provisional)',money(m.credit.complete?m.credit.net:m.credit.provisional),m.credit.status);}dKpi(k,'Unique invoices',numberFmt(m.invoices),'');dKpi(k,'GST (INR)',money(m.gst.value),availabilityNote(m.gst));const pf=calcMetric(m.records,'pf');dKpi(k,'P&F (INR)',money(pf.value),availabilityNote(pf));dKpi(k,'Average sales per invoice',money(m.avg),E.finite(m.avg)?'Before credit notes':'Not calculated when sales values are missing');dKpi(k,'USD invoiced value',E.finite(m.usd.value)?'US$ '+m.usd.value.toLocaleString('en-US',{maximumFractionDigits:3}):'N/A',m.usd.total?availabilityNote(m.usd):'No USD invoices');dQtyKpi(k,m.quantities);dKpi(k,'Distinct articles / items',numberFmt(m.articleCount),'Recorded codes / OT item names');const ledgerNames=new Map(E.ledgerChoices(state.sheets[state.selectedSheet].rows,state.header,state.mapping,state.mode));const ledgerLabel=r=>r.ledgerKeys?.length?r.ledgerKeys.map(x=>ledgerNames.get(x)||x).sort().join(' + '):'Not recorded';m.ledger=aggregate(m.records,ledgerLabel);drawRank($('dashLedgers'),m.ledger,8,label=>openSalesDrill('dashLedgers',label));drawTrend($('dashTrend'),m.trend,label=>openSalesDrill('dashTrend',label));for(let [id,g,n] of [['dashCustomers',m.party,7],['dashCurrencies',m.currency,3],['dashBuyers',m.buyer,6],['dashArticles',m.articles,6],['dashDestinations',m.place,6],['dashDelivery',m.mode,6]])drawRank($(id),g,n,label=>openSalesDrill(id,label));drawQuality($('dashQuality'),m);drawLedgerAlerts($('dashLedgerAlerts'),m);let insight=$('dashInsights');insight.replaceChildren();const ownerObservations=m.observations.filter(o=>!['Data completion','Source reconciliation'].includes(o.title));if(!ownerObservations.length)dEmpty(insight);else for(let o of ownerObservations){let box=dEl('div','dash-insight');box.append(dEl('strong','',o.title),dEl('p','',o.detail));insight.append(box);}}
+// V2.8.19 ADD-ON: read-only comparisons. No writes to converter, review, credit, master or existing export state.
+const growthComparison=(()=>{
+ const $g=id=>$('growth'+id), monthNames=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ const segments=['AF - Sleeveheads','CP - Chest pieces','IL - Interlinings','OT - Others','SP - Shoulderpads'];
+ const not='Unclassified', all='__all__', pageSize=25;
+ let model=null, history=[], historyNames=[], historyCoverage=new Set(), historyBasis='', page=0, report=null, busy=false;
+ const text=x=>String(x??'').trim(), norm=x=>E.norm(x), isNum=E.finite;
+ const monthKey=(y,m)=>String(y)+'-'+String(m).padStart(2,'0');
+ const monthLabel=k=>monthNames[Number(k.slice(5))-1]+' '+k.slice(0,4);
+ const monthsBetween=(from,to)=>{const out=[];if(!from||!to||from>to)return out;let y=+from.slice(0,4),m=+from.slice(5);for(let i=0;i<1200;i++){let k=monthKey(y,m);if(k>to)break;out.push(k);if(++m===13){m=1;y++;}}return out;};
+ function fullMonths(from,to){if(!from||!to||from>to)return [];return monthsBetween(from.slice(0,7),to.slice(0,7)).filter(k=>{
+  const y=+k.slice(0,4),m=+k.slice(5),last=new Date(Date.UTC(y,m,0)).getUTCDate();
+  return from<=k+'-01'&&to>=k+'-'+String(last).padStart(2,'0');
+ });}
+ function normalizeSegment(x){
+  const a=norm(x);
+  if(!a||['na','n a','not recorded','unknown','unclassified'].includes(a))return not;
+  if(/^(af\b|sleeve\s*heads?\b)/.test(a))return segments[0];
+  if(/^(cp\b|chest\s*pieces?\b)/.test(a))return segments[1];
+  if(/^(il\b|inter\s*linn?ings?\b)/.test(a))return segments[2];
+  if(/^(ot\b|others?\b|arm\s*hole\s*tapes?\b)/.test(a))return segments[3];
+  if(/^(sp\b|shoulder\s*pads?\b)/.test(a))return segments[4];
+  return text(x);
+ }
+ function currentSegment(r){
+  const family=sourceProductFamily(r);if(family)return normalizeSegment(family);
+  let identity=[];try{identity=JSON.parse(r.originalIdentity||'[]');}catch(_){}
+  const raw=[r.sourceItemName,r.description,r.values.article,identity[3],...(Array.isArray(identity[4])?identity[4]:[])].join(' ');
+  if(/\barm\s*hole\s*tapes?\b/i.test(raw))return segments[3];
+  if(/\b(?:AF\s*[-#]|sleeve\s*heads?)\b/i.test(raw))return segments[0];
+  if(/\b(?:CP\s*[-#]|chest\s*pieces?)\b/i.test(raw))return segments[1];
+  if(/\b(?:H\s*471|S9303)\b|\b(?:IL\s*-\s*interlin|interlin+ings?)\b/i.test(raw))return segments[2];
+  if(/\b(?:SP\s*-\s*shoulder|shoulder\s*pads?|S+P\s*#)/i.test(raw))return segments[4];
+  if(/\bOT\s*-\s*others?/i.test(raw))return segments[3];
+  return not;
+ }
+ function productFamily(segment,product){return segment===segments[3]&&/\barm\s*hole\s*tapes?\b/i.test(product)?'Arm Hole Tape':segment;}
+ function unit(v){
+  const u=norm(v).replace(/ /g,'');if(!u||['na','unknown','unclassified','notrecorded','uomnotrecorded','unrecorded'].includes(u))return '';
+  return ({prs:'pair',pair:'pair',pairs:'pair',mtr:'m',mtrs:'m',mts:'m',meter:'m',meters:'m',metre:'m',metres:'m',kgs:'kg',kg:'kg',pcs:'pcs',pc:'pcs',pieces:'pcs',piece:'pcs',nos:'nos',no:'nos',numbers:'nos',number:'nos',yds:'yd',yards:'yd'})[u]||text(v).toLowerCase();
+ }
+ function currentRows(m){
+  if(!m)return [];
+  const names=new Map(E.ledgerChoices(state.sheets[state.selectedSheet].rows,state.header,state.mapping,state.mode));
+  return m.records.filter(r=>isNum(r.values.date)).map(r=>{
+   const v=r.values,segment=currentSegment(r),description=[r.sourceItemName,v.article].join(' ');
+   return {month:dateISO(v.date).slice(0,7),segment,family:productFamily(segment,description),article:cleanLabel(v.article),customer:cleanLabel(v.party),buyer:cleanLabel(v.buyer),country:cleanLabel(v.country),destination:cleanLabel(v.place),type:cleanLabel(v.salesType),ledger:r.ledgerKeys?.length?r.ledgerKeys.map(k=>names.get(k)||k).sort().join(' + '):'Not recorded',currency:'INR',amount:isNum(v.amount)?v.amount:null,qty:isNum(v.qty)?v.qty:null,unit:unit(v.uom)};
+  });
+ }
+ const fields={year:['year'],month:['month'],segment:['product segment','product category'],article:['product code','article no','article number'],description:['product loc description','product description'],customer:['customer loc name','customer en name','customer name','party name'],buyer:['brand','buyer'],country:['invoiced country','country'],salesman:['salesman','salesperson'],entity:['legal entity'],amount:['value in loc','sales loc','sales value loc'],currency:['loc currency','currency'],qty:['volume','quantity','qty'],unit:['volume unit','uom','unit']};
+ function locate(rows){
+  for(let i=0;i<Math.min(rows.length,40);i++){
+   const h=(rows[i]||[]).map(norm),map={};for(const [k,aliases] of Object.entries(fields))map[k]=h.findIndex(v=>aliases.includes(v));
+   if(['year','month','segment','amount','currency','qty','unit'].every(k=>map[k]>=0))return {at:i,map};
+  }return null;
+ }
+ function readHistoryBook(wb,name){
+  const matches=[];
+  for(const sheet of wb.SheetNames){let rows=XLSX.utils.sheet_to_json(wb.Sheets[sheet],{header:1,raw:true,defval:null,blankrows:false}),hit=locate(rows);if(hit)matches.push({sheet,rows,...hit});}
+  const named=matches.filter(x=>norm(x.sheet)==='sales database');
+  const src=named.length===1?named[0]:matches.length===1?matches[0]:null;
+  if(!src)throw Error(name+': '+(matches.length?'multiple matching data sheets; keep one Sales Database sheet.':'no Sales Database sheet with Year, Month, Product Segment, Volume, Volume Unit, Value in LOC and LOC Currency.'));
+  const {rows,map,at}=src,out=[];
+  for(let i=at+1;i<rows.length;i++){
+   const a=rows[i],get=k=>map[k]>=0?a[map[k]]:null;
+   if(!Object.keys(map).some(k=>text(get(k))))continue;
+   const y=Number(get('year'));let m=Number(get('month'));
+   if(!Number.isInteger(m)||m<1||m>12)m=monthNames.findIndex(n=>norm(get('month')).startsWith(n.toLowerCase()))+1;
+   if(!Number.isInteger(y)||y<1900||y>2199||!Number.isInteger(m)||m<1||m>12){
+    if(/^(grand total|total|subtotal)$/i.test(text(get('year')))&&!text(get('month')))continue;
+    throw Error(name+' · '+src.sheet+' row '+(i+1)+': invalid year or month. Remove non-data rows or correct the source.');
+   }
+   let c=text(get('currency')).toUpperCase();if(c==='₹'||c==='RS'||c==='RS.')c='INR';
+   if(!c)throw Error(name+' · '+src.sheet+' row '+(i+1)+': LOC Currency is missing.');
+   const segment=normalizeSegment(get('segment')),article=cleanLabel(get('article')),description=text(get('description'));
+   out.push({month:monthKey(y,m),segment,family:productFamily(segment,article+' '+description),article,customer:cleanLabel(get('customer')),buyer:cleanLabel(get('buyer')),country:cleanLabel(get('country')),salesman:cleanLabel(get('salesman')),entity:cleanLabel(get('entity')),currency:c,amount:E.number(get('amount')),qty:E.number(get('qty')),unit:unit(get('unit'))});
+  }
+  if(!out.length)throw Error(name+': the Sales Database sheet has no dated sales data.');
+  const rules=wb.SheetNames.find(x=>norm(x)==='import rules');
+  let basis='As supplied (credit treatment not verified)',coverage=new Set(out.map(r=>r.month)),scope=new Set(coverage);
+  if(rules){
+   const rr=XLSX.utils.sheet_to_json(wb.Sheets[rules],{header:1,raw:true,defval:null});
+   const mode=text(rr.find(r=>norm(r[0])==='mode')?.[1]);
+   if(/before credit/i.test(mode))basis='Sales before credit notes';
+   else if(/less reviewed credit|after credit|net sales/i.test(mode))basis='Sales less reviewed credit allocations';
+   const dates=text(rr.find(r=>norm(r[0])==='selected dates')?.[1]).match(/(\d{4}-\d{2}-\d{2})\s+to\s+(\d{4}-\d{2}-\d{2})/i);
+   if(dates&&dates[1]<=dates[2]){
+    coverage=new Set(fullMonths(dates[1],dates[2]));
+    scope=new Set(monthsBetween(dates[1].slice(0,7),dates[2].slice(0,7)));
+    for(const r of out)if(!scope.has(r.month))throw Error(name+': data falls outside the selected-date metadata.');
+   }
+  }
+  return {rows:out,coverage,scope,basis};
+ }
+ function combineHistory(parts){
+  const seen=new Set(),complete=new Set(),rows=[],bases=new Set();
+  for(const p of parts){
+   for(const k of p.scope){if(seen.has(k))throw Error('Overlapping month '+monthLabel(k)+' in the uploaded workbooks. Use one consolidated workbook or non-overlapping periods to avoid double counting.');seen.add(k);}
+   for(const k of p.coverage)complete.add(k);
+   bases.add(p.basis);rows.push(...p.rows);
+  }
+  if(bases.has('Sales before credit notes')&&bases.has('Sales less reviewed credit allocations'))throw Error('The files mix sales before and after credit notes. Use the same reporting basis.');
+  return {rows,coverage:complete,basis:bases.size===1?[...bases][0]:'As supplied (mixed or unverified credit treatment)'};
+ }
+ function periodData(rows,keys,coverage){
+  const selected=new Set(keys);
+  return {rows:rows.filter(r=>selected.has(r.month)),covered:keys.filter(k=>coverage.has(k)).length,total:keys.length,missing:keys.filter(k=>!coverage.has(k))};
+ }
+ function groupRows(rows,field,metric){
+  const map=new Map();
+  for(const r of rows){
+   const label=cleanLabel(r[field]),key=label.toUpperCase();
+   let g=map.get(key);if(!g){g={label,sum:0,known:0,count:0};map.set(key,g);}
+   if(metric!=='sales'&&r.unit!==metric)continue;
+   g.count++;const v=metric==='sales'?r.amount:r.qty;
+   if(isNum(v)){g.sum+=v;g.known++;}
+  }return map;
+ }
+ function measure(g,period){
+  if(!g||!g.count)return period.covered===period.total&&period.total>0?{value:0,complete:true}:{value:null,complete:false};
+  return {value:g.known?g.sum:null,complete:g.known===g.count&&period.covered===period.total};
+ }
+ function compare(a,b){
+  if(!a.complete||!b.complete||!isNum(a.value)||!isNum(b.value))return {difference:null,pct:null,status:'Incomplete data / period'};
+  const difference=b.value-a.value;
+  if(a.value<0)return {difference,pct:null,status:'Negative base'};
+  if(a.value===0)return {difference,pct:null,status:b.value===0?'Both zero':b.value>0?'New / zero base':'Zero base'};
+  return {difference,pct:difference/a.value,status:''};
+ }
+ function calculate(a,b,group,metric){
+  const ga=groupRows(a.rows,group,metric),gb=groupRows(b.rows,group,metric),result=[];
+  for(const key of new Set([...ga.keys(),...gb.keys()])){
+   const x=ga.get(key),y=gb.get(key);
+   if(metric!=='sales'&&!(x?.count||y?.count))continue;
+   const base=measure(x,a),target=measure(y,b);
+   result.push({label:x?.label||y.label,base,target,...compare(base,target)});
+  }
+  result.sort((x,y)=>(y.target.value??-Infinity)-(x.target.value??-Infinity)||x.label.localeCompare(y.label));
+  const tot=rows=>{let g={sum:0,count:0,known:0};for(const r of rows){if(metric!=='sales'&&r.unit!==metric)continue;g.count++;const v=metric==='sales'?r.amount:r.qty;if(isNum(v)){g.known++;g.sum+=v;}}return g;};
+  const base=measure(tot(a.rows),a),target=measure(tot(b.rows),b);
+  return {rows:result,total:{label:'Total',base,target,...compare(base,target)}};
+ }
+ function opts(id,items,preferred){
+  const el=$g(id),old=preferred??el.value;
+  el.replaceChildren();for(const [v,label] of items){let o=dEl('option','',label);o.value=v;el.append(o);}
+  if(items.some(([v])=>v===old))el.value=old;
+ }
+ const groupOptsCurrent=[['segment','Product segment'],['family','Product category (Arm Hole Tape separately)'],['article','Article / item'],['customer','Billed customer'],['buyer','Buyer / brand'],['country','Country'],['destination','Destination'],['type','Sales type'],['ledger','Sales ledger']];
+ const groupOptsHistory=[['segment','Product segment'],['family','Product category (Arm Hole Tape separately)'],['article','Product code'],['customer','Customer'],['buyer','Brand'],['country','Invoiced country'],['salesman','Salesman'],['entity','Legal entity']];
+ function selectedKeys(value,mode,start,end){return mode==='month'?(value?[value]:[]):value?monthsBetween(monthKey(value,start),monthKey(value,end)):[];}
+ function showRow(tbody,row,metric,total=false){
+  const tr=tbody.insertRow();if(total)tr.className='growth-total';
+  const fmt=v=>isNum(v)?(metric==='sales'?v.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2}):qtyNumber(v)):'—';
+  const pct=isNum(row.pct)?(row.pct>0?'+':'')+(row.pct*100).toFixed(1)+'%':'—';
+  for(const [i,v] of [row.label,fmt(row.base.value)+(isNum(row.base.value)&&!row.base.complete?' *':''),fmt(row.target.value)+(isNum(row.target.value)&&!row.target.complete?' *':''),fmt(row.difference),pct,row.status||'Comparable'].entries()){
+   const cell=tr.insertCell();cell.textContent=v;
+   if((i===4&&isNum(row.pct))||(i===3&&isNum(row.difference))){
+    const n=i===4?row.pct:row.difference;if(n!==0)cell.className=n>0?'growth-up':'growth-down';
+    if(i===4&&n!==0){const bar=dEl('span','growth-bar'+(n<0?' growth-down':''));bar.style.width=Math.min(48,Math.abs(n)*48)+'px';cell.prepend(bar);}
+   }
+  }
+ }
+ function renderTable(){
+  const table=$g('Table'),head=table.tHead,body=table.tBodies[0];head.replaceChildren();body.replaceChildren();
+  $g('Pager').classList.toggle('hidden',!report);
+  if(!report)return;
+  const {rows,total,metric,baseLabel,targetLabel,currency}=report,unitLabel=metric==='sales'?currency:metric;
+  const h=head.insertRow();for(const v of [$g('Group').selectedOptions[0]?.textContent||'Group',baseLabel+' ('+unitLabel+')',targetLabel+' ('+unitLabel+')','Change ('+unitLabel+')','Change %','Status'])h.append(dEl('th','',v));
+  const max=Math.max(0,Math.ceil(rows.length/pageSize)-1);page=Math.min(max,page);
+  for(const row of rows.slice(page*pageSize,(page+1)*pageSize))showRow(body,row,metric);
+  showRow(body,total,metric,true);
+  $g('Page').textContent=rows.length?(page*pageSize+1)+'–'+Math.min(rows.length,(page+1)*pageSize)+' of '+rows.length+' groups':'0 groups';
+  $g('Prev').disabled=page===0;$g('Next').disabled=page>=max;
+ }
+ function render(resetPeriods=false){
+  const historical=$g('Source').value==='history',mode=$g('Mode').value;
+  $g('HistoryTools').classList.toggle('hidden',!historical);$g('CurrencyLabel').classList.toggle('hidden',!historical);
+  $g('FromLabel').classList.toggle('hidden',mode==='month');$g('ToLabel').classList.toggle('hidden',mode==='month');
+  const sourceRows=historical?history:currentRows(model);
+  const currencies=[...new Set(sourceRows.map(r=>r.currency))].sort();opts('Currency',currencies.map(c=>[c,c]),$g('Currency').value||'INR');
+  const cur=historical?$g('Currency').value:'INR',rows=sourceRows.filter(r=>r.currency===cur);
+  const currencyMonths=new Set(rows.map(r=>r.month)),allHistoryMonths=new Set(sourceRows.map(r=>r.month));
+  const observedCurrent=new Set((state.result?.records||model?.records||[]).filter(r=>isNum(r.values.date)).map(r=>dateISO(r.values.date).slice(0,7)));
+  const coverage=historical?new Set([...historyCoverage].filter(k=>currencyMonths.has(k)||!allHistoryMonths.has(k))):new Set(model?fullMonths(dateISO(model.period.from),dateISO(model.period.to)).filter(k=>observedCurrent.has(k)):[]);
+  const periods=[...new Set([...rows.map(r=>r.month),...coverage])].sort();
+  const years=[...new Set(periods.map(k=>k.slice(0,4)))];
+  const choices=(mode==='year'?years.map(y=>[y,y]):periods.map(k=>[k,monthLabel(k)])).reverse();
+  opts('Base',choices,resetPeriods?(choices[1]?.[0]||choices[0]?.[0]):undefined);
+  opts('Target',choices,resetPeriods?choices[0]?.[0]:undefined);
+  opts('Group',historical?groupOptsHistory:groupOptsCurrent);
+  opts('From',monthNames.map((n,i)=>[String(i+1),n]),$g('From').value||'1');
+  opts('To',monthNames.map((n,i)=>[String(i+1),n]),$g('To').value||'12');
+  const cats=[...new Set(rows.map(r=>r.segment))].sort();
+  opts('Segment',[[all,'All product segments'],...cats.map(s=>[s,s])]);
+  const scoped=rows.filter(r=>$g('Segment').value===all||r.segment===$g('Segment').value);
+  const units=[...new Set(scoped.map(r=>r.unit).filter(Boolean))].sort();
+  opts('Metric',[['sales','Sales value (LOC)'],...units.map(u=>[u,'Quantity ('+u+')'])]);
+  const metric=$g('Metric').value,from=+$g('From').value,to=+$g('To').value;
+  $g('SourceInfo').textContent=historical?(historyNames.length?historyNames.join(' · ')+' | '+historyBasis+' | '+rows.length.toLocaleString('en-IN')+' rows in '+cur+'. Historical data is independent of the filters above. Months with records are treated as supplied unless export date metadata identifies a partial month. Confirm that files cover the same sales scope and credit basis.':'Upload one multi-year HELSA Sales Database workbook, or several files covering distinct months. The existing conversion is not replaced.'):'Uses retained converted rows and current dashboard filters, before GST, P&F and credit notes. Only complete calendar months within the conversion dates with observed source records are treated as covered; product segment is determined from source item evidence, not assumed from generic ledgers.';
+  $g('Clear').disabled=busy||!history.length;
+  $g('KPIs').replaceChildren();$g('Coverage').textContent='';$g('Coverage').classList.remove('warn');report=null;$g('Export').disabled=true;
+  const baseKey=$g('Base').value,targetKey=$g('Target').value;
+  if(!choices.length||baseKey===targetKey||(mode==='year'&&from>to)){
+   $g('Coverage').textContent=!choices.length?'No comparison data.':baseKey===targetKey?'Select two different periods. Import additional history if only one period is available.':'From month must not be after Through month.';
+   $g('Coverage').classList.add('warn');renderTable();return;
+  }
+  const ak=selectedKeys(baseKey,mode,from,to),bk=selectedKeys(targetKey,mode,from,to);
+  const a=periodData(scoped,ak,coverage),b=periodData(scoped,bk,coverage);
+  const label=(key)=>mode==='month'?monthLabel(key):key+' '+monthNames[from-1]+'–'+monthNames[to-1];
+  const result=calculate(a,b,$g('Group').value,metric),baseLabel=label(baseKey),targetLabel=label(targetKey);
+  const incomplete=a.covered<a.total||b.covered<b.total;
+  const unclassified=a.rows.concat(b.rows).filter(r=>r.segment===not).length;
+  const unknown=a.rows.concat(b.rows).filter(r=>!r.unit).length;
+  const info=[baseLabel+': '+a.covered+'/'+a.total+' months covered; '+a.rows.length+' lines',targetLabel+': '+b.covered+'/'+b.total+' months covered; '+b.rows.length+' lines'];
+  if(incomplete)info.push('Incomplete coverage — percentage and difference withheld. Choose matching fully covered months. Missing/partial: '+[...a.missing,...b.missing].map(monthLabel).join(', '));
+  if(unclassified)info.push(unclassified+' lines have no verified product segment; shown as Unclassified.');
+  if(unknown&&metric!=='sales')info.push(unknown+' lines have no recorded UOM and are excluded from the selected-unit comparison.');
+  if(!historical&&model?.critical?.length)info.push(model.critical.length+' unresolved source issue(s); review validation before using results.');
+  if(!historical&&model?.exclusionCount)info.push(model.exclusionCount+' excluded line(s) in conversion.');
+  $g('Coverage').textContent=info.join(' | ');$g('Coverage').classList.toggle('warn',!!(incomplete||unclassified||unknown&&metric!=='sales'||(!historical&&model?.critical?.length)));
+  const k=$g('KPIs'),t=result.total,fmt=n=>!isNum(n)?'Unavailable':metric==='sales'?(cur==='INR'?money(n):cur+' '+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2})):qtyNumber(n)+' '+metric;
+  dKpi(k,baseLabel,fmt(t.base.value),t.base.complete?'':'Partial / unavailable');
+  dKpi(k,targetLabel,fmt(t.target.value),t.target.complete?'':'Partial / unavailable');
+  dKpi(k,'Percentage change',isNum(t.pct)?(t.pct>0?'+':'')+(t.pct*100).toFixed(1)+'%':'N/A',t.status||('Difference: '+fmt(t.difference)));
+  report={...result,baseLabel,targetLabel,metric,currency:cur,coverage:info.join(' | '),source:$g('SourceInfo').textContent,group:$g('Group').selectedOptions[0]?.textContent||'Group',segment:$g('Segment').selectedOptions[0]?.textContent||''};
+  $g('Export').disabled=!result.rows.length;renderTable();
+ }
+ function exportComparison(){
+  if(!report)return;
+  try{
+   const r=report,u=r.metric==='sales'?r.currency:r.metric;
+   const a=[['HELSA | Sales growth & percentage comparison'],['Source',r.source],['Coverage',r.coverage],['Group by',r.group],['Product segment',r.segment],['Measure',u],['Basis','Growth = (comparison − base) ÷ base. Blank percentage = zero/negative base or incomplete data.'],[],[r.group,r.baseLabel+' ('+u+')',r.targetLabel+' ('+u+')','Difference ('+u+')','Change %','Status'],...[...r.rows,r.total].map(x=>[x.label,x.base.value??'',x.target.value??'',x.difference??'',x.pct??'',(x.status||'Comparable')+(!x.base.complete||!x.target.complete?' | Partial values shown where known':'')])];
+   const ws=XLSX.utils.aoa_to_sheet(a);ws['!cols']=[{wch:42},{wch:28},{wch:28},{wch:22},{wch:15},{wch:46}];
+   for(let i=9;i<a.length;i++){for(const c of ['B','C','D']){const x=ws[c+(i+1)];if(x?.t==='n')x.z=r.metric==='sales'?'#,##0.00;[Red](#,##0.00)':'#,##0.######';}const x=ws['E'+(i+1)];if(x?.t==='n')x.z='0.0%;[Red](0.0%)';}
+   for(let j=0;j<6;j++){const cell=ws[XLSX.utils.encode_cell({r:8,c:j})];if(cell)cell.s={font:{bold:true,color:{rgb:'FFFFFF'}},fill:{patternType:'solid',fgColor:{rgb:'243D50'}},alignment:{wrapText:true}};}
+   ws['!autofilter']={ref:'A9:F'+(a.length-1)};const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'Growth Comparison');XLSX.writeFile(wb,'HELSA_Sales_Growth_Comparison.xlsx');
+  }catch(e){$g('Error').textContent='Comparison Excel could not be downloaded: '+e.message;}
+ }
+ async function upload(files){
+  if(!files?.length||busy)return;busy=true;$g('Upload').disabled=true;$g('Clear').disabled=true;$g('Error').textContent='';
+  try{
+   if(typeof XLSX==='undefined')throw Error('Excel reader is unavailable. Reload while connected to the internet.');
+   let parts=[];for(const f of files){if(f.size>30*1024*1024)throw Error(f.name+': maximum file size is 30 MB.');const wb=XLSX.read(await f.arrayBuffer(),{type:'array',cellDates:false});parts.push(readHistoryBook(wb,f.name));}
+   const combined=combineHistory(parts);history=combined.rows;historyCoverage=combined.coverage;historyBasis=combined.basis;historyNames=[...files].map(f=>f.name);page=0;render(true);
+  }catch(e){$g('Error').textContent=e.message;}finally{busy=false;$g('Upload').disabled=false;$g('Clear').disabled=!history.length;$g('File').value='';}
+ }
+ $g('Upload').onclick=()=>$g('File').click();$g('File').onchange=e=>upload([...e.target.files]);
+ $g('Clear').onclick=()=>{history=[];historyNames=[];historyCoverage.clear();historyBasis='';$g('Error').textContent='';page=0;render(true);};
+ for(const id of ['Source','Mode','Currency','Base','Target','From','To','Group','Segment','Metric'])$g(id).onchange=()=>{page=0;$g('Error').textContent='';render(['Source','Mode','Currency'].includes(id));};
+ $g('Prev').onclick=()=>{page--;renderTable();};$g('Next').onclick=()=>{page++;renderTable();};$g('Export').onclick=exportComparison;
+ return {refresh(m){const first=!model||model.period.from!==m.period.from||model.period.to!==m.period.to;model=m;try{render(first);}catch(e){$g('Error').textContent='Comparison unavailable: '+e.message;$g('Export').disabled=true;} }};
+})();
+function renderDashboard(reset=false){if(!state.result)return;if(reset)makeDashOptions();const m=dashboardModel(state.result,dashFilters);m.credit=creditFor(m);m.exclusionCount=excludedRecords().length;state.dashboard=m;dashboardMetric=setQtyMetricSelect($('dashQtyMetric'),m.records,dashboardMetric);renderCreditPanel();$('dashPeriod').textContent=E.dateText(m.period.from)+' – '+E.dateText(m.period.to)+(m.exclusionCount?' | Reporting exclusions exist – see validation':'');$('dashPDF').disabled=!m.records.length||(m.critical.length>0&&!$('ackIssues').checked);$('emailReports').disabled=$('dashPDF').disabled;$('dashExcel').disabled=$('dashPDF').disabled;$('netSalesExport').disabled=!state.result.records.length||(state.result.critical.length>0&&!$('ackIssues').checked);let k=$('dashKPIs');k.replaceChildren();dKpi(k,'Sales before credit notes (excl. GST)',money(m.sales.value),availabilityNote(m.sales));if(m.credit.available){dKpi(k,m.exclusionCount?'Credit notes (register reference)':'Verified credit notes (excl. GST)',money(m.credit.deduction),m.credit.covered?'Register period verified':'Coverage not verified');dKpi(k,m.credit.complete?'Net sales after credit notes':'Sales after verified credits (provisional)',money(m.credit.complete?m.credit.net:m.credit.provisional),m.credit.status);}dKpi(k,'Unique invoices',numberFmt(m.invoices),'');dKpi(k,'GST (INR)',money(m.gst.value),availabilityNote(m.gst));const pf=calcMetric(m.records,'pf');dKpi(k,'P&F (INR)',money(pf.value),availabilityNote(pf));dKpi(k,'Average sales per invoice',money(m.avg),E.finite(m.avg)?'Before credit notes':'Not calculated when sales values are missing');dKpi(k,'USD invoiced value',E.finite(m.usd.value)?'US$ '+m.usd.value.toLocaleString('en-US',{maximumFractionDigits:3}):'N/A',m.usd.total?availabilityNote(m.usd):'No USD invoices');dQtyKpi(k,m.quantities);dKpi(k,'Distinct articles / items',numberFmt(m.articleCount),'Recorded codes / OT item names');const ledgerNames=new Map(E.ledgerChoices(state.sheets[state.selectedSheet].rows,state.header,state.mapping,state.mode));const ledgerLabel=r=>r.ledgerKeys?.length?r.ledgerKeys.map(x=>ledgerNames.get(x)||x).sort().join(' + '):'Not recorded';m.ledger=aggregate(m.records,ledgerLabel);drawRank($('dashLedgers'),m.ledger,8,label=>openSalesDrill('dashLedgers',label));drawTrend($('dashTrend'),m.trend,label=>openSalesDrill('dashTrend',label));for(let [id,g,n] of [['dashCustomers',m.party,7],['dashCurrencies',m.currency,3],['dashBuyers',m.buyer,6],['dashArticles',m.articles,6],['dashDestinations',m.place,6],['dashDelivery',m.mode,6]])drawRank($(id),g,n,label=>openSalesDrill(id,label));drawQuality($('dashQuality'),m);drawLedgerAlerts($('dashLedgerAlerts'),m);let insight=$('dashInsights');insight.replaceChildren();const ownerObservations=m.observations.filter(o=>!['Data completion','Source reconciliation'].includes(o.title));if(!ownerObservations.length)dEmpty(insight);else for(let o of ownerObservations){let box=dEl('div','dash-insight');box.append(dEl('strong','',o.title),dEl('p','',o.detail));insight.append(box);}growthComparison.refresh(m);}
 // Deterministic PDF rendering: real text, vector charts, original logo. No screenshot or upload.
 function buildDashboardPDF(m,JS){if(!m.records.length)throw new Error('No records match the dashboard filters.');if(!JS)throw new Error('PDF engine could not load. Reload while connected to the internet.');
 const doc=new JS({orientation:'landscape',unit:'mm',format:'a4',compress:true});const W=297,H=210,margin=9,ink=[32,43,50],navy=[37,60,76],blue=[56,105,132],light=[236,241,243],line=[212,221,226],red=[169,40,40],gray=[94,110,121];const safe=x=>String(x??'').replace(/₹/g,'INR ').replace(/[–—]/g,'-').replace(/·/g,'|').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\x20-\x7E\n]/g,'?');
