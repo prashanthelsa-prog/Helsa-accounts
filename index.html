@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>helsa® Sales Reporting Studio · V2.8.20.3</title>
+<title>helsa® Sales Reporting Studio · V2.8.20.5</title>
 <meta name="description" content="Convert Tally and Excel sales data into the HELSA 20-column sales summary with missing-field review.">
 <style>
 :root{--ink:#1c2b36;--muted:#62737e;--navy:#243d50;--blue:#356784;--bg:#f3f6f7;--line:#dbe4e9;--surface:#fff;--red:#a82828;--redbg:#fee8e6;--amber:#895a00;--amberbg:#fff1ca;--green:#25684c;--greenbg:#e5f4eb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:7px;padding:10px 15px;font-weight:650;white-space:nowrap}button:disabled{cursor:not-allowed;opacity:.48}.primary{color:white;background:var(--navy)}.primary:hover:not(:disabled){background:#36576c}.secondary{background:white;color:var(--navy);border:1px solid #bfcdd6}.secondary:hover:not(:disabled){background:#edf3f5}.small{font-size:12px;padding:7px 10px}.header{background:var(--navy);color:#fff;padding:22px max(22px,calc((100vw - 1400px)/2));display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:30px;letter-spacing:-1.6px;font-weight:750;line-height:1}.brand-sub{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;margin-top:7px;color:#d8e8ee}.header-right{text-align:right}.header-right strong{display:block;font-size:17px}.header-right span{color:#cbdae2;font-size:12px}.wrap{max-width:1440px;margin:0 auto;padding:26px 24px 36px}.intro{display:flex;justify-content:space-between;gap:18px;align-items:flex-end;margin:0 0 18px}.intro h1{font-size:28px;font-weight:730;letter-spacing:-.7px;margin:0 0 3px}.intro p{margin:0;color:var(--muted)}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.card{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:20px;margin-bottom:16px;box-shadow:0 2px 8px #21384b08}.card h2{margin:0 0 12px;font-size:17px;font-weight:720}.upload-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}.drop{border:1.5px dashed #a7b8c2;border-radius:8px;padding:22px 15px;background:#fafcfd;text-align:center;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}.drop.drag{background:#e8f2f6;border-color:var(--blue)}.drop strong{font-size:16px}.drop span{color:var(--muted);font-size:12px}.fileinfo{font-size:12px;color:var(--muted);word-break:break-word}.settings{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:12px;color:var(--muted);font-weight:650}.field select,.field input,.toolbar input,.toolbar select{min-width:0;width:100%;height:36px;border:1px solid #cbd7de;background:white;border-radius:6px;padding:7px 9px;color:var(--ink)}.checkline{display:flex;gap:7px;align-items:flex-start;color:var(--muted);font-size:12px}.checkline input{margin-top:3px;accent-color:var(--navy)}details{border-top:1px solid var(--line);margin-top:16px;padding-top:13px}summary{cursor:pointer;font-weight:650;color:var(--navy)}.mapping-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:12px 0 0}.mapfield{font-size:12px;display:flex;flex-direction:column;gap:4px}.mapfield select{width:100%;height:33px;border:1px solid #cbd7de;border-radius:5px;padding:5px;background:white;color:var(--ink)}.mapfield small{color:var(--muted)}.notice{border-radius:7px;padding:10px 13px;margin:12px 0 0;color:var(--navy);background:#eaf2f6;font-size:13px}.notice.error{background:var(--redbg);color:var(--red)}.notice.warn{background:var(--amberbg);color:var(--amber)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:16px}.stat{background:#fff;border:1px solid var(--line);border-radius:9px;padding:15px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:27px;line-height:1.2;display:block;margin-top:5px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}.stat strong.red{color:var(--red)}.stat strong.green{color:var(--green)}.resultgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.review-box{border:1px solid var(--line);border-radius:8px;overflow:hidden}.review-title{display:flex;justify-content:space-between;align-items:center;font-weight:700;padding:10px 12px;background:#f6f8fa;border-bottom:1px solid var(--line)}.review-list{max-height:260px;overflow:auto}.review-line{display:flex;justify-content:space-between;gap:8px;padding:8px 12px;border-bottom:1px solid #eef2f4;font-size:12px}.review-line:last-child{border:0}.review-line strong{font-variant-numeric:tabular-nums}.review-line .reds{color:var(--red)}.event{padding:8px 12px;border-bottom:1px solid #edf1f3;font-size:12px}.event strong{color:var(--amber);font-weight:650}.muted{color:var(--muted)}.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px}.swatch{display:inline-block;width:13px;height:13px;border:1px solid #d1d7da;border-radius:3px;vertical-align:-2px;margin-right:4px}.swatch.r{background:var(--redbg)}.swatch.a{background:var(--amberbg)}.swatch.g{background:var(--greenbg)}.tablehead{display:flex;justify-content:space-between;align-items:flex-start;gap:13px;margin-bottom:14px}.tablehead h2{margin:0}.tablehead p{margin:3px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.toolbar input{width:250px}.toolbar select{width:155px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:7px;max-height:480px}table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap;font-size:12px}th{position:sticky;top:0;background:var(--navy);color:white;z-index:2;padding:9px 9px;text-align:left;font-weight:650;border-right:1px solid #466075}td{padding:7px 9px;border-bottom:1px solid #e6ebee;border-right:1px solid #eef1f3;font-variant-numeric:tabular-nums}tr:nth-child(even) td{background:#f8fafb}td.missing{background:var(--redbg)!important;color:var(--red)}td.na{color:var(--muted)}td.num{text-align:right}.sticky{position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 var(--line)}th.sticky{z-index:3;background:var(--navy)}.pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:12px;color:var(--muted)}footer{max-width:1440px;margin:0 auto;padding:0 24px 22px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}.hidden{display:none!important}@media(max-width:850px){.upload-grid,.resultgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.intro,.tablehead{align-items:flex-start;flex-direction:column}.header{padding:18px}.header-right strong{font-size:15px}.wrap{padding:18px 12px}.card{padding:15px}.toolbar input{width:170px}.toolbar select{width:132px}.intro h1{font-size:23px}}@media(max-width:390px){.settings{grid-template-columns:1fr}.stat strong{font-size:21px}.header-right span{display:none}button{white-space:normal}}
@@ -173,7 +173,7 @@
 #growthPanel .pagination{margin-top:8px}
 /* Customer-wise dual currency value */
 .customer-usd-value{font-weight:650;color:var(--blue);display:block;white-space:normal;overflow-wrap:anywhere}
-/* V2.8.20.3 — source-format forecast tab only. */
+/* V2.8.20.5 — source-format forecast tab only. */
 #managementDashboard>.fc-tabs{display:flex;gap:5px;border-bottom:1px solid #cbd5df;padding:0 0 8px;margin-bottom:14px;flex-wrap:wrap}
 .fc-tabs .fc-tab{background:#f4f6f7;color:#324657;border:1px solid #cbd5df;border-radius:6px;padding:9px 17px;font-weight:700;cursor:pointer}
 .fc-tabs .fc-tab[aria-selected="true"]{background:#243d50;color:white;border-color:#243d50}
@@ -214,6 +214,20 @@
 #fcPanel .fc-rule-grid select{min-width:0;width:100%;box-sizing:border-box}
 #fcPanel .fc-ledger-rules{border-top:1px solid #dce3e8;padding-top:9px;margin-top:12px}
 #fcPanel .fc-rule-actions{margin-top:10px}
+
+#fcPanel .fc-ic-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;align-items:end;margin:10px 0}
+#fcPanel .fc-ic-controls label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;min-width:0}
+#fcPanel .fc-ic-controls input,#fcPanel .fc-ic-controls select{width:100%;min-width:0;box-sizing:border-box}
+#fcPanel .fc-ic-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 12px;max-height:245px;overflow:auto;padding:8px;border:1px solid #d5dfe5;background:#fff;border-radius:5px}
+#fcPanel .fc-ic-list label{display:flex;align-items:center;gap:7px;min-width:0;margin:0;font-size:13px;padding:5px}
+#fcPanel .fc-ic-list label span{overflow-wrap:anywhere}
+#fcPanel .fc-ic-list input[type=checkbox]{width:16px;height:16px;min-width:16px;margin:0;accent-color:#243d50}
+
+#fcPanel .fc-ic-accounts{display:flex;flex-direction:column;gap:5px;padding:9px 10px;background:#edf3f6;border:1px solid #d5dfe5;border-radius:5px}
+#fcPanel .fc-ic-accounts label{display:flex;gap:8px;align-items:center;font-weight:600;font-size:13px;margin:0}
+#fcPanel .fc-ic-accounts input[type=checkbox]{width:16px;height:16px;min-width:16px;margin:0;accent-color:#243d50}
+
+#fcPanel .fc-ic-specific{margin-top:10px;padding-top:7px;border-top:1px solid #dce3e8}
 </style>
 <!-- Pinned browser-only Excel reader/writer. For offline use, replace this URL with a locally hosted copy of the same bundle. -->
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js" integrity="sha384-OUW9euuUyxyHcAhTqbhI+Iyb8LMssXt/cpz0yXhs9UWG2/R/uaWdakx/4cfww7Vb" crossorigin="anonymous"></script>
@@ -222,7 +236,7 @@
 <body>
 <header class="header"><div class="brand-lockup"><img id="brandLogo" alt="helsa® Fashion Shaping"><div><div class="brand-company">HELSA ICON INDIA PVT LTD</div><div class="brand-sub">Sales reporting</div></div></div><div class="header-right"><strong>Sales Data Converter</strong><span>AI &amp; Digital Transformation Department</span></div></header>
 <main class="wrap">
-<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.20.3</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
+<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.20.5</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
 
 <nav id="studioNav" class="studio-nav" aria-label="Sales reporting views"><button type="button" id="viewImport" class="studio-tab active" aria-pressed="true"><span>Import &amp; select</span><small>Sales Register and ledgers</small></button><button type="button" id="viewReview" class="studio-tab" disabled aria-pressed="false"><span>Review sales data</span><small id="viewReviewCount">Check compulsory fields</small></button><button type="button" id="viewDashboard" class="studio-tab" disabled aria-pressed="false"><span>Management dashboard</span><small>Sales and business insights</small></button></nav><div id="studioNotice" class="notice hidden" role="status" aria-live="polite"></div><div class="workflow hidden" aria-label="Work steps">
 <section id="step1"><strong>Step 1 · Upload Tally</strong><small>Choose the Sales Register Excel. Upload credit notes if available.</small><div class="workflow-status" id="step1Status">Start here</div></section>
@@ -253,9 +267,22 @@
   </div>
   <details id="fcRules" class="fc-rules">
     <summary>Category rules — edit mapping</summary>
-    <p class="fc-help">Choose which report row receives each source category. Ledger overrides take precedence. Conflicting ledger allocations follow the mixed-ledger rule. Excluded and unclassified lines do not enter TOTAL.</p>
+    <p class="fc-help">Dedicated accounts and explicit ledger overrides take precedence; product descriptions are cross-checked. InterCo is assigned to IC Sales by default, not by product. Generic accounts use the product description; mixed non-IC accounts follow the selected rule. Mixed IC/non-IC allocations require review unless all accounts resolve to the same category. Non-armhole OT is excluded by default. Excluded and genuinely unclassified lines do not enter TOTAL.</p>
     <div id="fcRuleFamilies" class="fc-rule-grid"></div>
     <details class="fc-ledger-rules"><summary>Sales ledger overrides</summary><div id="fcRuleLedgers" class="fc-rule-grid"></div></details>
+    <details class="fc-ledger-rules fc-ic-rules" open><summary>IC Sales — select Tally sales accounts</summary>
+      <p class="fc-help">InterCo-Sales is automatic. Tick Inter-National Sales only if the entire sales account should be reported as IC Sales. If it contains both IC and non-IC invoices, leave the entire-account box unchecked and select the relevant customers or invoices below.</p>
+      <div id="fcICAccounts" class="fc-ic-accounts"></div>
+      <details class="fc-ic-specific"><summary>Select only specific customers or invoices (optional)</summary>
+      <div class="fc-ic-controls">
+        <label>Sales account<select id="fcICLedger"></select></label>
+        <label>Select by<select id="fcICBasis"><option value="customers">Customer</option><option value="invoices">Specific invoice</option></select></label>
+        <label>Search<input id="fcICSearch" type="search" placeholder="Search customer or invoice"></label>
+      </div>
+      <div id="fcICList" class="fc-ic-list" aria-label="InterCo selection"></div>
+      </details>
+      <p id="fcICSelectionStatus" class="fc-help" aria-live="polite"></p>
+    </details>
     <div class="actions fc-rule-actions"><button id="fcApplyRules" class="primary" type="button">Apply rules</button><button id="fcResetRules" class="secondary" type="button">Restore default rules</button></div>
     <p id="fcRuleStatus" class="fc-help" aria-live="polite"></p>
   </details>
@@ -1442,29 +1469,53 @@ const growthComparison=(()=>{
  $g('Prev').onclick=()=>{page--;renderTable();};$g('Next').onclick=()=>{page++;renderTable();};$g('Export').onclick=exportComparison;
  return {refresh(m){const first=!model||model.period.from!==m.period.from||model.period.to!==m.period.to;model=m;try{render(first);}catch(e){$g('Error').textContent='Comparison unavailable: '+e.message;$g('Export').disabled=true;} }};
 })();
-// V2.8.20.3 ADD-ON: dedicated, read-only forecast dashboard + isolated session inputs.
+// V2.8.20.5 ADD-ON: dedicated, read-only forecast dashboard + isolated session inputs.
 // Existing dashboard data, converter, validation, USD logic, and report exporters are unchanged.
 const forecastDashboard=(()=>{
  const G=id=>$('fc'+id), months=['January','February','March','April','May','June','July','August','September','October','November','December'];
  const groups=['SP','IL','IC Sales','AF','CP','CT','Others'], keys=['booked','projection','budget'];
- const targetOptions=[...groups,'Exclude','Unclassified'];
+ const targetOptions=[...groups,'Exclude','Unclassified'], FOLLOW='Follow product description';
  const sourceRules=[
    ['interco','InterCo sales ledger'],['shoulder','Shoulder pad (SP)'],['sleeve','Sleevehead (AF)'],
    ['interlining','Interlining (IL)'],['chest','Chest pieces (CP)'],['ct','CT'],
-   ['armhole','Armhole tape'],['other','Other item / OT'],['unknown','Unidentified item'],['mixed','Mixed or conflicting ledgers']
+   ['armhole','Armhole tape'],['other','Other item / OT (not armhole)'],['unknown','Unidentified item'],['mixed','Mixed or conflicting ledgers']
  ];
- const defaultRules=()=>({families:{interco:'IC Sales',shoulder:'SP',sleeve:'SP',interlining:'IL',chest:'Exclude',ct:'Exclude',armhole:'Others',other:'Unclassified',unknown:'Unclassified',mixed:'Unclassified'},ledgers:{}});
- function normalizeRules(input){
-   const out=defaultRules();
-   for(const [key] of sourceRules)if(targetOptions.includes(input?.families?.[key]))out.families[key]=input.families[key];
-   out.ledgers=Object.fromEntries(Object.entries(input?.ledgers||{}).filter(([k,v])=>k&&targetOptions.includes(v)).sort(([a],[b])=>a.localeCompare(b)));
+ const defaultRules=()=>({families:{interco:'IC Sales',shoulder:'SP',sleeve:'SP',interlining:'IL',chest:'Exclude',ct:'Exclude',armhole:'Others',other:'Exclude',unknown:'Unclassified',mixed:FOLLOW},ledgers:{},icSelections:{accounts:[],customers:{},invoices:{}}});
+ function normalizeICSelections(input){
+   const out={accounts:[...new Set(Array.isArray(input?.accounts)?input.accounts.filter(x=>typeof x==='string'&&x.trim()):[])].sort(),customers:{},invoices:{}};
+   for(const basis of ['customers','invoices']){
+      const entries=Object.entries(input?.[basis]||{}).filter(([k,v])=>k&&Array.isArray(v))
+        .map(([k,v])=>[String(k),[...new Set(v.filter(x=>typeof x==='string'&&x.trim()))].sort()])
+        .filter(([,v])=>v.length).sort(([a],[b])=>a.localeCompare(b));
+      out[basis]=Object.fromEntries(entries);
+   }
    return out;
  }
- const storageKey='HELSA_FORECAST_CATEGORY_RULES_V1';
- let rules=defaultRules(),rulesRendered=false;
- try{const saved=localStorage.getItem(storageKey);if(saved)rules=normalizeRules(JSON.parse(saved));}catch(_){}
+ function normalizeRules(input){
+   const out=defaultRules();
+   for(const [key] of sourceRules)if(targetOptions.includes(input?.families?.[key])||(key==='mixed'&&input?.families?.[key]===FOLLOW))out.families[key]=input.families[key];
+   out.ledgers=Object.fromEntries(Object.entries(input?.ledgers||{}).filter(([k,v])=>k&&targetOptions.includes(v)).sort(([a],[b])=>a.localeCompare(b)));
+   out.icSelections=normalizeICSelections(input?.icSelections);
+   return out;
+ }
+ const storageKey='HELSA_FORECAST_CATEGORY_RULES_V3', priorStorageKey='HELSA_FORECAST_CATEGORY_RULES_V2',legacyStorageKey='HELSA_FORECAST_CATEGORY_RULES_V1';
+ let rules=defaultRules(),rulesRendered=false,migrated=false,icDraft=normalizeICSelections(null),icLedgerNames=new Map();
+ function migrateLegacy(input){
+   // The earlier default held known OT and all mixed ledger records for review.
+   // Retain other user-selected rules and overrides; replace those two former defaults.
+   const copy={families:{...(input?.families||{})},ledgers:{...(input?.ledgers||{})}};
+   if(copy.families.other==='Unclassified')copy.families.other='Exclude';
+   if(copy.families.mixed==='Unclassified')copy.families.mixed=FOLLOW;
+   return normalizeRules(copy);
+ }
+ try{
+   const saved=localStorage.getItem(storageKey),prior=localStorage.getItem(priorStorageKey),legacy=localStorage.getItem(legacyStorageKey);
+   if(saved)rules=normalizeRules(JSON.parse(saved));
+   else if(prior){rules=normalizeRules(JSON.parse(prior));localStorage.setItem(storageKey,JSON.stringify(rules));}
+   else if(legacy){rules=migrateLegacy(JSON.parse(legacy));migrated=true;localStorage.setItem(storageKey,JSON.stringify(rules));}
+ }catch(_){}
  function fingerprint(r){return JSON.stringify(normalizeRules(r));}
- function activeCategories(r){const used=new Set([...Object.values(r.families),...Object.values(r.ledgers)]);return groups.filter(g=>used.has(g));}
+ function activeCategories(r){const used=new Set([...Object.values(r.families),...Object.values(r.ledgers)]);if(r.icSelections?.accounts?.length||Object.values(r.icSelections?.customers||{}).some(a=>a.length)||Object.values(r.icSelections?.invoices||{}).some(a=>a.length))used.add('IC Sales');return groups.filter(g=>used.has(g));}
  const names={SP:'SP',IL:'IL','IC Sales':'IC Sales',AF:'AF',CP:'CP',CT:'CT',Others:'Others',Unclassified:'Unclassified'};
  let active=false, result=null, manual=new Map(), report=null, scopeIdentity=null, scopeSheets=null;
  const num=n=>typeof n==='number'&&Number.isFinite(n), sum=a=>a.reduce((x,y)=>x+y,0);
@@ -1473,38 +1524,85 @@ const forecastDashboard=(()=>{
  const pct=n=>num(n)?(n*100).toLocaleString('en-IN',{maximumFractionDigits:1})+'%':'—';
  const round=n=>Math.round((n+Number.EPSILON)*100000000)/100000000;
  const completeSum=a=>a.every(num)?round(sum(a)):null;
- function sourceKind(r,ledgerNames){
-   const lk=(r.ledgerKeys||[]).map(k=>E.norm(ledgerNames.get(k)||k));
-   const inter=lk.filter(x=>/\b(?:inter\s*co(?:mpany|m)?|ic\s*sales?)\b/.test(x.replace(/[-–—]/g,' ')));
-   // IC is a ledger-based rule and takes priority over item categorisation.
-   if(inter.length)return inter.length===lk.length?'interco':'mixed';
-   const v=r.values||{}, family=sourceProductFamily(r);
-   let identity=[];try{identity=JSON.parse(r.originalIdentity||'[]');}catch(_){}
-   const raw=[r.sourceItemName,r.description,v.article,identity[3],...(Array.isArray(identity[4])?identity[4]:[])].filter(Boolean).join(' ');
-   if(/\bCP\s*[-#]|\(\s*CP\s*\)|\bchest\s*pieces?\b/i.test(raw))return 'chest';
-   if(/\bCT\s*[-#]|\(\s*CT\s*\)/i.test(raw))return 'ct';
-   if(family==='Sleeve Head')return 'sleeve';
+ // Same source-description evidence as the existing product growth classification.
+ function productKind(r){
+   const family=sourceProductFamily(r);
    if(family==='Arm Hole Tape')return 'armhole';
+   if(family==='Sleeve Head')return 'sleeve';
    if(family==='Interlining')return 'interlining';
    if(family==='Shoulder Pad')return 'shoulder';
-   if(/\bAF\s*[-#]|\bsleeve\s*heads?\b/i.test(raw))return 'sleeve';
+   let identity=[];try{identity=JSON.parse(r.originalIdentity||'[]');}catch(_){}
+   const raw=[r.sourceItemName,r.description,r.values?.article,identity[3],...(Array.isArray(identity[4])?identity[4]:[])].filter(Boolean).join(' ');
    if(/\barm\s*hole\s*tapes?\b/i.test(raw))return 'armhole';
+   if(/\bAF\s*[-#]|\bsleeve\s*heads?\b/i.test(raw))return 'sleeve';
+   if(/\bCP\s*[-#]|\(\s*CP\s*\)|\bchest\s*pieces?\b/i.test(raw))return 'chest';
+   if(/\bCT\s*[-#]|\(\s*CT\s*\)/i.test(raw))return 'ct';
    if(/\b(?:H\s*471|S9303)\b|\bIL\s*[-#]|\binterlin+ings?\b/i.test(raw))return 'interlining';
    if(/\bSP\s*[-#]|\bshoulder\s*pads?\b|S+P\s*#/i.test(raw))return 'shoulder';
-   const fam=lk.map(x=>salesLedgerFamily(x));
-   if(fam.length&&fam.every(x=>x&&x===fam[0]))return ({'Shoulder Pad':'shoulder','Interlining':'interlining','Sleeve Head':'sleeve','Arm Hole Tape':'armhole'})[fam[0]]||'unknown';
-   if(lk.length&&lk.every(x=>/^(?:cp\s*sales?|chest\s*pieces?\s*sales?)$/.test(x)))return 'chest';
-   if(lk.length&&lk.every(x=>/^ct\s*sales?$/.test(x)))return 'ct';
    if(/\bOT\s*[-#]|\bothers?\b/i.test(raw))return 'other';
    return 'unknown';
  }
- function category(r,ledgerNames,config=rules){
-   const base=config.families[sourceKind(r,ledgerNames)]||'Unclassified';
-   const ledgerKeys=[...new Set((r.ledgerKeys||[]).map(k=>String(k)))];
-   const mapped=ledgerKeys.map(k=>Object.prototype.hasOwnProperty.call(config.ledgers,k)?config.ledgers[k]:base);
-   // An invoice with competing overrides cannot be split without line-level ledger evidence.
-   return mapped.length&&mapped.some(x=>x!==mapped[0])?(config.families.mixed||'Unclassified'):(mapped[0]||base);
+ function dedicatedKind(name){
+   const n=E.norm(name).replace(/[-–—]/g,' ');
+   if(/\b(?:inter\s*co(?:mpany|m)?|ic\s*sales?)\b/.test(n))return 'interco';
+   const f=salesLedgerFamily(n);
+   if(f)return ({'Shoulder Pad':'shoulder','Sleeve Head':'sleeve','Interlining':'interlining','Arm Hole Tape':'armhole'})[f]||null;
+   if(/^(?:cp\s*sales?|chest\s*pieces?\s*sales?)$/.test(n))return 'chest';
+   if(/^ct\s*sales?$/.test(n))return 'ct';
+   return null;
  }
+ function customerIdentity(r){
+   const id=String(r.partyLedgerKey||r.partyLedgerName||r.values?.party||'').trim().replace(/\s+/g,' ').toLowerCase();
+   return id&&id!=='__unknown_party'?id:null;
+ }
+ function invoiceIdentity(r){
+   return r.values?.inv&&num(r.values?.date)?invoiceKey(r):null;
+ }
+ function icMatch(r,ledgerKey,config){
+   const sel=config.icSelections||{},c=customerIdentity(r),i=invoiceIdentity(r);
+   if((sel.accounts||[]).includes(ledgerKey))return true;
+   const customers=Object.prototype.hasOwnProperty.call(sel.customers||{},ledgerKey)?sel.customers[ledgerKey]:[];
+   const invoices=Object.prototype.hasOwnProperty.call(sel.invoices||{},ledgerKey)?sel.invoices[ledgerKey]:[];
+   return (c!==null&&customers.includes(c))||(i!==null&&invoices.includes(i));
+ }
+ function resolveCategory(r,ledgerNames,config=rules){
+   const p=productKind(r),descriptionTarget=config.families[p]||'Unclassified',known=p!=='unknown';
+   const keys=[...new Set((r.ledgerKeys||[]).map(k=>String(k)))].filter(k=>k&&k!=='__unclassified');
+   const ledger=keys.map(k=>{
+     const name=ledgerNames.get(k)||k,kind=dedicatedKind(name),override=Object.prototype.hasOwnProperty.call(config.ledgers,k),selectedIC=icMatch(r,k,config);
+     return {k,name,kind,selectedIC,target:selectedIC?'IC Sales':override?config.ledgers[k]:kind?config.families[kind]:null};
+   });
+   const mapped=ledger.filter(x=>x.target),mappedTargets=[...new Set(mapped.map(x=>x.target))];
+   const isIC=x=>x.target==='IC Sales'||x.kind==='interco';
+   const customerIC=ledger.some(x=>x.selectedIC);
+   const mixedIc=ledger.length>1&&ledger.some(isIC)&&ledger.some(x=>x.target!=='IC Sales');
+   let group,method,conflict=false;
+   if(ledger.length===1&&mapped.length===1){
+      // Dedicated sales account or an explicit user override; description is checked, not used to duplicate sales.
+      group=mapped[0].target;method=mapped[0].selectedIC?'Selected InterCo account/customer/invoice':'Sales account';
+      conflict=known&&group!=='IC Sales'&&mapped[0].kind!=='interco'&&descriptionTarget!==group;
+   }else if(ledger.length>1&&mapped.length===ledger.length&&mappedTargets.length===1){
+      group=mappedTargets[0];method=customerIC&&group==='IC Sales'?'Consistent InterCo accounts / selected customer or invoice':'Consistent sales accounts';
+      conflict=known&&group!=='IC Sales'&&!ledger.every(x=>x.kind==='interco')&&descriptionTarget!==group;
+   }else if(mixedIc){
+      // InterCo is exclusive: never let a product description divert a line from a
+      // mixed IC/non-IC invoice into SP or IL without line-level ledger allocation.
+      // Consistent explicit mappings to the same destination are handled above.
+      group='Unclassified';method='Mixed InterCo allocation requires review';
+   }else if(ledger.length>1&&mapped.length){
+      // Different/partly mapped accounts do not establish the line's ledger allocation.
+      // A recognized product keeps its description category unless a user chooses an explicit mixed rule.
+      const choice=config.families.mixed;
+      if(choice===FOLLOW){group=descriptionTarget;method=known?'Product description (mixed accounts)':'Unidentified product (mixed accounts)';}
+      else{group=choice||'Unclassified';method='Configured mixed-account rule';}
+      conflict=known&&mapped.some(x=>x.target!==descriptionTarget&&x.kind!=='interco'&&x.target!=='IC Sales');
+   }else{
+      group=descriptionTarget;method=known?'Product description':'Unidentified product';
+   }
+   return {group,method,product:p,descriptionTarget,mixedIc,conflict,customerIC,ledgers:ledger.map(x=>x.name)};
+ }
+ function sourceKind(r,ledgerNames){return productKind(r);}
+ function category(r,ledgerNames,config=rules){return resolveCategory(r,ledgerNames,config).group;}
  function actual(records,coverage,settings){
    const valid=records.map(r=>{
      const v=r.values||{};
@@ -1545,13 +1643,16 @@ const forecastDashboard=(()=>{
  function compute(data,s,ledgerNames){
    s={...s,rules:normalizeRules(s.rules||rules)};
    const activeGroups=activeCategories(s.rules),period=data.period,cutoff=dateNum(s.date),year=s.date.slice(0,4),byMonth=new Map();
-   let undated=0,undatedReview=0;const excluded=[],review=[];
+   let undated=0,undatedReview=0;const excluded=[],review=[],conflicts=[],mixedIc=[],selectedIc=[];
    for(const r of data.records){
       const v=r.values||{};
       if(s.type!=='all'&&v.salesType!==s.type)continue;
-      const g=category(r,ledgerNames,s.rules);
+      const assignment=resolveCategory(r,ledgerNames,s.rules),g=assignment.group;
       if(!num(v.date)){if(g==='Unclassified')undatedReview++;else if(g!=='Exclude')undated++;continue;}
       if(v.date>cutoff||ds(v.date).slice(0,4)!==year)continue;
+      if(assignment.conflict)conflicts.push({r,...assignment});
+      if(assignment.mixedIc)mixedIc.push({r,...assignment});
+      if(assignment.customerIC&&g==='IC Sales')selectedIc.push(r);
       if(g==='Exclude'){excluded.push(r);continue;}
       if(g==='Unclassified')review.push(r);
       const mo=ds(v.date).slice(0,7);if(!byMonth.has(mo))byMonth.set(mo,[]);
@@ -1574,7 +1675,7 @@ const forecastDashboard=(()=>{
      for(const block of all.filter(x=>x.coverage.kind!=='future'))for(const r of [...block.rows.filter(x=>x.group!=='Unclassified'),block.total]){r.a.complete=false;r.a.status=[r.a.status,'Undated lines excluded'].filter(Boolean).join('; ');r.forecast=null;r.achievement=null;r.forecastPct=null;}
      yearTotal.a.complete=false;yearTotal.a.status='Undated lines excluded';yearTotal.forecast=null;yearTotal.achievement=null;yearTotal.forecastPct=null;
    }
-   return {s,all,selected,yearTotal,undated,undatedReview,period,activeGroups,excluded,review,excludedValue:actual(excluded,'full',s),reviewValue:actual(review,'full',s)};
+   return {s,all,selected,yearTotal,undated,undatedReview,period,activeGroups,excluded,review,conflicts,mixedIc,selectedIc,selectedIcValue:actual(selectedIc,'full',s),excludedValue:actual(excluded,'full',s),reviewValue:actual(review,'full',s)};
  }
  function settings(){
    return {date:G('Date').value,month:G('Month').value,tax:G('Tax').value,type:G('Type').value,currency:G('Currency').value,rate:G('Rate').value.trim()===''?null:Number(G('Rate').value),rules:normalizeRules(rules)};
@@ -1584,11 +1685,82 @@ const forecastDashboard=(()=>{
    for(const v of options){const o=document.createElement('option');o.value=v;o.textContent=v==='__auto__'?'Follow category rule':v==='Exclude'?'Exclude from report':v==='Unclassified'?'Unclassified (review only)':v;el.append(o);}
    el.value=value;return el;
  }
+ function currentICChoices(ledger,basis){
+   const items=new Map();
+   for(const r of result?.records||[]){
+     if(!(r.ledgerKeys||[]).some(k=>String(k)===ledger))continue;
+     const key=basis==='invoices'?invoiceIdentity(r):customerIdentity(r);
+     if(!key)continue;
+     const company=String(r.partyLedgerName||r.values?.party||customerIdentity(r)||'Customer not identified');
+     const label=basis==='invoices'?String(r.values.inv)+' | '+ds(r.values.date)+' | '+company:company;
+     if(!items.has(key))items.set(key,{key,label,invoices:new Set()});
+     const id=invoiceIdentity(r);if(id)items.get(key).invoices.add(id);
+   }
+   const saved=Object.prototype.hasOwnProperty.call(icDraft[basis]||{},ledger)?icDraft[basis][ledger]:[];
+   for(const key of saved)if(!items.has(key))items.set(key,{key,label:key+' (saved; not in current converted data)',invoices:new Set()});
+   return [...items.values()].sort((a,b)=>a.label.localeCompare(b.label));
+ }
+ function getICSelected(ledger,basis){return new Set(Object.prototype.hasOwnProperty.call(icDraft[basis]||{},ledger)?icDraft[basis][ledger]:[]);}
+ function writeICSelected(ledger,basis,selected){
+   const values=[...selected].sort();
+   if(values.length)Object.defineProperty(icDraft[basis],ledger,{value:values,enumerable:true,configurable:true,writable:true});
+   else delete icDraft[basis][ledger];
+ }
+ function icSummary(){
+   const ledger=G('ICLedger').value;
+   const hereC=getICSelected(ledger,'customers').size,hereI=getICSelected(ledger,'invoices').size;
+   const allC=Object.values(icDraft.customers).reduce((n,a)=>n+a.length,0),allI=Object.values(icDraft.invoices).reduce((n,a)=>n+a.length,0);
+   G('ICSelectionStatus').textContent=(icDraft.accounts.includes(ledger)?'Entire sales account selected as IC. ':dedicatedKind(icLedgerNames.get(ledger)||ledger)==='interco'?'Dedicated InterCo account (automatic IC by default). ':'')+hereC+' customer(s) and '+hereI+' invoice(s) selected for this sales account. All accounts: '+icDraft.accounts.length+' whole-account selection(s), '+allC+' customer selection(s), '+allI+' invoice selection(s). Click Apply rules to confirm.';
+ }
+ function renderICList(){
+   const ledger=G('ICLedger').value,basis=G('ICBasis').value,query=E.norm(G('ICSearch').value),body=G('ICList');
+   body.replaceChildren();
+   if(!ledger){body.textContent='No identifiable sales accounts. Convert the Tally data first.';icSummary();return;}
+   const selected=getICSelected(ledger,basis),items=currentICChoices(ledger,basis).filter(x=>!query||E.norm(x.label).includes(query));
+   if(!items.length){body.textContent='No matching retained '+(basis==='customers'?'customers':'invoices')+' for this account and search.';icSummary();return;}
+   for(const item of items){
+     const label=document.createElement('label'),input=document.createElement('input'),text=document.createElement('span');input.type='checkbox';input.checked=selected.has(item.key);
+     input.setAttribute('aria-label',item.label);text.textContent=item.label+(basis==='customers'&&item.invoices.size?' ('+item.invoices.size+' invoice'+(item.invoices.size===1?'':'s')+')':'');label.append(input,text);body.append(label);
+     input.onchange=()=>{const next=getICSelected(ledger,basis);if(input.checked)next.add(item.key);else next.delete(item.key);writeICSelected(ledger,basis,next);icSummary();};
+   }
+   icSummary();
+ }
+ function isInternationalAccount(name){return /^inter\s*national\s*sales?\b/i.test(E.norm(name).replace(/[-–—]/g,' '));}
+ function renderICAccounts(){
+   const body=G('ICAccounts');body.replaceChildren();
+   let international=false;
+   for(const [k,name] of icLedgerNames){
+      const dedicated=dedicatedKind(name)==='interco',intl=isInternationalAccount(name);
+      if(!dedicated&&!intl&&!icDraft.accounts.includes(k))continue;
+      if(intl)international=true;
+      const row=document.createElement('label'),input=document.createElement('input'),text=document.createElement('span');
+      const auto=dedicated&&(rules.ledgers[k]||rules.families.interco)==='IC Sales';
+      input.type='checkbox';input.checked=auto||icDraft.accounts.includes(k);
+      // The dedicated account always has the InterCo rule by default, independent of additional account selections.
+      input.disabled=auto;
+      text.textContent=String(name)+(auto?' (automatic IC Sales)':' — include entire account in IC Sales');
+      input.setAttribute('aria-label',text.textContent);row.append(input,text);body.append(row);
+      input.onchange=()=>{const set=new Set(icDraft.accounts);if(input.checked)set.add(k);else set.delete(k);icDraft.accounts=[...set].sort();icSummary();};
+   }
+   if(!international){const p=document.createElement('p');p.className='fc-help';p.textContent='Inter-National Sales is not available in the selected Tally sales accounts.';body.append(p);}
+ }
+ function renderICPanel(available){
+   icDraft=normalizeICSelections(rules.icSelections);icLedgerNames=new Map(available.map(([k,v])=>[String(k),v]));
+   // Keep a saved account selectable even when it has no rows in this conversion.
+   for(const k of icDraft.accounts)if(!icLedgerNames.has(k))icLedgerNames.set(k,k+' (saved account)');
+   for(const basis of ['customers','invoices'])for(const k of Object.keys(icDraft[basis]))if(!icLedgerNames.has(k))icLedgerNames.set(k,k+' (saved account)');
+   const el=G('ICLedger'),old=el.value,options=[...icLedgerNames].sort((a,b)=>String(a[1]).localeCompare(String(b[1])));
+   el.replaceChildren();
+   for(const [k,v] of options){const o=document.createElement('option');o.value=k;o.textContent=v+(dedicatedKind(v)==='interco'&&(rules.ledgers[k]||rules.families.interco)==='IC Sales'?' (automatic IC)':'');el.append(o);}
+   const preferred=options.find(([k,v])=>/\binter\s*[-–—]?\s*national\b/i.test(String(v)));
+   el.value=icLedgerNames.has(old)?old:(preferred?.[0]??options.find(([k,v])=>dedicatedKind(v)!=='interco')?.[0]??options[0]?.[0]??'');
+   G('ICSearch').value='';renderICAccounts();renderICList();
+ }
  function renderRules(){
    const body=G('RuleFamilies'),ledgers=G('RuleLedgers');body.replaceChildren();ledgers.replaceChildren();
    for(const [key,label] of sourceRules){
      const row=document.createElement('label'),txt=document.createElement('span');txt.textContent=label;
-     const sel=ruleSelect(rules.families[key],targetOptions,label);sel.dataset.fcFamily=key;row.append(txt,sel);body.append(row);
+     const sel=ruleSelect(rules.families[key],key==='mixed'?[FOLLOW,...targetOptions]:targetOptions,label);sel.dataset.fcFamily=key;row.append(txt,sel);body.append(row);
    }
    const ledgerNames=getLedgerNames();
    for(const r of result?.records||[])for(const key of r.ledgerKeys||[])if(!ledgerNames.has(key))ledgerNames.set(key,key);
@@ -1598,13 +1770,15 @@ const forecastDashboard=(()=>{
      const sel=ruleSelect(rules.ledgers[key]||'__auto__',['__auto__',...targetOptions],label+' mapping');sel.dataset.fcLedger=key;row.append(txt,sel);ledgers.append(row);
    }
    if(!available.length){const msg=document.createElement('p');msg.className='fc-help';msg.textContent='No identifiable sales ledgers in these records.';ledgers.append(msg);}
+   renderICPanel(available);
    rulesRendered=true;
+   if(migrated){G('RuleStatus').textContent='Updated former defaults: non-armhole OT excluded; mixed accounts follow product description. Other saved rules and ledger overrides retained.';migrated=false;}
  }
  function applyRules(reset=false){
    const previous=fingerprint(rules);
    if(reset)rules=defaultRules();
    else{
-     const proposed={families:{...rules.families},ledgers:{...rules.ledgers}};
+     const proposed={families:{...rules.families},ledgers:{...rules.ledgers},icSelections:normalizeICSelections(icDraft)};
      for(const el of G('RuleFamilies').querySelectorAll('[data-fc-family]'))proposed.families[el.dataset.fcFamily]=el.value;
      for(const el of G('RuleLedgers').querySelectorAll('[data-fc-ledger]')){
        const key=el.dataset.fcLedger;
@@ -1620,6 +1794,8 @@ const forecastDashboard=(()=>{
  function ruleSummary(config){
    const labels=sourceRules.map(([k,label])=>label+' → '+config.families[k]);
    for(const [k,v] of Object.entries(config.ledgers))labels.push('Ledger '+k+' → '+v);
+   for(const ledger of config.icSelections?.accounts||[])labels.push('Entire sales account → IC: '+ledger);
+   for(const basis of ['customers','invoices'])for(const [ledger,ids] of Object.entries(config.icSelections?.[basis]||{}))labels.push('IC '+basis+' under '+ledger+': '+ids.join(', '));
    return labels.join('; ');
  }
  function setMonths(date){
@@ -1742,6 +1918,9 @@ const forecastDashboard=(()=>{
    const notes=[];
    if(pending)notes.push('Blank manual figures remain unknown. Enter 0 where confirmed none; incomplete totals are left blank.');
    if(report.review.length)notes.push(report.review.length+' unclassified line(s) shown in the existing unused row for review only, excluded from TOTAL ('+fmt(report.reviewValue.value)+(report.reviewValue.complete?'':' incomplete')+').');
+   if(report.conflicts.length)notes.push(report.conflicts.length+' line(s) have a sales-account / product-description difference; check the dedicated account or mixed rule. No line counted twice.');
+   if(report.selectedIc.length)notes.push(report.selectedIc.length+' line(s) classified as IC Sales by selected accounts, customers or invoices ('+fmt(report.selectedIcValue.value)+(report.selectedIcValue.complete?'':' incomplete')+').');
+   if(report.mixedIc.length)notes.push(report.mixedIc.length+' line(s) include InterCo and other accounts. Their InterCo portion cannot be split from invoice-level ledger labels. Kept for review unless all account mappings agree; not assigned to a product category by guesswork.');
    if(report.excluded.length)notes.push(report.excluded.length+' line(s) excluded according to configured category rules ('+fmt(report.excludedValue.value)+(report.excludedValue.complete?'':' incomplete')+').');
    if(report.undatedReview)notes.push(report.undatedReview+' undated unclassified line(s) not counted.');
    if(report.undated)notes.push(report.undated+' undated line(s) excluded from as-on-date actuals.');
@@ -1837,18 +2016,21 @@ const forecastDashboard=(()=>{
    value(22,2,'Yellow fields: Booked / Projection / Budget on selected GST/currency basis. Category rules: '+ruleSummary(rep.s.rules));
    value(23,2,'Sales = Invoice  ');
    value(25,2,'Total= Forecast (Invoice/Booked/Projection)');
-   value(24,2,'Excluded by rule: '+rep.excluded.length+' line(s), '+fmt(rep.excludedValue.value)+'; unclassified (review only, not in TOTAL): '+rep.review.length+' line(s), '+fmt(rep.reviewValue.value)+(rep.undated?' | '+rep.undated+' undated included-category line(s) omitted; coverage incomplete.':'')+(rep.undatedReview?' | '+rep.undatedReview+' undated unclassified line(s) omitted.':''));
+   value(24,2,'Excluded by rule: '+rep.excluded.length+' line(s), '+fmt(rep.excludedValue.value)+'; unclassified (review only, not in TOTAL): '+rep.review.length+' line(s), '+fmt(rep.reviewValue.value)+(rep.undated?' | '+rep.undated+' undated included-category line(s) omitted; coverage incomplete.':'')+(rep.undatedReview?' | '+rep.undatedReview+' undated unclassified line(s) omitted.':'')+(rep.selectedIc.length?' | Selected InterCo lines: '+rep.selectedIc.length+', '+fmt(rep.selectedIcValue.value):'')+(rep.conflicts.length?' | Sales-account/description differences: '+rep.conflicts.length:'')+(rep.mixedIc.length?' | Mixed InterCo lines: '+rep.mixedIc.length+'; allocation not inferred or diverted to a product group.':''));
    ws['!ref']='A1:BN25';ws['!cols']=T.widths;ws['!rows']=T.rows;ws['!merges']=T.merges;
    XLSX.utils.book_append_sheet(wb,ws,'Sales');return wb;
  }
  G('OverviewTab').onclick=()=>switchTab(false);G('ForecastTab').onclick=()=>switchTab(true);
  G('Date').onchange=()=>{try{if(G('Date').value){setMonths(G('Date').value);G('Month').value=G('Date').value.slice(0,7);}update(true);requestAnimationFrame(jumpMonth);}catch(e){G('Error').textContent=e.message;}};
  G('Month').onchange=()=>jumpMonth();
+ G('ICLedger').onchange=()=>{G('ICSearch').value='';renderICList();};
+ G('ICBasis').onchange=()=>{G('ICSearch').value='';renderICList();};
+ G('ICSearch').oninput=()=>renderICList();
  G('ApplyRules').onclick=()=>{try{applyRules(false);}catch(e){G('RuleStatus').textContent=e.message;}};
  G('ResetRules').onclick=()=>{try{applyRules(true);}catch(e){G('RuleStatus').textContent=e.message;}};
  for(const id of ['Tax','Type','Currency','Rate'])G(id).onchange=()=>{try{const offset=G('Scroll').scrollLeft;update(true);G('Scroll').scrollLeft=offset;}catch(e){G('Error').textContent=e.message;}};
  G('Excel').onclick=()=>{try{if(!report||G('Excel').disabled)return;update(true);if(!report||G('Excel').disabled)return;if(typeof XLSX==='undefined')throw Error('Excel engine unavailable. Reload while connected to the internet.');if(result.critical?.length&&!$('ackIssues').checked)throw Error('Review unresolved source issues before exporting.');XLSX.writeFile(buildWorkbook(report),'HELSA_Sales_Report_'+report.s.date+'_'+report.s.tax+'_'+report.s.currency+'.xlsx',{cellStyles:true,compression:true});}catch(e){G('Error').textContent='Forecast Excel export failed: '+e.message;}};
- if(location.hash==='#forecast-test')window.HELSA_FORECAST_TEST={compute,category,sourceKind,actual,annualGroup,rowsForTemplate,buildWorkbook,manual,manualKey,refresh,switchTab,state,settings,defaultRules,normalizeRules,activeCategories,fingerprint};
+ if(location.hash==='#forecast-test')window.HELSA_FORECAST_TEST={compute,category,sourceKind,productKind,dedicatedKind,resolveCategory,migrateLegacy,normalizeICSelections,customerIdentity,invoiceIdentity,icMatch,isInternationalAccount,actual,annualGroup,rowsForTemplate,buildWorkbook,manual,manualKey,refresh,switchTab,state,settings,defaultRules,normalizeRules,activeCategories,fingerprint};
  return {refresh};
 })();
 
