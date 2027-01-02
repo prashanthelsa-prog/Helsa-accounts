@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>helsa® Sales Reporting Studio · V2.8.20.2</title>
+<title>helsa® Sales Reporting Studio · V2.8.20.3</title>
 <meta name="description" content="Convert Tally and Excel sales data into the HELSA 20-column sales summary with missing-field review.">
 <style>
 :root{--ink:#1c2b36;--muted:#62737e;--navy:#243d50;--blue:#356784;--bg:#f3f6f7;--line:#dbe4e9;--surface:#fff;--red:#a82828;--redbg:#fee8e6;--amber:#895a00;--amberbg:#fff1ca;--green:#25684c;--greenbg:#e5f4eb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:7px;padding:10px 15px;font-weight:650;white-space:nowrap}button:disabled{cursor:not-allowed;opacity:.48}.primary{color:white;background:var(--navy)}.primary:hover:not(:disabled){background:#36576c}.secondary{background:white;color:var(--navy);border:1px solid #bfcdd6}.secondary:hover:not(:disabled){background:#edf3f5}.small{font-size:12px;padding:7px 10px}.header{background:var(--navy);color:#fff;padding:22px max(22px,calc((100vw - 1400px)/2));display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:30px;letter-spacing:-1.6px;font-weight:750;line-height:1}.brand-sub{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;margin-top:7px;color:#d8e8ee}.header-right{text-align:right}.header-right strong{display:block;font-size:17px}.header-right span{color:#cbdae2;font-size:12px}.wrap{max-width:1440px;margin:0 auto;padding:26px 24px 36px}.intro{display:flex;justify-content:space-between;gap:18px;align-items:flex-end;margin:0 0 18px}.intro h1{font-size:28px;font-weight:730;letter-spacing:-.7px;margin:0 0 3px}.intro p{margin:0;color:var(--muted)}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.card{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:20px;margin-bottom:16px;box-shadow:0 2px 8px #21384b08}.card h2{margin:0 0 12px;font-size:17px;font-weight:720}.upload-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}.drop{border:1.5px dashed #a7b8c2;border-radius:8px;padding:22px 15px;background:#fafcfd;text-align:center;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}.drop.drag{background:#e8f2f6;border-color:var(--blue)}.drop strong{font-size:16px}.drop span{color:var(--muted);font-size:12px}.fileinfo{font-size:12px;color:var(--muted);word-break:break-word}.settings{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:12px;color:var(--muted);font-weight:650}.field select,.field input,.toolbar input,.toolbar select{min-width:0;width:100%;height:36px;border:1px solid #cbd7de;background:white;border-radius:6px;padding:7px 9px;color:var(--ink)}.checkline{display:flex;gap:7px;align-items:flex-start;color:var(--muted);font-size:12px}.checkline input{margin-top:3px;accent-color:var(--navy)}details{border-top:1px solid var(--line);margin-top:16px;padding-top:13px}summary{cursor:pointer;font-weight:650;color:var(--navy)}.mapping-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:12px 0 0}.mapfield{font-size:12px;display:flex;flex-direction:column;gap:4px}.mapfield select{width:100%;height:33px;border:1px solid #cbd7de;border-radius:5px;padding:5px;background:white;color:var(--ink)}.mapfield small{color:var(--muted)}.notice{border-radius:7px;padding:10px 13px;margin:12px 0 0;color:var(--navy);background:#eaf2f6;font-size:13px}.notice.error{background:var(--redbg);color:var(--red)}.notice.warn{background:var(--amberbg);color:var(--amber)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:16px}.stat{background:#fff;border:1px solid var(--line);border-radius:9px;padding:15px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:27px;line-height:1.2;display:block;margin-top:5px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}.stat strong.red{color:var(--red)}.stat strong.green{color:var(--green)}.resultgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.review-box{border:1px solid var(--line);border-radius:8px;overflow:hidden}.review-title{display:flex;justify-content:space-between;align-items:center;font-weight:700;padding:10px 12px;background:#f6f8fa;border-bottom:1px solid var(--line)}.review-list{max-height:260px;overflow:auto}.review-line{display:flex;justify-content:space-between;gap:8px;padding:8px 12px;border-bottom:1px solid #eef2f4;font-size:12px}.review-line:last-child{border:0}.review-line strong{font-variant-numeric:tabular-nums}.review-line .reds{color:var(--red)}.event{padding:8px 12px;border-bottom:1px solid #edf1f3;font-size:12px}.event strong{color:var(--amber);font-weight:650}.muted{color:var(--muted)}.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px}.swatch{display:inline-block;width:13px;height:13px;border:1px solid #d1d7da;border-radius:3px;vertical-align:-2px;margin-right:4px}.swatch.r{background:var(--redbg)}.swatch.a{background:var(--amberbg)}.swatch.g{background:var(--greenbg)}.tablehead{display:flex;justify-content:space-between;align-items:flex-start;gap:13px;margin-bottom:14px}.tablehead h2{margin:0}.tablehead p{margin:3px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.toolbar input{width:250px}.toolbar select{width:155px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:7px;max-height:480px}table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap;font-size:12px}th{position:sticky;top:0;background:var(--navy);color:white;z-index:2;padding:9px 9px;text-align:left;font-weight:650;border-right:1px solid #466075}td{padding:7px 9px;border-bottom:1px solid #e6ebee;border-right:1px solid #eef1f3;font-variant-numeric:tabular-nums}tr:nth-child(even) td{background:#f8fafb}td.missing{background:var(--redbg)!important;color:var(--red)}td.na{color:var(--muted)}td.num{text-align:right}.sticky{position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 var(--line)}th.sticky{z-index:3;background:var(--navy)}.pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:12px;color:var(--muted)}footer{max-width:1440px;margin:0 auto;padding:0 24px 22px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}.hidden{display:none!important}@media(max-width:850px){.upload-grid,.resultgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.intro,.tablehead{align-items:flex-start;flex-direction:column}.header{padding:18px}.header-right strong{font-size:15px}.wrap{padding:18px 12px}.card{padding:15px}.toolbar input{width:170px}.toolbar select{width:132px}.intro h1{font-size:23px}}@media(max-width:390px){.settings{grid-template-columns:1fr}.stat strong{font-size:21px}.header-right span{display:none}button{white-space:normal}}
@@ -173,7 +173,7 @@
 #growthPanel .pagination{margin-top:8px}
 /* Customer-wise dual currency value */
 .customer-usd-value{font-weight:650;color:var(--blue);display:block;white-space:normal;overflow-wrap:anywhere}
-/* V2.8.20.2 — source-format forecast tab only. */
+/* V2.8.20.3 — source-format forecast tab only. */
 #managementDashboard>.fc-tabs{display:flex;gap:5px;border-bottom:1px solid #cbd5df;padding:0 0 8px;margin-bottom:14px;flex-wrap:wrap}
 .fc-tabs .fc-tab{background:#f4f6f7;color:#324657;border:1px solid #cbd5df;border-radius:6px;padding:9px 17px;font-weight:700;cursor:pointer}
 .fc-tabs .fc-tab[aria-selected="true"]{background:#243d50;color:white;border-color:#243d50}
@@ -205,6 +205,15 @@
 #fcPanel .fc-original td.fc-partial{background:#fde7ce;color:#8d4604}
 #fcPanel .fc-original td.fc-partial[title]{cursor:help}
 #fcPanel .fc-error{color:#a52828;font-weight:600}
+
+#fcPanel .fc-rules{border:1px solid #cbd5df;border-radius:7px;padding:10px 12px;margin:9px 0 12px;background:#f8fafb}
+#fcPanel .fc-rules summary{cursor:pointer;color:#243d50;font-weight:700}
+#fcPanel .fc-rule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:10px;margin:10px 0}
+#fcPanel .fc-rule-grid label{display:flex;flex-direction:column;gap:5px;min-width:0;padding:8px 10px;background:white;border:1px solid #e0e6ea;border-radius:5px;font-size:13px;font-weight:600}
+#fcPanel .fc-rule-grid label span{overflow-wrap:anywhere}
+#fcPanel .fc-rule-grid select{min-width:0;width:100%;box-sizing:border-box}
+#fcPanel .fc-ledger-rules{border-top:1px solid #dce3e8;padding-top:9px;margin-top:12px}
+#fcPanel .fc-rule-actions{margin-top:10px}
 </style>
 <!-- Pinned browser-only Excel reader/writer. For offline use, replace this URL with a locally hosted copy of the same bundle. -->
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js" integrity="sha384-OUW9euuUyxyHcAhTqbhI+Iyb8LMssXt/cpz0yXhs9UWG2/R/uaWdakx/4cfww7Vb" crossorigin="anonymous"></script>
@@ -213,7 +222,7 @@
 <body>
 <header class="header"><div class="brand-lockup"><img id="brandLogo" alt="helsa® Fashion Shaping"><div><div class="brand-company">HELSA ICON INDIA PVT LTD</div><div class="brand-sub">Sales reporting</div></div></div><div class="header-right"><strong>Sales Data Converter</strong><span>AI &amp; Digital Transformation Department</span></div></header>
 <main class="wrap">
-<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.20.2</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
+<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.20.3</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
 
 <nav id="studioNav" class="studio-nav" aria-label="Sales reporting views"><button type="button" id="viewImport" class="studio-tab active" aria-pressed="true"><span>Import &amp; select</span><small>Sales Register and ledgers</small></button><button type="button" id="viewReview" class="studio-tab" disabled aria-pressed="false"><span>Review sales data</span><small id="viewReviewCount">Check compulsory fields</small></button><button type="button" id="viewDashboard" class="studio-tab" disabled aria-pressed="false"><span>Management dashboard</span><small>Sales and business insights</small></button></nav><div id="studioNotice" class="notice hidden" role="status" aria-live="polite"></div><div class="workflow hidden" aria-label="Work steps">
 <section id="step1"><strong>Step 1 · Upload Tally</strong><small>Choose the Sales Register Excel. Upload credit notes if available.</small><div class="workflow-status" id="step1Status">Start here</div></section>
@@ -242,6 +251,14 @@
     <label>Report currency<select id="fcCurrency"><option value="EUR">Thousand EUR (€ '000)</option><option value="INR">INR</option></select></label>
     <label id="fcRateLabel">Approved INR per EUR<input id="fcRate" class="fc-manual" type="number" min="0.000001" step="any" placeholder="Enter rate"></label>
   </div>
+  <details id="fcRules" class="fc-rules">
+    <summary>Category rules — edit mapping</summary>
+    <p class="fc-help">Choose which report row receives each source category. Ledger overrides take precedence. Conflicting ledger allocations follow the mixed-ledger rule. Excluded and unclassified lines do not enter TOTAL.</p>
+    <div id="fcRuleFamilies" class="fc-rule-grid"></div>
+    <details class="fc-ledger-rules"><summary>Sales ledger overrides</summary><div id="fcRuleLedgers" class="fc-rule-grid"></div></details>
+    <div class="actions fc-rule-actions"><button id="fcApplyRules" class="primary" type="button">Apply rules</button><button id="fcResetRules" class="secondary" type="button">Restore default rules</button></div>
+    <p id="fcRuleStatus" class="fc-help" aria-live="polite"></p>
+  </details>
   <div id="fcCoverage" class="notice" aria-live="polite"></div>
   <p class="fc-help"><span class="fc-key"></span> Yellow = manual entry. Enter 0 if none; leave unknown values blank. Booked and projection must be additional to invoiced sales. Enter on the selected GST and currency basis.</p>
   <div class="fc-original-head"><h3 id="fcOriginalTitle">SALES — HELSA ICON INDIA</h3><strong id="fcOriginalUnit">in thousand €</strong></div>
@@ -1425,11 +1442,29 @@ const growthComparison=(()=>{
  $g('Prev').onclick=()=>{page--;renderTable();};$g('Next').onclick=()=>{page++;renderTable();};$g('Export').onclick=exportComparison;
  return {refresh(m){const first=!model||model.period.from!==m.period.from||model.period.to!==m.period.to;model=m;try{render(first);}catch(e){$g('Error').textContent='Comparison unavailable: '+e.message;$g('Export').disabled=true;} }};
 })();
-// V2.8.20.2 ADD-ON: dedicated, read-only forecast dashboard + isolated session inputs.
+// V2.8.20.3 ADD-ON: dedicated, read-only forecast dashboard + isolated session inputs.
 // Existing dashboard data, converter, validation, USD logic, and report exporters are unchanged.
 const forecastDashboard=(()=>{
  const G=id=>$('fc'+id), months=['January','February','March','April','May','June','July','August','September','October','November','December'];
- const groups=['SP','IL','IC Sales','AF','CP','CT','Others','Unclassified'], keys=['booked','projection','budget'];
+ const groups=['SP','IL','IC Sales','AF','CP','CT','Others'], keys=['booked','projection','budget'];
+ const targetOptions=[...groups,'Exclude','Unclassified'];
+ const sourceRules=[
+   ['interco','InterCo sales ledger'],['shoulder','Shoulder pad (SP)'],['sleeve','Sleevehead (AF)'],
+   ['interlining','Interlining (IL)'],['chest','Chest pieces (CP)'],['ct','CT'],
+   ['armhole','Armhole tape'],['other','Other item / OT'],['unknown','Unidentified item'],['mixed','Mixed or conflicting ledgers']
+ ];
+ const defaultRules=()=>({families:{interco:'IC Sales',shoulder:'SP',sleeve:'SP',interlining:'IL',chest:'Exclude',ct:'Exclude',armhole:'Others',other:'Unclassified',unknown:'Unclassified',mixed:'Unclassified'},ledgers:{}});
+ function normalizeRules(input){
+   const out=defaultRules();
+   for(const [key] of sourceRules)if(targetOptions.includes(input?.families?.[key]))out.families[key]=input.families[key];
+   out.ledgers=Object.fromEntries(Object.entries(input?.ledgers||{}).filter(([k,v])=>k&&targetOptions.includes(v)).sort(([a],[b])=>a.localeCompare(b)));
+   return out;
+ }
+ const storageKey='HELSA_FORECAST_CATEGORY_RULES_V1';
+ let rules=defaultRules(),rulesRendered=false;
+ try{const saved=localStorage.getItem(storageKey);if(saved)rules=normalizeRules(JSON.parse(saved));}catch(_){}
+ function fingerprint(r){return JSON.stringify(normalizeRules(r));}
+ function activeCategories(r){const used=new Set([...Object.values(r.families),...Object.values(r.ledgers)]);return groups.filter(g=>used.has(g));}
  const names={SP:'SP',IL:'IL','IC Sales':'IC Sales',AF:'AF',CP:'CP',CT:'CT',Others:'Others',Unclassified:'Unclassified'};
  let active=false, result=null, manual=new Map(), report=null, scopeIdentity=null, scopeSheets=null;
  const num=n=>typeof n==='number'&&Number.isFinite(n), sum=a=>a.reduce((x,y)=>x+y,0);
@@ -1438,23 +1473,37 @@ const forecastDashboard=(()=>{
  const pct=n=>num(n)?(n*100).toLocaleString('en-IN',{maximumFractionDigits:1})+'%':'—';
  const round=n=>Math.round((n+Number.EPSILON)*100000000)/100000000;
  const completeSum=a=>a.every(num)?round(sum(a)):null;
- function category(r,ledgerNames){
+ function sourceKind(r,ledgerNames){
    const lk=(r.ledgerKeys||[]).map(k=>E.norm(ledgerNames.get(k)||k));
-   const inter=lk.filter(x=>/\b(?:inter\s*co(?:mpany)?|ic\s*sales)\b/.test(x.replace(/[-–—]/g,' ')));
-   if(inter.length)return inter.length===lk.length?'IC Sales':'Unclassified';
+   const inter=lk.filter(x=>/\b(?:inter\s*co(?:mpany|m)?|ic\s*sales?)\b/.test(x.replace(/[-–—]/g,' ')));
+   // IC is a ledger-based rule and takes priority over item categorisation.
+   if(inter.length)return inter.length===lk.length?'interco':'mixed';
    const v=r.values||{}, family=sourceProductFamily(r);
-   if(family==='Shoulder Pad')return 'SP';if(family==='Interlining')return 'IL';if(family==='Sleeve Head')return 'AF';if(family==='Arm Hole Tape')return 'Others';
    let identity=[];try{identity=JSON.parse(r.originalIdentity||'[]');}catch(_){}
    const raw=[r.sourceItemName,r.description,v.article,identity[3],...(Array.isArray(identity[4])?identity[4]:[])].filter(Boolean).join(' ');
-   if(/\b(?:AF\s*[-#]|sleeve\s*heads?)\b/i.test(raw)||/\bAF\s*[-#]/i.test(raw))return 'AF';
-   if(/\bCP\s*[-#]|\bchest\s*pieces?\b/i.test(raw))return 'CP';
-   if(/\bCT\s*[-#]|\(\s*CT\s*\)/i.test(raw))return 'CT';
-   if(/\b(?:H\s*471|S9303)\b|\bIL\s*[-#]|\binterlin+ings?\b/i.test(raw))return 'IL';
-   if(/\bSP\s*[-#]|\bshoulder\s*pads?|S+P\s*#/i.test(raw))return 'SP';
-   if(/\bOT\s*[-#]|\barm\s*hole\s*tapes?\b|\bothers?\b/i.test(raw))return 'Others';
+   if(/\bCP\s*[-#]|\(\s*CP\s*\)|\bchest\s*pieces?\b/i.test(raw))return 'chest';
+   if(/\bCT\s*[-#]|\(\s*CT\s*\)/i.test(raw))return 'ct';
+   if(family==='Sleeve Head')return 'sleeve';
+   if(family==='Arm Hole Tape')return 'armhole';
+   if(family==='Interlining')return 'interlining';
+   if(family==='Shoulder Pad')return 'shoulder';
+   if(/\bAF\s*[-#]|\bsleeve\s*heads?\b/i.test(raw))return 'sleeve';
+   if(/\barm\s*hole\s*tapes?\b/i.test(raw))return 'armhole';
+   if(/\b(?:H\s*471|S9303)\b|\bIL\s*[-#]|\binterlin+ings?\b/i.test(raw))return 'interlining';
+   if(/\bSP\s*[-#]|\bshoulder\s*pads?\b|S+P\s*#/i.test(raw))return 'shoulder';
    const fam=lk.map(x=>salesLedgerFamily(x));
-   if(fam.length&&fam.every(x=>x&&x===fam[0]))return ({'Shoulder Pad':'SP','Interlining':'IL','Sleeve Head':'AF','Arm Hole Tape':'Others'})[fam[0]]||'Unclassified';
-   return 'Unclassified';
+   if(fam.length&&fam.every(x=>x&&x===fam[0]))return ({'Shoulder Pad':'shoulder','Interlining':'interlining','Sleeve Head':'sleeve','Arm Hole Tape':'armhole'})[fam[0]]||'unknown';
+   if(lk.length&&lk.every(x=>/^(?:cp\s*sales?|chest\s*pieces?\s*sales?)$/.test(x)))return 'chest';
+   if(lk.length&&lk.every(x=>/^ct\s*sales?$/.test(x)))return 'ct';
+   if(/\bOT\s*[-#]|\bothers?\b/i.test(raw))return 'other';
+   return 'unknown';
+ }
+ function category(r,ledgerNames,config=rules){
+   const base=config.families[sourceKind(r,ledgerNames)]||'Unclassified';
+   const ledgerKeys=[...new Set((r.ledgerKeys||[]).map(k=>String(k)))];
+   const mapped=ledgerKeys.map(k=>Object.prototype.hasOwnProperty.call(config.ledgers,k)?config.ledgers[k]:base);
+   // An invoice with competing overrides cannot be split without line-level ledger evidence.
+   return mapped.length&&mapped.some(x=>x!==mapped[0])?(config.families.mixed||'Unclassified'):(mapped[0]||base);
  }
  function actual(records,coverage,settings){
    const valid=records.map(r=>{
@@ -1476,11 +1525,11 @@ const forecastDashboard=(()=>{
    if(through<period.from||start>period.to)return {kind:'outside',start,end,through};
    return {kind:start<period.from||through>period.to?'partial':'full',start,end,through};
  }
- function manualKey(s,month,group,key){return JSON.stringify([s.date,s.type,s.tax,s.currency,month,group,key]);}
+ function manualKey(s,month,group,key){return JSON.stringify([s.date,s.type,s.tax,s.currency,fingerprint(s.rules||rules),month,group,key]);}
  function readEntry(s,month,group,key){return manual.get(manualKey(s,month,group,key))??null;}
  function ratio(a,b){return num(a)&&num(b)&&b>0?a/b:null;}
  function rowFor(group,records,coverage,s,month){
-   const a=actual(records,coverage,s), booked=readEntry(s,month,group,'booked'),projection=readEntry(s,month,group,'projection'),budget=readEntry(s,month,group,'budget');
+   const a=actual(records,coverage,s), booked=group==='Unclassified'?null:readEntry(s,month,group,'booked'),projection=group==='Unclassified'?null:readEntry(s,month,group,'projection'),budget=group==='Unclassified'?null:readEntry(s,month,group,'budget');
    const forecast=a.complete?completeSum([a.value,booked,projection]):null;
    return {group,a,booked,projection,budget,forecast,achievement:a.complete?ratio(a.value,budget):null,forecastPct:ratio(forecast,budget),records};
  }
@@ -1494,42 +1543,84 @@ const forecastDashboard=(()=>{
    try{const sh=state.sheets[state.selectedSheet];return new Map(sh?E.ledgerChoices(sh.rows,state.header,state.mapping,state.mode):[]);}catch(_){return new Map();}
  }
  function compute(data,s,ledgerNames){
-   const period=data.period, cutoff=dateNum(s.date), year=s.date.slice(0,4), byMonth=new Map();
-   let undated=0;
+   s={...s,rules:normalizeRules(s.rules||rules)};
+   const activeGroups=activeCategories(s.rules),period=data.period,cutoff=dateNum(s.date),year=s.date.slice(0,4),byMonth=new Map();
+   let undated=0,undatedReview=0;const excluded=[],review=[];
    for(const r of data.records){
       const v=r.values||{};
       if(s.type!=='all'&&v.salesType!==s.type)continue;
-      if(!num(v.date)){undated++;continue;}
+      const g=category(r,ledgerNames,s.rules);
+      if(!num(v.date)){if(g==='Unclassified')undatedReview++;else if(g!=='Exclude')undated++;continue;}
       if(v.date>cutoff||ds(v.date).slice(0,4)!==year)continue;
+      if(g==='Exclude'){excluded.push(r);continue;}
+      if(g==='Unclassified')review.push(r);
       const mo=ds(v.date).slice(0,7);if(!byMonth.has(mo))byMonth.set(mo,[]);
-      byMonth.get(mo).push({r,g:category(r,ledgerNames)});
+      byMonth.get(mo).push({r,g});
    }
    const all=months.map((_,index)=>{
-     const month=year+'-'+String(index+1).padStart(2,'0'), coverage=monthCoverage(month,cutoff,period), entries=byMonth.get(month)||[];
-     const records=entries.map(x=>x.r);
-     const cats=groups.filter(g=>g!=='Unclassified'||entries.some(x=>x.g===g)||['booked','projection','budget'].some(k=>readEntry(s,month,g,k)!==null));
+     const month=year+'-'+String(index+1).padStart(2,'0'),coverage=monthCoverage(month,cutoff,period),entries=byMonth.get(month)||[];
+     const included=entries.filter(x=>x.g!=='Unclassified'),records=included.map(x=>x.r);
+     const cats=[...activeGroups,...(entries.some(x=>x.g==='Unclassified')?['Unclassified']:[])];
      const rows=cats.map(g=>rowFor(g,entries.filter(x=>x.g===g).map(x=>x.r),coverage.kind,s,month));
-     const total=aggregateRows(rows,records,coverage.kind,s);
+     const total=aggregateRows(rows.filter(x=>x.group!=='Unclassified'),records,coverage.kind,s);
      return {month,coverage,rows,total,records};
    });
-   const selected=all.find(x=>x.month===s.month)||all[0];
-   const yearRows=all.map(x=>x.total);
+   const selected=all.find(x=>x.month===s.month)||all[0],yearRows=all.map(x=>x.total);
    const a={value:completeSum(yearRows.map(x=>x.a.value)),complete:yearRows.every(x=>x.a.complete),status:yearRows.some(x=>!x.a.complete)?'Incomplete actual coverage':''};
-   // Unknown months are never silently replaced by zero; known values are kept separate.
    if(!num(a.value)){const known=yearRows.map(x=>x.a.value).filter(num);a.value=known.length?round(sum(known)):null;}
    const yearTotal={group:'TOTAL',a,booked:completeSum(yearRows.map(x=>x.booked)),projection:completeSum(yearRows.map(x=>x.projection)),budget:completeSum(yearRows.map(x=>x.budget)),forecast:completeSum(yearRows.map(x=>x.forecast))};
    yearTotal.achievement=a.complete?ratio(a.value,yearTotal.budget):null;yearTotal.forecastPct=ratio(yearTotal.forecast,yearTotal.budget);
-   const dailyMap=new Map();for(const r of selected.records){const d=r.values.date;if(!dailyMap.has(d))dailyMap.set(d,[]);dailyMap.get(d).push(r);}
-   const daily=[...dailyMap].sort((a,b)=>a[0]-b[0]).map(([d,rs])=>({date:ds(d),a:actual(rs,'full',s)}));
    if(undated){
-     // Untimed lines cannot be assigned to an as-on period. Prevent an apparently complete forecast.
-     for(const block of all.filter(x=>x.coverage.kind!=='future')){for(const r of [...block.rows,block.total]){r.a.complete=false;r.a.status=[r.a.status,'Undated lines excluded'].filter(Boolean).join('; ');r.forecast=null;r.achievement=null;r.forecastPct=null;}}
+     for(const block of all.filter(x=>x.coverage.kind!=='future'))for(const r of [...block.rows.filter(x=>x.group!=='Unclassified'),block.total]){r.a.complete=false;r.a.status=[r.a.status,'Undated lines excluded'].filter(Boolean).join('; ');r.forecast=null;r.achievement=null;r.forecastPct=null;}
      yearTotal.a.complete=false;yearTotal.a.status='Undated lines excluded';yearTotal.forecast=null;yearTotal.achievement=null;yearTotal.forecastPct=null;
    }
-   return {s,all,selected,yearTotal,daily,undated,period};
+   return {s,all,selected,yearTotal,undated,undatedReview,period,activeGroups,excluded,review,excludedValue:actual(excluded,'full',s),reviewValue:actual(review,'full',s)};
  }
  function settings(){
-   return {date:G('Date').value,month:G('Month').value,tax:G('Tax').value,type:G('Type').value,currency:G('Currency').value,rate:G('Rate').value.trim()===''?null:Number(G('Rate').value)};
+   return {date:G('Date').value,month:G('Month').value,tax:G('Tax').value,type:G('Type').value,currency:G('Currency').value,rate:G('Rate').value.trim()===''?null:Number(G('Rate').value),rules:normalizeRules(rules)};
+ }
+ function ruleSelect(value,options,aria){
+   const el=document.createElement('select');el.setAttribute('aria-label',aria);
+   for(const v of options){const o=document.createElement('option');o.value=v;o.textContent=v==='__auto__'?'Follow category rule':v==='Exclude'?'Exclude from report':v==='Unclassified'?'Unclassified (review only)':v;el.append(o);}
+   el.value=value;return el;
+ }
+ function renderRules(){
+   const body=G('RuleFamilies'),ledgers=G('RuleLedgers');body.replaceChildren();ledgers.replaceChildren();
+   for(const [key,label] of sourceRules){
+     const row=document.createElement('label'),txt=document.createElement('span');txt.textContent=label;
+     const sel=ruleSelect(rules.families[key],targetOptions,label);sel.dataset.fcFamily=key;row.append(txt,sel);body.append(row);
+   }
+   const ledgerNames=getLedgerNames();
+   for(const r of result?.records||[])for(const key of r.ledgerKeys||[])if(!ledgerNames.has(key))ledgerNames.set(key,key);
+   const available=[...ledgerNames].filter(([k])=>k&&k!=='__unclassified').sort((a,b)=>String(a[1]).localeCompare(String(b[1])));
+   for(const [key,label] of available){
+     const row=document.createElement('label'),txt=document.createElement('span');txt.textContent=label;
+     const sel=ruleSelect(rules.ledgers[key]||'__auto__',['__auto__',...targetOptions],label+' mapping');sel.dataset.fcLedger=key;row.append(txt,sel);ledgers.append(row);
+   }
+   if(!available.length){const msg=document.createElement('p');msg.className='fc-help';msg.textContent='No identifiable sales ledgers in these records.';ledgers.append(msg);}
+   rulesRendered=true;
+ }
+ function applyRules(reset=false){
+   const previous=fingerprint(rules);
+   if(reset)rules=defaultRules();
+   else{
+     const proposed={families:{...rules.families},ledgers:{...rules.ledgers}};
+     for(const el of G('RuleFamilies').querySelectorAll('[data-fc-family]'))proposed.families[el.dataset.fcFamily]=el.value;
+     for(const el of G('RuleLedgers').querySelectorAll('[data-fc-ledger]')){
+       const key=el.dataset.fcLedger;
+       if(el.value==='__auto__')delete proposed.ledgers[key];else Object.defineProperty(proposed.ledgers,key,{value:el.value,enumerable:true,configurable:true,writable:true});
+     }
+     rules=normalizeRules(proposed);
+   }
+   let saved=true;try{localStorage.setItem(storageKey,JSON.stringify(rules));}catch(_){saved=false;}
+   renderRules();
+   G('RuleStatus').textContent=(reset?'Default rules restored. ':previous===fingerprint(rules)?'Rules unchanged. ':'Rules applied. Manual entries are kept separately for each rule configuration. ')+(saved?'Saved in this browser.':'Browser storage unavailable; rules retained for this session.');
+   const offset=G('Scroll').scrollLeft;update(true);G('Scroll').scrollLeft=offset;
+ }
+ function ruleSummary(config){
+   const labels=sourceRules.map(([k,label])=>label+' → '+config.families[k]);
+   for(const [k,v] of Object.entries(config.ledgers))labels.push('Ledger '+k+' → '+v);
+   return labels.join('; ');
  }
  function setMonths(date){
    const year=date.slice(0,4),old=G('Month').value, target=old.slice(0,4)===year?old:date.slice(0,7);
@@ -1551,19 +1642,20 @@ const forecastDashboard=(()=>{
  function getMonthRow(x,g){return g==='TOTAL'?x.total:x.rows.find(r=>r.group===g)||null;}
  function annualGroup(rep,g){
    if(g==='TOTAL')return rep.yearTotal;
+   if(g!=='Unclassified'&&!rep.activeGroups.includes(g))return null;
    const entries=rep.all.map(x=>getMonthRow(x,g)),valid=entries.filter(Boolean);
    const actuals=rep.all.map((x,i)=>entries[i]?.a??actual([],x.coverage.kind,rep.s));
    const known=actuals.map(a=>a.value).filter(num);
    const complete=actuals.every(a=>a.complete);
    const a={value:known.length?round(sum(known)):null,complete,status:complete?'': 'Incomplete actual coverage or source values'};
    const o={group:g,a,booked:completeSum(valid.map(x=>x.booked)),projection:completeSum(valid.map(x=>x.projection)),budget:completeSum(valid.map(x=>x.budget)),forecast:complete&&valid.length?completeSum(valid.map(x=>x.forecast)):null};
-   if(!valid.length)for(const k of ['booked','projection','forecast','budget'])o[k]=null;
+   if(!valid.length||g==='Unclassified')for(const k of ['booked','projection','forecast','budget'])o[k]=null;
    return o;
  }
  function valueOf(r,k){return r?(k==='actual'?r.a.value:r[k]):null;}
  function numericCell(td,r,k){
    const value=valueOf(r,k), incomplete=k==='actual'&&r&&!r.a.complete;
-   td.textContent=fmt(value);
+   td.textContent=!r||(r.group==='Unclassified'&&k!=='actual')?'':fmt(value);
    td.classList.toggle('fc-partial',Boolean(incomplete));
    if(incomplete)td.title=r.a.status||'Actual sales incomplete';else td.removeAttribute('title');
  }
@@ -1604,7 +1696,7 @@ const forecastDashboard=(()=>{
        const r=getMonthRow(x,group);
        fields.forEach((k,j)=>{
          const cls=j===4?'fc-month-end':'';
-         if(r&&group!=='TOTAL'&&keys.includes(k))manualCell(tr,rep,r,x.month,k,cls);
+         if(r&&group!=='TOTAL'&&group!=='Unclassified'&&keys.includes(k))manualCell(tr,rep,r,x.month,k,cls);
          else{const td=newTD(tr,'',cls);numericCell(td,r,k);gridCells.set(gridKey(group,x.month,k),td);}
        });
      }
@@ -1646,10 +1738,12 @@ const forecastDashboard=(()=>{
    if(report.all.some(x=>x.coverage.kind==='outside'||x.coverage.kind==='partial'))flags.push('Earlier months outside the converted period are incomplete; amber actuals and blank totals are not verified full-period figures.');
    G('Coverage').textContent='Converted period: '+ds(result.period.from)+' to '+ds(result.period.to)+' | As on: '+s.date+' | '+(s.tax==='incl'?'Including GST':'Excluding GST')+' | '+(s.type==='all'?'All retained sales types':s.type)+'. '+flags.join(' ');
    if(rebuild)buildGrid(report);else refreshGrid(report);
-   const pending=report.all.flatMap(x=>x.rows).filter(x=>keys.some(k=>!num(x[k]))).length;
+   const pending=report.all.flatMap(x=>x.rows).filter(x=>x.group!=='Unclassified'&&keys.some(k=>!num(x[k]))).length;
    const notes=[];
    if(pending)notes.push('Blank manual figures remain unknown. Enter 0 where confirmed none; incomplete totals are left blank.');
-   if(report.all.some(x=>x.rows.some(r=>r.group==='Unclassified')))notes.push('Unclassified appears in the existing unused row when required, so sales are not assigned to a product without evidence.');
+   if(report.review.length)notes.push(report.review.length+' unclassified line(s) shown in the existing unused row for review only, excluded from TOTAL ('+fmt(report.reviewValue.value)+(report.reviewValue.complete?'':' incomplete')+').');
+   if(report.excluded.length)notes.push(report.excluded.length+' line(s) excluded according to configured category rules ('+fmt(report.excludedValue.value)+(report.excludedValue.complete?'':' incomplete')+').');
+   if(report.undatedReview)notes.push(report.undatedReview+' undated unclassified line(s) not counted.');
    if(report.undated)notes.push(report.undated+' undated line(s) excluded from as-on-date actuals.');
    if(report.all.some(x=>x.total.a.missing))notes.push('Some invoices have missing sales/GST values. Amber actuals are incomplete; their forecast remains blank.');
    notes.push('P&F and credit notes excluded. Manual values retained for this session only, separately for date, sales type, GST basis and currency.');
@@ -1665,7 +1759,7 @@ const forecastDashboard=(()=>{
      if(changed){manual.clear();scopeIdentity=signature;scopeSheets=state.sheets;G('Date').value=ds(r.period.to);setMonths(G('Date').value);G('Month').value=G('Date').value.slice(0,7);}
      G('Date').min=ds(r.period.from);G('Date').max=ds(r.period.to);
      if(!G('Date').value){G('Date').value=ds(r.period.to);setMonths(G('Date').value);}
-     update(true);if(changed)requestAnimationFrame(jumpMonth);
+     if(changed||!rulesRendered)renderRules();update(true);if(changed)requestAnimationFrame(jumpMonth);
    }catch(e){G('Error').textContent='Forecast unavailable: '+e.message;G('Excel').disabled=true;}
  }
  function switchTab(on){
@@ -1699,7 +1793,7 @@ const forecastDashboard=(()=>{
    value(3,1,rep.s.currency==='EUR'?'in thousand €':'in INR');
    const note='Yellow = manual input; amber = incomplete actual. Blank = unknown/unavailable. P&F and credit notes excluded. Booked and projected amounts must not already be invoiced.';
    value(3,7,note);
-   if(rep.all.some(x=>x.rows.some(r=>r.group==='Unclassified')))value(3,32,'Unclassified kept in unused row 18; included in TOTAL, not guessed into a product category.');
+   if(rep.review.length)value(3,32,'Unclassified shown in unused row 18 for review only; excluded from TOTAL.');
    value(5,1,'Product Group');
    for(let j=0;j<13;j++){
       const c=2+j*5,m=months[j];value(4,c,j===12?'TOTAL':m.toUpperCase());
@@ -1707,17 +1801,19 @@ const forecastDashboard=(()=>{
    }
    for(const item of rowLayout){
       const r=item.row,g=item.group;value(r,1,g);
+      if(g!=='Unclassified'&&!rep.activeGroups.includes(g))continue;
       for(let j=0;j<12;j++){
          const x=rep.all[j],a=getMonthRow(x,g),c=2+j*5;
          if(!a)continue;
          monthlyActual(r,c,a);
+         if(g==='Unclassified')continue;
          for(const [o,k] of [[1,'booked'],[2,'projection'],[4,'budget']])value(r,c+o,a[k],{manual:true});
          const f=a.a.complete?'IF(COUNT('+L(c-1)+r+':'+L(c+1)+r+')=3,SUM('+L(c-1)+r+':'+L(c+1)+r+'),"")':null;
          value(r,c+3,a.forecast,{f});
       }
       const y=annualGroup(rep,g),c=62;
       for(let o=0;o<5;o++){
-        const k=fields[o],v=valueOf(y,k),indices=rep.all.map((x,j)=>({j,r:getMonthRow(x,g)})).filter(x=>x.r);
+        const k=fields[o];if(g==='Unclassified'&&o!==0)continue;const v=valueOf(y,k),indices=rep.all.map((x,j)=>({j,r:getMonthRow(x,g)})).filter(x=>x.r);
         const refs=indices.map(x=>L(1+x.j*5+o)+r);
         const f=(o===0||o===3)&&!y.a.complete?null:sumFormula(refs);
         value(r,c+o,v,{f,partial:o===0&&!y.a.complete});
@@ -1725,7 +1821,7 @@ const forecastDashboard=(()=>{
    }
    value(20,1,'TOTAL');
    for(let j=0;j<12;j++){
-     const x=rep.all[j],c=2+j*5,t=x.total,applicable=rowLayout.filter(r=>getMonthRow(x,r.group)).map(r=>r.row);
+     const x=rep.all[j],c=2+j*5,t=x.total,applicable=rowLayout.filter(r=>r.group!=='Unclassified'&&getMonthRow(x,r.group)).map(r=>r.row);
      for(let o=0;o<5;o++){
        const k=fields[o],v=valueOf(t,k),refs=refsFor(applicable,c+o);
        const f=(o===0||o===3)&&!t.a.complete?null:sumFormula(refs);
@@ -1738,19 +1834,21 @@ const forecastDashboard=(()=>{
       const f=(o===0||o===3)&&!y.a.complete?null:sumFormula(refs);
       value(20,62+o,valueOf(y,fields[o]),{f,partial:o===0&&!y.a.complete});
    }
-   value(22,2,'Yellow fields: Booked / Projection / Budget. Manual amounts must be on the selected GST and currency basis.');
+   value(22,2,'Yellow fields: Booked / Projection / Budget on selected GST/currency basis. Category rules: '+ruleSummary(rep.s.rules));
    value(23,2,'Sales = Invoice  ');
    value(25,2,'Total= Forecast (Invoice/Booked/Projection)');
-   if(rep.undated)value(24,2,rep.undated+' undated line(s) excluded: actual coverage incomplete.');
+   value(24,2,'Excluded by rule: '+rep.excluded.length+' line(s), '+fmt(rep.excludedValue.value)+'; unclassified (review only, not in TOTAL): '+rep.review.length+' line(s), '+fmt(rep.reviewValue.value)+(rep.undated?' | '+rep.undated+' undated included-category line(s) omitted; coverage incomplete.':'')+(rep.undatedReview?' | '+rep.undatedReview+' undated unclassified line(s) omitted.':''));
    ws['!ref']='A1:BN25';ws['!cols']=T.widths;ws['!rows']=T.rows;ws['!merges']=T.merges;
    XLSX.utils.book_append_sheet(wb,ws,'Sales');return wb;
  }
  G('OverviewTab').onclick=()=>switchTab(false);G('ForecastTab').onclick=()=>switchTab(true);
  G('Date').onchange=()=>{try{if(G('Date').value){setMonths(G('Date').value);G('Month').value=G('Date').value.slice(0,7);}update(true);requestAnimationFrame(jumpMonth);}catch(e){G('Error').textContent=e.message;}};
  G('Month').onchange=()=>jumpMonth();
+ G('ApplyRules').onclick=()=>{try{applyRules(false);}catch(e){G('RuleStatus').textContent=e.message;}};
+ G('ResetRules').onclick=()=>{try{applyRules(true);}catch(e){G('RuleStatus').textContent=e.message;}};
  for(const id of ['Tax','Type','Currency','Rate'])G(id).onchange=()=>{try{const offset=G('Scroll').scrollLeft;update(true);G('Scroll').scrollLeft=offset;}catch(e){G('Error').textContent=e.message;}};
  G('Excel').onclick=()=>{try{if(!report||G('Excel').disabled)return;update(true);if(!report||G('Excel').disabled)return;if(typeof XLSX==='undefined')throw Error('Excel engine unavailable. Reload while connected to the internet.');if(result.critical?.length&&!$('ackIssues').checked)throw Error('Review unresolved source issues before exporting.');XLSX.writeFile(buildWorkbook(report),'HELSA_Sales_Report_'+report.s.date+'_'+report.s.tax+'_'+report.s.currency+'.xlsx',{cellStyles:true,compression:true});}catch(e){G('Error').textContent='Forecast Excel export failed: '+e.message;}};
- if(location.hash==='#forecast-test')window.HELSA_FORECAST_TEST={compute,category,actual,annualGroup,rowsForTemplate,buildWorkbook,manual,manualKey,refresh,switchTab,state,settings};
+ if(location.hash==='#forecast-test')window.HELSA_FORECAST_TEST={compute,category,sourceKind,actual,annualGroup,rowsForTemplate,buildWorkbook,manual,manualKey,refresh,switchTab,state,settings,defaultRules,normalizeRules,activeCategories,fingerprint};
  return {refresh};
 })();
 
