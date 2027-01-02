@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>helsa® Sales Reporting Studio · V2.8.21</title>
+<title>helsa® Sales Reporting Studio · V2.8.20</title>
 <meta name="description" content="Convert Tally and Excel sales data into the HELSA 20-column sales summary with missing-field review.">
 <style>
 :root{--ink:#1c2b36;--muted:#62737e;--navy:#243d50;--blue:#356784;--bg:#f3f6f7;--line:#dbe4e9;--surface:#fff;--red:#a82828;--redbg:#fee8e6;--amber:#895a00;--amberbg:#fff1ca;--green:#25684c;--greenbg:#e5f4eb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:7px;padding:10px 15px;font-weight:650;white-space:nowrap}button:disabled{cursor:not-allowed;opacity:.48}.primary{color:white;background:var(--navy)}.primary:hover:not(:disabled){background:#36576c}.secondary{background:white;color:var(--navy);border:1px solid #bfcdd6}.secondary:hover:not(:disabled){background:#edf3f5}.small{font-size:12px;padding:7px 10px}.header{background:var(--navy);color:#fff;padding:22px max(22px,calc((100vw - 1400px)/2));display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:30px;letter-spacing:-1.6px;font-weight:750;line-height:1}.brand-sub{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;margin-top:7px;color:#d8e8ee}.header-right{text-align:right}.header-right strong{display:block;font-size:17px}.header-right span{color:#cbdae2;font-size:12px}.wrap{max-width:1440px;margin:0 auto;padding:26px 24px 36px}.intro{display:flex;justify-content:space-between;gap:18px;align-items:flex-end;margin:0 0 18px}.intro h1{font-size:28px;font-weight:730;letter-spacing:-.7px;margin:0 0 3px}.intro p{margin:0;color:var(--muted)}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.card{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:20px;margin-bottom:16px;box-shadow:0 2px 8px #21384b08}.card h2{margin:0 0 12px;font-size:17px;font-weight:720}.upload-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}.drop{border:1.5px dashed #a7b8c2;border-radius:8px;padding:22px 15px;background:#fafcfd;text-align:center;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}.drop.drag{background:#e8f2f6;border-color:var(--blue)}.drop strong{font-size:16px}.drop span{color:var(--muted);font-size:12px}.fileinfo{font-size:12px;color:var(--muted);word-break:break-word}.settings{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:12px;color:var(--muted);font-weight:650}.field select,.field input,.toolbar input,.toolbar select{min-width:0;width:100%;height:36px;border:1px solid #cbd7de;background:white;border-radius:6px;padding:7px 9px;color:var(--ink)}.checkline{display:flex;gap:7px;align-items:flex-start;color:var(--muted);font-size:12px}.checkline input{margin-top:3px;accent-color:var(--navy)}details{border-top:1px solid var(--line);margin-top:16px;padding-top:13px}summary{cursor:pointer;font-weight:650;color:var(--navy)}.mapping-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:12px 0 0}.mapfield{font-size:12px;display:flex;flex-direction:column;gap:4px}.mapfield select{width:100%;height:33px;border:1px solid #cbd7de;border-radius:5px;padding:5px;background:white;color:var(--ink)}.mapfield small{color:var(--muted)}.notice{border-radius:7px;padding:10px 13px;margin:12px 0 0;color:var(--navy);background:#eaf2f6;font-size:13px}.notice.error{background:var(--redbg);color:var(--red)}.notice.warn{background:var(--amberbg);color:var(--amber)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:16px}.stat{background:#fff;border:1px solid var(--line);border-radius:9px;padding:15px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:27px;line-height:1.2;display:block;margin-top:5px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}.stat strong.red{color:var(--red)}.stat strong.green{color:var(--green)}.resultgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.review-box{border:1px solid var(--line);border-radius:8px;overflow:hidden}.review-title{display:flex;justify-content:space-between;align-items:center;font-weight:700;padding:10px 12px;background:#f6f8fa;border-bottom:1px solid var(--line)}.review-list{max-height:260px;overflow:auto}.review-line{display:flex;justify-content:space-between;gap:8px;padding:8px 12px;border-bottom:1px solid #eef2f4;font-size:12px}.review-line:last-child{border:0}.review-line strong{font-variant-numeric:tabular-nums}.review-line .reds{color:var(--red)}.event{padding:8px 12px;border-bottom:1px solid #edf1f3;font-size:12px}.event strong{color:var(--amber);font-weight:650}.muted{color:var(--muted)}.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px}.swatch{display:inline-block;width:13px;height:13px;border:1px solid #d1d7da;border-radius:3px;vertical-align:-2px;margin-right:4px}.swatch.r{background:var(--redbg)}.swatch.a{background:var(--amberbg)}.swatch.g{background:var(--greenbg)}.tablehead{display:flex;justify-content:space-between;align-items:flex-start;gap:13px;margin-bottom:14px}.tablehead h2{margin:0}.tablehead p{margin:3px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.toolbar input{width:250px}.toolbar select{width:155px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:7px;max-height:480px}table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap;font-size:12px}th{position:sticky;top:0;background:var(--navy);color:white;z-index:2;padding:9px 9px;text-align:left;font-weight:650;border-right:1px solid #466075}td{padding:7px 9px;border-bottom:1px solid #e6ebee;border-right:1px solid #eef1f3;font-variant-numeric:tabular-nums}tr:nth-child(even) td{background:#f8fafb}td.missing{background:var(--redbg)!important;color:var(--red)}td.na{color:var(--muted)}td.num{text-align:right}.sticky{position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 var(--line)}th.sticky{z-index:3;background:var(--navy)}.pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:12px;color:var(--muted)}footer{max-width:1440px;margin:0 auto;padding:0 24px 22px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}.hidden{display:none!important}@media(max-width:850px){.upload-grid,.resultgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.intro,.tablehead{align-items:flex-start;flex-direction:column}.header{padding:18px}.header-right strong{font-size:15px}.wrap{padding:18px 12px}.card{padding:15px}.toolbar input{width:170px}.toolbar select{width:132px}.intro h1{font-size:23px}}@media(max-width:390px){.settings{grid-template-columns:1fr}.stat strong{font-size:21px}.header-right span{display:none}button{white-space:normal}}
@@ -181,7 +181,7 @@
 <body>
 <header class="header"><div class="brand-lockup"><img id="brandLogo" alt="helsa® Fashion Shaping"><div><div class="brand-company">HELSA ICON INDIA PVT LTD</div><div class="brand-sub">Sales reporting</div></div></div><div class="header-right"><strong>Sales Data Converter</strong><span>AI &amp; Digital Transformation Department</span></div></header>
 <main class="wrap">
-<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.21</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
+<div class="intro"><div><h1>Sales Reporting Studio <span class="release-version">V2.8.20</span></h1><p>Convert Tally into the HELSA sales data format and a management dashboard.</p></div><details class="studio-file-tools"><summary>Working files &amp; reference</summary><div class="actions"><button id="saveDraft" class="secondary" disabled>Save working draft</button><button id="openDraft" class="secondary">Open saved draft</button><input id="draftFile" type="file" accept=".json" hidden><button id="referenceFormats" class="secondary" type="button">Tally reference formats</button><button id="sampleBtn" class="secondary" hidden>Download dummy Tally sheet</button><button id="templateBtn" class="secondary" hidden>Blank sales template</button></div><p id="draftInfo">Working drafts contain your source data and reviews.</p></details></div>
 
 <nav id="studioNav" class="studio-nav" aria-label="Sales reporting views"><button type="button" id="viewImport" class="studio-tab active" aria-pressed="true"><span>Import &amp; select</span><small>Sales Register and ledgers</small></button><button type="button" id="viewReview" class="studio-tab" disabled aria-pressed="false"><span>Review sales data</span><small id="viewReviewCount">Check compulsory fields</small></button><button type="button" id="viewDashboard" class="studio-tab" disabled aria-pressed="false"><span>Management dashboard</span><small>Sales and business insights</small></button></nav><div id="studioNotice" class="notice hidden" role="status" aria-live="polite"></div><div class="workflow hidden" aria-label="Work steps">
 <section id="step1"><strong>Step 1 · Upload Tally</strong><small>Choose the Sales Register Excel. Upload credit notes if available.</small><div class="workflow-status" id="step1Status">Start here</div></section>
@@ -224,7 +224,7 @@
 </section>
 <div class="dash-panel dash-trend-panel"><h3><button class="dash-open" type="button" data-drill="dashTrend">Sales trend <span aria-hidden="true">›</span></button></h3><p>Invoiced sales before GST, P&amp;F and credit notes</p><div id="dashTrend"></div></div>
 <div class="dash-grid dash-main-grid">
-<div class="dash-panel"><h3><button class="dash-open" type="button" data-drill="dashCustomers">Leading billed customers <span aria-hidden="true">›</span></button></h3><p>Ranked by INR sales; original Tally USD amounts shown alongside.</p><div id="dashCustomers"></div></div>
+<div class="dash-panel"><h3><button class="dash-open" type="button" data-drill="dashCustomers">Leading billed customers <span aria-hidden="true">›</span></button></h3><p>Ranked by INR sales; invoiced USD shown alongside.</p><div id="dashCustomers"></div></div>
 <div class="dash-panel"><h3><button class="dash-open" type="button" data-drill="dashLedgers">Sales by ledger <span aria-hidden="true">›</span></button></h3><p>Mixed-ledger invoices grouped together to avoid double counting</p><div id="dashLedgers"></div></div>
 <div class="dash-panel"><h3><button class="dash-open" type="button" data-drill="dashBuyers">Buyer / brand performance <span aria-hidden="true">›</span></button></h3><div id="dashBuyers"></div></div>
 <div class="dash-panel"><h3><button class="dash-open" type="button" data-drill="dashArticles">Leading articles / items <span aria-hidden="true">›</span></button></h3><div id="dashArticles"></div></div>
@@ -943,100 +943,27 @@ const DASH_CUR='All currencies', DASH_PARTY='All customers', DASH_BUYER='All buy
 const DASH_TYPE='All sales types';const dashFilters={type:DASH_TYPE,currency:DASH_CUR,party:DASH_PARTY,buyer:DASH_BUYER};
 const cleanLabel=(a,fallback='Not recorded')=>String(a??'').trim()||fallback;
 function currencyClass(r){let a=r.values;if(a.usd==='N/A'||a.fx==='N/A')return 'INR invoiced';if(E.finite(a.usd)&&(a.usd!==0||(E.finite(a.fx)&&a.fx>0)))return 'USD invoiced';return 'Currency unverified';}
-// V2.8.21: Customer-wise USD is a read-only audit of original Tally amount cells.
-// Never read calculated, inferred or manually filled USD fields as sales amounts.
-const CUSTOMER_USD_BASIS='INR includes all retained sales. USD uses only amounts explicitly recorded in the original Tally source (USD amount column or USD-denominated sales amount). No quantity × rate, INR/FX, inferred or manually filled USD. Missing or conflicting source amounts are omitted and flagged. Values exclude GST, P&F and credit notes.';
-let customerUsdSourceCache=null;
-function customerUsdHeader(row){
- if(!row||!row.some(c=>E.DEF.inv.slice(1).includes(E.norm(E.txt(c)))))return null;
- const outer=E.norm(E.txt(row[0]))==='sales register',head=outer?[{v:'Date'},...row.slice(1)]:row,info=E.mappingFor(head),m=info.map;
- if(m.date<0||m.inv<0||(m.particulars<0&&m.article<0&&m.description<0)||(m.qty<0&&m.rate<0&&m.amount<0&&m.usd<0))return null;
- return {...info,head,outer};
-}
-function customerUsdSegments(rows,selectedHeader,selectedMap,selectedMode){
- // Mirror the existing source-section boundaries, including nested report headers and totals.
- const segments=[],stack=[];let active=null,start=0;
- const flush=end=>{if(active&&end>start)segments.push({...active,start,end});};
- for(let i=0;i<rows.length;i++){
-  const row=rows[i]||[],ph=i===selectedHeader?{map:selectedMap,mode:selectedMode,head:row,outer:E.norm(E.txt(row[0]))==='sales register'}:customerUsdHeader(row);
-  if(ph){flush(i);if(active?.outer&&!ph.outer)stack.push(active);else if(ph.outer)stack.length=0;else if(!active?.outer&&stack.length&&active?.afterTotal)stack.length=0;active={...ph,afterTotal:false};start=i+1;continue;}
-  if(active&&[row[0],row[1],row[active.map.particulars],row[active.map.inv]].some(c=>/^(grand total|report total|total for the period)$/i.test(E.txt(c)))){flush(i);if(stack.length)active={...stack.pop(),afterTotal:true};else active={...active,afterTotal:true};start=i+1;}
- }
- flush(rows.length);return segments;
-}
-function customerUsdCurrencyText(x){
- const s=String(x??'').trim();
- // Distinguish other dollar currencies and INR from USD. An explicit Tally $ monetary symbol follows the existing USD convention.
- if(/\b(CAD|AUD|NZD|SGD|HKD|TWD|MXN|BRL|CNY|JPY|AED|SAR|BDT|LKR|EUR|GBP|CHF)\b|(?:CA|AU|NZ|SG|HK|NT|C|A|R)\$/i.test(s)||/[€£¥]/.test(s))return 'Other';
- if(/\bINR\b|\bRs\.?\b|₹/i.test(s))return 'INR';
- if(/\bUSD\b|\bUS\s*dollars?\b|US\$|\$/i.test(s))return 'USD';
- return '';
-}
-function customerUsdCellCurrency(c){
- // Excel locale syntax [$-409] is not a dollar symbol; keep the actual currency token only.
- const s=[c?.z,c?.w,typeof E.v(c)==='string'?E.v(c):''].map(x=>String(x??'').replace(/\[\$([^\]-]*)(?:-[^\]]*)?\]/g,'$1')).join(' ');
- return customerUsdCurrencyText(s);
-}
-function customerUsdHeaderName(c){return E.norm(E.txt(c));}
-function customerUsdAmountHeader(c){
- const h=customerUsdHeaderName(c);
- return !!h&&!/\b(rate|price|qty|quantity|gross|gst|tax|cost|total|exchange|conversion|fx|unit|dollars)\b/.test(h)&&(h==='usd'||/\b(amount|value|sales)\b/.test(h));
-}
-function customerUsdExplicitHeader(c){const h=customerUsdHeaderName(c);return customerUsdAmountHeader(c)&&(/\busd\b|\bus dollars?\b/.test(h)||customerUsdCurrencyText(E.txt(c))==='USD');}
-function customerUsdSourceIndex(){
- const sh=state.sheets?.[state.selectedSheet],rows=sh?.rows,map=state.mapping;
- if(!rows||!map)return new Map();
- if(customerUsdSourceCache?.sheet===sh&&customerUsdSourceCache.map===map&&customerUsdSourceCache.header===state.header&&customerUsdSourceCache.mode===state.mode&&customerUsdSourceCache.result===state.result)return customerUsdSourceCache.values;
- const values=new Map();
- for(const seg of customerUsdSegments(rows,state.header,map,state.mode)){
-  const m=seg.map,head=seg.head,columns=new Set([m.usd,m.amount].filter(i=>Number.isInteger(i)&&i>=0&&customerUsdAmountHeader(head[i])));
-  head.forEach((c,i)=>{if(customerUsdExplicitHeader(c))columns.add(i);});
-  let voucherCurrency='';
-  for(let i=seg.start;i<seg.end;i++){
-   const row=rows[i]||[],rowCurrency=customerUsdCurrencyText(E.txt(row[m.currency]));
-   const voucher=E.txt(row[m.voucher]),isInvoice=!!E.txt(row[m.inv])||(voucher&&/\bsales?\b/i.test(voucher)&&E.finite(E.date(row[m.date]))&&E.txt(row[m.particulars]));
-   if(seg.mode==='tally'&&isInvoice)voucherCurrency=rowCurrency||customerUsdCellCurrency(row[m.amount]);
-   const context=rowCurrency||(seg.mode==='tally'?voucherCurrency:'');
-   const candidates=[];let conflict=false,expected=context==='USD';
-   for(const col of columns){
-    const cell=row[col],num=E.number(cell),label=head[col],h=customerUsdHeaderName(label),cellCurrency=customerUsdCellCurrency(cell);
-    const explicit=customerUsdExplicitHeader(label),inrHeader=/\binr\b|\brupees?\b/.test(h);
-    const foreignField=/\bforeign amount\b/.test(h);
-    const markedUSD=cellCurrency==='USD' && !(context==='Other'&&!explicit&&!/\bUSD\b|US\$/i.test([cell?.z,cell?.w,E.txt(cell)].join(' ')));
-    const eligible=explicit||markedUSD||((col===m.amount||foreignField)&&!inrHeader&&!cellCurrency&&context==='USD');
-    if(!eligible)continue;
-    if(E.finite(num)){
-     expected=true;
-     if((explicit&&cellCurrency&&cellCurrency!=='USD')||(inrHeader&&markedUSD)){conflict=true;continue;}
-     candidates.push(num);
-    }else if(E.txt(cell)&&!/^(?:N\/?A|[-–—]+|NA)$/i.test(E.txt(cell)))expected=true;
-   }
-   if(candidates.length>1&&candidates.some(x=>Math.abs(x-candidates[0])>1e-9))conflict=true;
-   if(conflict||expected||candidates.length)values.set(i+1,{value:!conflict&&candidates.length?candidates[0]:null,expected,conflict});
-  }
- }
- customerUsdSourceCache={sheet:sh,map,header:state.header,mode:state.mode,result:state.result,values};return values;
-}
-function customerUsdAccumulator(){return {value:null,known:0,eligible:0,unverified:0,review:0,omitted:0,conflict:0};}
+// V2.8.20: Customer-wise dual currency reporting only. No exchange-rate conversion or change to retained line values.
+const CUSTOMER_USD_BASIS='INR includes all retained sales; USD is the original invoiced USD portion only, not a conversion of all INR sales. INR-only invoices show N/A. Currency-unverified or USD-review lines are flagged. Values exclude GST, P&F and credit notes.';
+function customerUsdAccumulator(){return {value:null,known:0,eligible:0,unverified:0,review:0};}
 function customerUsdAdd(g,r){
- const raw=customerUsdSourceIndex().get(r.source),v=r.values,c=currencyClass(r);
- if(raw?.conflict){g.eligible++;g.conflict++;return g;}
- if(E.finite(raw?.value)){g.eligible++;g.known++;g.value=(g.value??0)+raw.value;return g;}
- // The existing conversion classifications are used solely to flag omitted amounts, never as USD data.
- if(raw?.expected||E.finite(v.usd)||c==='USD invoiced'){g.eligible++;g.omitted++;}
- else if(c==='Currency unverified')g.unverified++;
+ const c=currencyClass(r),v=r.values;
+ if(c==='USD invoiced'){
+  g.eligible++;
+  if(E.finite(v.usd)){g.value=(g.value??0)+v.usd;g.known++;if(r.status?.usd==='review'||r.status?.usd==='missing')g.review++;}
+ }else if(c==='Currency unverified'||(c==='INR invoiced'&&E.finite(v.usd)&&v.usd!==0))g.unverified++;
  return g;
 }
 function customerUsdMetric(records){return records.reduce(customerUsdAdd,customerUsdAccumulator());}
 function customerUsdStatus(g){
  const msg=[];
- if(g.omitted)msg.push(g.omitted+' line(s) without an explicit source USD amount');
- if(g.conflict)msg.push(g.conflict+' conflicting source USD amount(s)');
+ if(g.eligible>g.known)msg.push((g.eligible-g.known)+' missing USD amount(s)');
  if(g.unverified)msg.push(g.unverified+' currency-unverified line(s)');
- if(msg.length)return (g.known?'Partial — ':'Unavailable — ')+msg.join('; ');
- return g.known?'Source USD only':'No source USD amount (N/A)';
+ if(g.review)msg.push(g.review+' USD review line(s)');
+ if(msg.length)return (g.known?'Partial / review: ':'Unavailable / review: ')+msg.join('; ');
+ return g.eligible?'USD invoiced':'No USD invoices (N/A)';
 }
-function customerUsdIssue(g){return g.known<g.eligible||g.unverified>0||g.omitted>0||g.conflict>0;}
+function customerUsdIssue(g){return g.known<g.eligible||g.unverified>0||g.review>0;}
 function customerUsdText(g,mark=true){
  const s=E.finite(g.value)?'USD '+g.value.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):customerUsdIssue(g)?'USD unavailable':'USD N/A';
  return s+(mark&&customerUsdIssue(g)?' *':'');
@@ -1724,7 +1651,7 @@ function buildManagementWorkbook(m){
  function addGroup(name,groups,labels='Group'){
  if(name==='Customers'){
   const units=m.quantities.map(q=>q.unit),customers=customerUsdGroups(groups,m.records,r=>cleanLabel(r.values.party));
-  const rows=[[labels,'Invoiced Sales INR','Tally Sales USD','Invoices','Invoiced quantity / UOM',...units.map(u=>'Qty ('+u+')'),'Data status','USD status'],...customers.map(x=>[x.label,known(x.value),known(x.customerUSD.value),x.invoices,qtyText(x.quantities),...units.map(u=>x.quantities.find(q=>q.unit===u)?.value??''),x.known<x.rows||x.qtyKnown<x.rows?'Partial / unavailable – see validation':'',customerUsdStatus(x.customerUSD)])];
+  const rows=[[labels,'Invoiced Sales INR','Invoiced Sales USD','Invoices','Invoiced quantity / UOM',...units.map(u=>'Qty ('+u+')'),'Data status','USD status'],...customers.map(x=>[x.label,known(x.value),known(x.customerUSD.value),x.invoices,qtyText(x.quantities),...units.map(u=>x.quantities.find(q=>q.unit===u)?.value??''),x.known<x.rows||x.qtyKnown<x.rows?'Partial / unavailable – see validation':'',customerUsdStatus(x.customerUSD)])];
   const sh=summarySheet(rows);sh['!cols']=[{wch:42},{wch:24},{wch:24},{wch:14},{wch:40},...units.map(()=>({wch:23})),{wch:35},{wch:49}];
   for(let j=0;j<customers.length;j++){dashCell(sh,j+1,1,known(customers[j].value),{border:true,fmt:'#,##0.00'});dashCell(sh,j+1,2,known(customers[j].customerUSD.value),{border:true,fmt:'#,##0.00'});}
   XLSX.utils.book_append_sheet(wb,sh,name);return;
@@ -1929,7 +1856,7 @@ function renderSalesDrill(){
  $('salesDrillScope').textContent=E.dateText(m.period.from)+' to '+E.dateText(m.period.to);
  $('salesDrillError').textContent=m.critical.length&&!$('ackIssues').checked?'Review unresolved import issues before downloading.':'';
  const blocked=!m.records.length||!!(m.critical.length&&!$('ackIssues').checked);$('salesDrillPDF').disabled=blocked;$('salesDrillExcel').disabled=blocked;
- const k=$('salesDrillKPIs');k.replaceChildren();dKpi(k,'Sales (INR)',money(m.sales.value),availabilityNote(m.sales));if(report.customerUSD)dKpi(k,'Sales (USD · Tally source)',customerUsdText(report.customerUSD,false),customerUsdStatus(report.customerUSD));$('salesDrillBasis').textContent='Invoiced sales excluding GST, P&F and credit notes. Mixed-ledger invoices are grouped once, not split or duplicated.'+(report.customerUSD?' '+CUSTOMER_USD_BASIS+' * Partial / review.':'');dQtyKpi(k,m.quantities);dKpi(k,'Unique invoices',numberFmt(m.invoices),'');dKpi(k,'GST (INR)',money(m.gst.value),availabilityNote(m.gst));dKpi(k,'Average sales per invoice',money(m.avg),'Before credits');
+ const k=$('salesDrillKPIs');k.replaceChildren();dKpi(k,'Sales (INR)',money(m.sales.value),availabilityNote(m.sales));if(report.customerUSD)dKpi(k,'Sales (USD invoiced)',customerUsdText(report.customerUSD,false),customerUsdStatus(report.customerUSD));$('salesDrillBasis').textContent='Invoiced sales excluding GST, P&F and credit notes. Mixed-ledger invoices are grouped once, not split or duplicated.'+(report.customerUSD?' '+CUSTOMER_USD_BASIS+' * Partial / review.':'');dQtyKpi(k,m.quantities);dKpi(k,'Unique invoices',numberFmt(m.invoices),'');dKpi(k,'GST (INR)',money(m.gst.value),availabilityNote(m.gst));dKpi(k,'Average sales per invoice',money(m.avg),'Before credits');
  $('salesDrillBreakTitle').textContent=report.breakdown;
  const size=6,n=Math.max(1,Math.ceil(report.groups.length/size));d.page=Math.max(0,Math.min(n-1,d.page));const start=d.page*size;
  drawRank($('salesDrillRanks'),report.groups.slice(start,start+size),size,d.label===null?name=>{d.label=name;d.page=0;fillDrillSelect();renderSalesDrill();}:null,d.metric);
@@ -1945,10 +1872,10 @@ function addCustomerSelectedDashboard(wb,d){
  const rows=[
   ['HELSA ICON INDIA PVT LTD | '+d.title],['Period',E.dateText(m.period.from)+' to '+E.dateText(m.period.to)],
   ['Selected group',d.label??'All groups'],['Parent dashboard filters',Object.values(m.filters).join(' | ')],
-  ['Basis',CUSTOMER_USD_BASIS],['Sales INR',known(m.sales.value)],['Sales USD (Tally source)',known(u.value)],
+  ['Basis',CUSTOMER_USD_BASIS],['Sales INR',known(m.sales.value)],['Sales USD (invoiced)',known(u.value)],
   ['USD status',customerUsdStatus(u)],['Unique invoices',m.invoices],['GST INR',known(m.gst.value)],
   ['Invoiced quantity',qtyText(m.quantities)],['Data status',availabilityNote(m.sales)||(m.critical.length?'Source issues – see validation':'')],[],
-  [d.breakdown,'Sales INR','Sales USD (Tally source)','Invoices','Invoiced quantity / UOM','Data status','USD status'],
+  [d.breakdown,'Sales INR','Sales USD (invoiced)','Invoices','Invoiced quantity / UOM','Data status','USD status'],
   ...d.groups.map(x=>[x.label,known(x.value),known(x.customerUSD.value),x.invoices,qtyText(x.quantities),x.known<x.rows||x.qtyKnown<x.rows?'Partial / unavailable – see validation':'',customerUsdStatus(x.customerUSD)])
  ];
  const sh=XLSX.utils.aoa_to_sheet(rows),header=13,ncols=7;
@@ -1980,8 +1907,8 @@ function buildCategoryPDF(d,JS){
  function t(v,x,y,size=10,color=navy,bold=false,align='left'){pdf.setFont('helvetica',bold?'bold':'normal');pdf.setFontSize(size);pdf.setTextColor(...color);pdf.text(safe(v),x,y,{align});}
  function cut(v,w,size=9){pdf.setFont('helvetica','normal');pdf.setFontSize(size);v=safe(v);if(pdf.getTextWidth(v)<=w)return v;while(v.length&&pdf.getTextWidth(v+'...')>w)v=v.slice(0,-1);return v+'...';}
  function head(title){pdf.setFillColor(...light);pdf.rect(0,0,W,31,'F');pdf.addImage('data:image/jpeg;base64,'+HELSA_LOGO_B64,'JPEG',9,3,24,24);t('HELSA ICON INDIA PVT LTD',39,9,15,navy,true);t(title,39,16,12,navy,true);t(cut('Group: '+(d.label??'All groups'),245,9),39,22,9);t(cut(E.dateText(m.period.from)+' to '+E.dateText(m.period.to)+' | Qty: '+qtyText(m.quantities),245,8),39,27,8,gray);t(cut(Object.values(m.filters).join(' | '),275,8),9,36,8,gray);}
- function footer(){t(d.customerUSD?'Invoiced INR and original Tally USD before GST, P&F and credits. No derived USD; * partial/review; N/A = no source USD.':'Invoiced INR sales before GST, P&F and credit notes. Mixed ledger combinations counted once.',9,H-8,8,gray);if(m.critical.length)t(m.critical.length+' unresolved source issues in full period; review Tally source.',9,H-4,7,red);t('Page '+pdf.getNumberOfPages(),W-9,H-4,8,gray,false,'right');}
- function table(groups,title,first=true){const batch=first?11:15;for(let start=0;start<Math.max(1,groups.length);start+=batch){if(!first||start)pdf.addPage();head(d.title);let y=42;if(first&&!start){const vals=[['Sales INR',currencyText(m.sales.value)],['Unique invoices',numberFmt(m.invoices)],['Average invoice',currencyText(m.avg)],['GST INR',currencyText(m.gst.value)]];if(d.customerUSD)vals.splice(1,0,['USD (Tally source)',customerUsdText(d.customerUSD)]);const step=d.customerUSD?56:70;vals.forEach((a,i)=>{let x=9+i*step;pdf.setFillColor(...light);pdf.roundedRect(x,y,step-3,24,2,2,'F');t(a[0],x+3,y+7,9,gray);const size=d.customerUSD?11:13;t(cut(a[1],step-9,size),x+3,y+17,size,navy,true);});y+=30;}t(title,9,y,12,navy,true);y+=4;pdf.setFillColor(...navy);pdf.rect(9,y,279,8,'F');for(let a of (d.customerUSD?[['Group',12],['Sales INR',103],['Sales USD',147],['Invoices',184],['Invoiced qty / UOM',211]]:[['Group',12],['Sales INR',139],['Invoices',170],['Invoiced quantity / UOM',197]]))t(a[0],a[1],y+5.5,9,[255,255,255],true);y+=12;let max=Math.max(1,...groups.map(g=>Math.abs(g.value??0)));for(let g of groups.slice(start,start+batch)){if(d.customerUSD){t(cut(g.label,84,9),12,y,9);t(cut(currencyText(g.value).replace('INR ',''),40,9),139,y,9,navy,false,'right');t(cut(customerUsdText(g.customerUSD||customerUsdAccumulator()).replace(/^USD /,''),37,9),176,y,9,navy,false,'right');t(g.invoices,204,y,9,navy,false,'right');t(cut(qtyText(g.quantities)+(g.known<g.rows?' | Partial sales':''),75,8),211,y,8);}else{t(cut(g.label,104,9),12,y,9);t(currencyText(g.value).replace('INR ',''),156,y,9,navy,false,'right');t(g.invoices,187,y,9,navy,false,'right');t(cut(qtyText(g.quantities)+(g.known<g.rows?' | Partial sales':''),90,8),197,y,8);}y+=9;}footer();}}
+ function footer(){t(d.customerUSD?'Invoiced INR and USD before GST, P&F and credits. USD only for identified USD lines; * partial/review. N/A = INR only.':'Invoiced INR sales before GST, P&F and credit notes. Mixed ledger combinations counted once.',9,H-8,8,gray);if(m.critical.length)t(m.critical.length+' unresolved source issues in full period; review Tally source.',9,H-4,7,red);t('Page '+pdf.getNumberOfPages(),W-9,H-4,8,gray,false,'right');}
+ function table(groups,title,first=true){const batch=first?11:15;for(let start=0;start<Math.max(1,groups.length);start+=batch){if(!first||start)pdf.addPage();head(d.title);let y=42;if(first&&!start){const vals=[['Sales INR',currencyText(m.sales.value)],['Unique invoices',numberFmt(m.invoices)],['Average invoice',currencyText(m.avg)],['GST INR',currencyText(m.gst.value)]];if(d.customerUSD)vals.splice(1,0,['USD invoiced',customerUsdText(d.customerUSD)]);const step=d.customerUSD?56:70;vals.forEach((a,i)=>{let x=9+i*step;pdf.setFillColor(...light);pdf.roundedRect(x,y,step-3,24,2,2,'F');t(a[0],x+3,y+7,9,gray);const size=d.customerUSD?11:13;t(cut(a[1],step-9,size),x+3,y+17,size,navy,true);});y+=30;}t(title,9,y,12,navy,true);y+=4;pdf.setFillColor(...navy);pdf.rect(9,y,279,8,'F');for(let a of (d.customerUSD?[['Group',12],['Sales INR',103],['Sales USD',147],['Invoices',184],['Invoiced qty / UOM',211]]:[['Group',12],['Sales INR',139],['Invoices',170],['Invoiced quantity / UOM',197]]))t(a[0],a[1],y+5.5,9,[255,255,255],true);y+=12;let max=Math.max(1,...groups.map(g=>Math.abs(g.value??0)));for(let g of groups.slice(start,start+batch)){if(d.customerUSD){t(cut(g.label,84,9),12,y,9);t(cut(currencyText(g.value).replace('INR ',''),40,9),139,y,9,navy,false,'right');t(cut(customerUsdText(g.customerUSD||customerUsdAccumulator()).replace(/^USD /,''),37,9),176,y,9,navy,false,'right');t(g.invoices,204,y,9,navy,false,'right');t(cut(qtyText(g.quantities)+(g.known<g.rows?' | Partial sales':''),75,8),211,y,8);}else{t(cut(g.label,104,9),12,y,9);t(currencyText(g.value).replace('INR ',''),156,y,9,navy,false,'right');t(g.invoices,187,y,9,navy,false,'right');t(cut(qtyText(g.quantities)+(g.known<g.rows?' | Partial sales':''),90,8),197,y,8);}y+=9;}footer();}}
  table(d.groups,d.breakdown);table(m.trend.rows,'Sales trend by '+m.trend.kind.toLowerCase(),false);appendQuantityPDF(pdf,m,[['Overall',[{label:d.label??'All groups',quantities:m.quantities,value:m.sales.value}]], [d.breakdown,d.groups],['Sales trend',m.trend.rows]]);pdf.addPage();head('Data validation');let yy=48;t('Sales item records: '+m.records.length,12,yy,11,navy,true);yy+=9;t('Records with available sales value: '+m.sales.known+' / '+m.records.length,12,yy);yy+=9;t('Records with available quantity: '+m.qty.known+' / '+m.records.length,12,yy);yy+=11;if(d.customerUSD){t(cut('USD data: '+customerUsdStatus(d.customerUSD),265,9),12,yy,9);yy+=9;}t('Fields requiring review',12,yy,11,navy,true);yy+=9;for(let v of m.missing.slice(0,11)){t(v.label+': '+v.value+' records',12,yy);yy+=8;}if(!m.missing.length)t('No fields requiring review',12,yy);footer();return pdf;
 }
 $('dashQtyMetric').onchange=()=>{dashboardMetric=$('dashQtyMetric').value;renderDashboard();};$('drillQtyMetric').onchange=()=>{salesDrill.metric=$('drillQtyMetric').value;salesDrill.page=0;renderSalesDrill();};
